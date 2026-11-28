@@ -1,0 +1,81 @@
+PASS:
+  id: PASS-2026-11-28-802
+  parent_pass: PASS-2026-11-28-801
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: 17
+  capabilities_verified: 10
+  gaps_remaining: 16
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file if justified
+  reason_selected: Next action from prior pass; residual classification completeness is high-value incremental closure. Selected ADL-Portfolio-Census (governance census tool with locked snapshot).
+
+DISCOVERY:
+  findings:
+    - Live inventory remains 90 repositories
+    - Indexed code search reports 73 CLAIM_STATUS.md files; residual list computed (~17 before this pass)
+    - ADL-Portfolio-Census selected: README frames as RESEARCH / Claim ≤1 / deterministic SCAN-FORK-ANCHOR over locked 2026-09-04 42-row snapshot; tree has census engine, inventory, tests, CI workflow; no CLAIM_STATUS.md prior
+    - Explicit claim cap; not a live crawler; CI present
+
+CHANGES:
+  repositories:
+    - ADL-Portfolio-Census
+    - ADL-Governance
+  files:
+    - ADL-Portfolio-Census/CLAIM_STATUS.md
+    - docs/passes/PASS-2026-11-28-802.yaml
+  commits:
+    - ADL-Portfolio-Census: 4851187823d327f198545429d20cdc468c38d8cb
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - ADL-Portfolio-Census classification elevated from implicit (README) to explicit documented RESEARCH / Claim ≤ 1
+
+VERIFICATION:
+  tests_run:
+    - File creation confirmed via GitHub API response with commit SHA 4851187823d327f198545429d20cdc468c38d8cb
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; matches existing README and tree evidence; aligns with CLAIM_VALIDATION policy)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ADL-Portfolio-Census is RESEARCH / locked census tool / Claim ≤ 1
+    - CLAIM_STATUS.md now present and consistent with prior docs and policy
+    - Residual count reduced by 1
+    - Live portfolio count is 90
+  failures: []
+  decisions:
+    - Classify as RESEARCH / Claim ≤ 1 based on explicit README, tree, CI, and governance policy
+    - Do not set GitHub archive flag (operator-only)
+    - Continue residual classification next
+
+REMAINING:
+  incomplete:
+    - Systematic classification of remaining residual repositories without CLAIM_STATUS.md (~16)
+    - Full capability and dependency graph expansion
+    - Other residuals (e.g. CI verification for certain pillars if needed)
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file if justified
+  reason: Continue incremental closure of classification completeness; one residual closed this pass
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90
+    - ADL-Portfolio-Census commit 4851187823d327f198545429d20cdc468c38d8cb
+    - Prior PASS-2026-11-28-801
+    - Residual list from repo inventory vs indexed CLAIM_STATUS
+    - README.md and tree evidence in subject repo
