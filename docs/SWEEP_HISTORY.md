@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T23:11Z / PASS-2026-11-29-801
+- **Selected objective:** GAP-CI-003 (nexuscommand2 test:nexus non-zero exit after 0 failures)
+- **Phase:** DISCOVER → AUDIT → DIAGNOSE (partial) → DOCUMENT → GOVERN
+- **Findings:** Remote CI (Node 22) reported 198 pass / 0 fail then exited 1. Local sandbox Node 20.20.2 cannot run --experimental-strip-types (bad option). Nodesource/apt install blocked by sandbox permissions (setgroups/seteuid). No code mutation. Diagnosis residual remains.
+- **Classification:** RESEARCH Claim ≤1 retained; no elevation.
+- **Actions performed:** Persisted PASS-2026-11-29-801.yaml. No changes to nexuscommand2.
+- **Residual:** Full root-cause requires Node >=22.12 reproduction or full job logs.
+- **Evidence:** Local clone + npm run test:nexus failure mode; prior CI observation; ci.yml Node version.
+
 ## 2026-11-29T23:05Z — Randomized Portfolio Completion Sweep (Code_Generation_AI_Program)
 - **Selected repository:** beyond-repair/Code_Generation_AI_Program (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
