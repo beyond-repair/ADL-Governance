@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-29T16:26Z
+**Last Updated:** 2026-11-29T17:02Z
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (recommended next bounded governed action).
@@ -11,6 +11,7 @@
 - aegis-repo-graph: Catalog expansion beyond 2026-09-04 lock remains operator-only (no action required; RESEARCH termination MET).
 - AtomicNexusAI: Orphan root trees (utils/, security/ etc.) remain historical leftovers; deletion operator-gated only (RESEARCH termination MET).
 - acoustic-token-modem: M10 hardware speaker/mic measurements remain future/operator-gated (RESEARCH termination MET for simulation class; no action required).
+- mend: CI workflow added 2026-11-29; observe first run conclusion (pending). Lint errors pre-existing.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0).
