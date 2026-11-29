@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T18:02Z — Randomized Portfolio Completion Sweep (ftmA.I.bot)
+- **Selected repository:** beyond-repair/ftmA.I.bot (random selection from 90-repo pool via python random.choice)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
+- **Findings:** Historical collection of incomplete Auto-GPT-style Python stubs for Fantom (FTM) market analysis, arbitrage, technical-analysis, and wallet checks. No coherent entrypoint (main.py absent), no runnable system. README.md with ARCHIVE QUEUE + Claim_0 banners. ARCHIVED.md (Sweep-126 intent), GOVERNANCE.md, CLAIM_STATUS.md (Claim 0, RESEARCH archive-queue). Non-executing archive-guard tests in tests/test_archive_invariants.py. Workflow .github/workflows/archive-guard.yml. Live Actions: single run 36925900968 still status=queued since 2026-10-01T21:02Z (no progress). No releases. Dependabot alerts empty. No live keys or secrets. No unsupported claims (explicitly not a live system / product). GitHub archived flag false (operator-gated). Termination conditions MET for ARCHIVED class except CI conclusion (non-blocking for archive-queue).
+- **Classification:** ARCHIVED (Claim 0 / RESEARCH archive-queue). Justified by ARCHIVED.md, CLAIM_STATUS.md, GOVERNANCE.md, absence of product surface, claim cap 0, and prior Sweep-126/190 locks.
+- **Actions performed:** Reconfirmed classification and residual CI queue. Updated governance docs. No code mutations in ftmA.I.bot. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** archive-guard run remains queued (operator may cancel/retrigger). GitHub archived flag remains false (operator-only).
+- **Evidence:** Live recursive tree, README.md, ARCHIVED.md, CLAIM_STATUS.md, GOVERNANCE.md, tests/test_archive_invariants.py, archive-guard.yml, Actions list (run 36925900968 queued). Code/CI > docs hierarchy observed. Deterministic verification of claim caps and invariants.
+
 ## 2026-11-29T17:01Z — Randomized Portfolio Completion Sweep (mend)
 - **Selected repository:** beyond-repair/mend (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN
