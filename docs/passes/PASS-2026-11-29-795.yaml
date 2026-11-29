@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-11-29-795
+  parent_pass: PASS-2026-11-24-794
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct current ecosystem state from live GitHub search, governance docs, and prior passes; confirm residual classification gap; persist continuation record.
+  reason_selected: Next bounded action from PASS-2026-11-24-794; accurate state reconstruction is prerequisite for highest-value next slice under ADL-BASILISK.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory 90 repositories (search total_count=90, incomplete_results=false).
+    - Governing source ADL-Governance holds pass records through PASS-2026-11-24-794.
+    - CLAIM_STATUS.md present in ~74 repositories (code search total_count=74).
+    - Residual RESEARCH repositories without CLAIM_STATUS.md remain (approx 16).
+    - Recent sweeps (2026-11-29) reconfirmed pillars CI green, inventory stable.
+    - No critical CI or security issues observed in sampled pillars.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-29-795.yaml
+    - docs/passes/HEADINGS.md
+  commits:
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Persistent state for recursive continuation updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only pass record)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem inventory stable at 90 repos under beyond-repair.
+    - Classification completeness improved historically but residual GAP-CLASSIFY-001 open.
+    - ADL-Governance is the Nexus state for pass records and sweeps.
+  failures: []
+  decisions:
+    - REUSE existing governance pass system; no new repository.
+    - No claim elevation; documentation and state persistence only.
+    - Preserve history.
+
+REMAINING:
+  incomplete:
+    - Systematic identification and classification of remaining residual RESEARCH repositories without CLAIM_STATUS.md.
+    - Full capability and dependency graph expansion.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit one residual RESEARCH repository lacking CLAIM_STATUS.md; add classification file if justified.
+  reason: Continue incremental closure of classification completeness; same highest-value bounded gap.
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+    - Exhaustive residual identification (e.g., full repo list comparison against CLAIM_STATUS.md search)
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90
+    - Code search: 74 CLAIM_STATUS.md
+    - Prior PASS-2026-11-24-794
+    - PORTFOLIO_STATUS_REPORT.md (2026-11-29T04:00Z)
+    - HEADINGS.md latest Sweep-794
