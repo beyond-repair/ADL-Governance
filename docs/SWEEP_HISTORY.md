@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T16:12Z — Basilisk Recursive Continuation (PASS-2026-11-29-798)
+- **Selected objective:** GAP-CI-001 — Observe remote CI status for nexuscommand
+- **Phase:** DISCOVER → AUDIT → VERIFY → PERSIST
+- **Findings:** nexuscommand CI workflow present. Live Actions: latest run #7 on 694e9aa completed successfully (1m 30s). Prior failures addressed by CI=true test skips. Inventory ~90. Classification remains RESEARCH ≤2. No claim elevation.
+- **Classification:** N/A (governance docs only)
+- **Actions performed:** Created docs/passes/PASS-2026-11-29-798.yaml and this heading. No mutations to nexuscommand. History preserved.
+- **Residual:** GAP-CLASSIFY-001 open for next pass. Full graphs residual.
+- **Evidence:** Browser observation of Actions page (success conclusion), ci.yml contents, prior passes.
+
 ## 2026-11-29T16:05Z — Randomized Portfolio Completion Sweep (acoustic-token-modem)
 - **Selected repository:** beyond-repair/acoustic-token-modem (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
