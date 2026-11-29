@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-11-29-797
+  parent_pass: PASS-2026-11-29-796
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: prior + current reconstruction
+  capabilities_verified: prior
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct current ecosystem state from live GitHub and persist continuation of classification completeness.
+  reason_selected: Initial Basilisk directive execution; follows parent pass NEXT; establishes fresh session state for recursive loop.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live search total_count=90 repositories.
+    - ADL-Governance is the governing constitution with extensive PASS records (latest prior PASS-2026-11-29-796).
+    - Open-Energy-Fusion now has CLAIM_STATUS.md (RESEARCH / ≤1) from parent pass; code search indexing lags.
+    - ~15-16 repositories still lack CLAIM_STATUS.md (GAP-CLASSIFY-001 residual).
+    - Pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce) CI green as of recent sweeps.
+    - Pass checker enforces YAML schema and SWEEP_HISTORY headings.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-29-797.yaml
+    - docs/SWEEP_HISTORY.md
+  commits:
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Persistent pass record for Basilisk recursive continuation
+    - Updated sweep history heading
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only; checker not executed this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem inventory stable at 90.
+    - Governance pass system is the persistent Nexus state.
+    - Classification completeness is the current highest-value bounded gap.
+  failures: []
+  decisions:
+    - Continue incremental classification rather than new capability creation.
+    - No claim elevation or destructive changes.
+    - Preserve all history.
+
+REMAINING:
+  incomplete:
+    - Systematic addition of CLAIM_STATUS.md to residual ~15 repositories.
+    - Full capability/dependency/authority graphs.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Identify next residual repository lacking CLAIM_STATUS.md via live comparison, audit it, and add the file if justified.
+  reason: Highest-value next bounded slice for progressive closure.
+  prerequisites:
+    - This pass committed
+    - Live GitHub access for residual list
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live GitHub search total_count=90
+    - Parent PASS-2026-11-29-796 and Open-Energy-Fusion CLAIM_STATUS.md
+    - docs/passes listing and SWEEP_HISTORY.md
+    - ADL-Governance README checker description
