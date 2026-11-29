@@ -31,7 +31,8 @@ CHANGES:
     - docs/passes/PASS-2026-11-29-798.yaml
     - docs/SWEEP_HISTORY.md
   commits:
-    - this commit
+    - 2c5c71e22f79415ba555b01f960b3cba7e70f930
+    - 909ecb7f9861acca8fed1cda03b49a499355ddf5
   capabilities_added_or_changed:
     - verified nexuscommand remote CI green (TESTED/VERIFIED boundary advanced for CI scaffold)
 
@@ -71,7 +72,7 @@ NEXT:
     - Live inventory access; existing CLAIM_STATUS or README for selected repo.
 
 PROVENANCE:
-  state_commit: pending
+  state_commit: 909ecb7f9861acca8fed1cda03b49a499355ddf5
   evidence:
     - Live browser observation of https://github.com/beyond-repair/nexuscommand/actions (latest CI #7 success on 694e9aa)
     - Contents of .github/workflows/ci.yml
