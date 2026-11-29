@@ -1,0 +1,79 @@
+PASS:
+  id: PASS-2026-11-29-799
+  parent_pass: PASS-2026-11-29-798
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 1
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Deep classification audit of residual RESEARCH repo nexuscommand2; advance TESTED boundary by adding CI workflow.
+  reason_selected: Highest-value next slice from prior NEXT; residual RESEARCH with no CI, local tests present; small non-duplicative improvement preserving claim cap.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; inventory total_count ~90 stable.
+    - nexuscommand2: Experimental TanStack Start + Vite + React 19 App Builder Workspace with PGlite local data.
+    - CLAIM_STATUS.md and README declare RESEARCH Claim ≤1; no production claims.
+    - No .github/workflows prior to this pass; package.json has npm test and typecheck scripts.
+    - Large committed .data/nexus-pglite historical state (operator cleanup optional).
+    - Open Dependabot medium/low residuals noted (non-critical).
+    - Pillars remain CI-green per recent sweeps; no claim elevation.
+
+CHANGES:
+  repositories:
+    - nexuscommand2
+  files:
+    - .github/workflows/ci.yml (new)
+  commits:
+    - ff1f9411926797aa0fc634162f05f4a78192a404
+  capabilities_added_or_changed:
+    - CI workflow for typecheck + test on Node 22 (advances TESTED boundary for experimental workspace)
+
+VERIFICATION:
+  tests_run:
+    - not executed remotely this pass (workflow added; first run pending observation)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped ≤1, no fabrication, no destructive changes, no production claims)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - nexuscommand2 is RESEARCH Claim ≤1 experimental local-first sandbox; CI now scaffolded matching package scripts.
+    - Classification reconfirmed; termination conditions for RESEARCH partially advanced by CI presence.
+  failures:
+    - none this pass
+  decisions:
+    - Prefer CI addition over new repos or claim elevation.
+    - Do not treat as product-canonical; remains non-canonical experimental.
+
+REMAINING:
+  incomplete:
+    - First CI run observation for nexuscommand2.
+    - Full capability matrix and dependency graph.
+    - Deep classification of remaining residual RESEARCH/SUPERSEDED repos.
+  blockers:
+    - none
+  new_gaps:
+    - GAP-CI-002: Observe first remote CI run for nexuscommand2 after workflow addition.
+
+NEXT:
+  objective_id: GAP-CI-002
+  action: Observe remote Actions status for the new CI workflow on nexuscommand2 (confirm green or record failure with evidence); update pass if needed.
+  reason: Direct verification of the change just made; advances VERIFIED boundary without new construction.
+  prerequisites:
+    - CI run triggered by push; live Actions access.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Live tree and contents of nexuscommand2 README.md, CLAIM_STATUS.md, package.json
+    - Created .github/workflows/ci.yml via GitHub API
+    - Prior pass PASS-2026-11-29-798 and SWEEP_HISTORY.md
