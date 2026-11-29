@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T14:05Z — Randomized Portfolio Completion Sweep (aegis-repo-graph)
+- **Selected repository:** beyond-repair/aegis-repo-graph (random selection from ~90-repo pool)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** Deterministic FLS-aligned Artifact Graph validator of locked 2026-09-04 snapshot (73 artifacts / 21 relationships). Package v0.1.3, pure-Python, no runtime deps beyond stdlib. Comprehensive tests in tests/test_graph.py (identity uniqueness, referential integrity, claim caps 0-5, ARCHIVED/SUPERSEDED caps, rejection of bool claims / bare-string functions / unknown lifecycle/cluster, non-mutating drift witnesses). CI workflow pins actions to full SHAs, runs engine + pytest on Python 3.12. CLAIM_STATUS.md and README enforce claim ≤1, RESEARCH lifecycle, no live-crawler / FLS-compiler / Nehemiah claims. Catalog intentionally frozen; expansion operator-only. No critical security issues, no unsupported claims, no undefined components.
+- **Classification:** RESEARCH (Claim ≤1). Justified by locked historical snapshot nature, experimental graph model, explicit non-product status in banners and CLAIM_STATUS.
+- **Actions performed:** Reconfirmed classification and termination conditions met for RESEARCH class. Updated governance docs (this entry + PORTFOLIO_STATUS_REPORT + OPERATOR_QUEUE). No code mutations in aegis-repo-graph. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** Catalog expansion remains operator-gated. Census not_built freeze unchanged. No open critical issues.
+- **Evidence:** Live tree, README.md, CLAIM_STATUS.md, pyproject.toml, ci.yml, tests/test_graph.py, prior sweep notes. Code/CI > docs hierarchy observed. Deterministic validation contract intact.
+
 ## 2026-11-29T04:10Z — ADL-BASILISK Reconstruction Pass (PASS-2026-11-29-795)
 - **Selected objective:** GAP-CLASSIFY-001 continuation via state reconstruction
 - **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
