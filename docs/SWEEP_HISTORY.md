@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T15:20Z — Basilisk Recursive Continuation (PASS-2026-11-29-797)
+- **Selected objective:** GAP-CLASSIFY-001 continuation via ecosystem reconstruction
+- **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
+- **Findings:** Live inventory 90. Parent pass added CLAIM_STATUS.md to Open-Energy-Fusion. Residual classification gap remains ~15. Governance pass system intact. Pillars CI green per prior.
+- **Classification:** N/A (governance docs only)
+- **Actions performed:** Created docs/passes/PASS-2026-11-29-797.yaml and this heading. No mutations to other repositories. History preserved.
+- **Residual:** GAP-CLASSIFY-001 open for next pass.
+- **Evidence:** Live search, parent pass, Open-Energy-Fusion CLAIM_STATUS.md confirmation.
+
 ## 2026-11-29T15:02Z — Randomized Portfolio Completion Sweep (AtomicNexusAI)
 - **Selected repository:** beyond-repair/AtomicNexusAI (random selection from 90-repo pool via shuf)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
