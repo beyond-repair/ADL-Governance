@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T18:08Z — Basilisk Recursive Continuation (PASS-2026-11-29-799)
+- **Selected objective:** GAP-CLASSIFY-001 — Deep classification of residual RESEARCH repo nexuscommand2; advance TESTED by adding CI.
+- **Phase:** DISCOVER → AUDIT → BUILD → VERIFY → PERSIST
+- **Findings:** nexuscommand2 experimental TanStack/Vite/React App Builder Workspace with PGlite. RESEARCH Claim ≤1 documented. No prior CI workflows. package.json has test and typecheck. Large .data/ committed (optional cleanup). Dependabot medium/low residuals non-critical.
+- **Classification:** RESEARCH (Claim ≤1) reconfirmed. CI scaffolded; first run pending.
+- **Actions performed:** Added .github/workflows/ci.yml (Node 22, npm ci, typecheck, test) to nexuscommand2. Created PASS-2026-11-29-799.yaml. No claim elevation. History preserved.
+- **Residual:** First CI run observation (GAP-CI-002). Full graphs and remaining residual classification.
+- **Evidence:** Live tree/README/CLAIM_STATUS/package.json; commit ff1f9411926797aa0fc634162f05f4a78192a404.
+
 ## 2026-11-29T18:02Z — Randomized Portfolio Completion Sweep (ftmA.I.bot)
 - **Selected repository:** beyond-repair/ftmA.I.bot (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
