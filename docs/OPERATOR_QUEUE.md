@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-29T22:25Z
+**Last Updated:** 2026-11-29T23:05Z
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars and inventory reconfirmed this cycle).
@@ -16,6 +16,7 @@
 - nexuscommand2: CI workflow added 2026-11-29; first run failed (GAP-CI-003). .data/ historical cleanup optional.
 - Project-Cold-Boot: Godot headless smoke remains local/operator-gated (RESEARCH termination MET for structural class; no action required).
 - adl-function-census: pytest pin to 9.0.3 applied (addresses medium GHSA-6w46-j5rx-g56g). DRIFT observation refreshed. No further operator action required (RESEARCH termination MET).
+- Code_Generation_AI_Program: reconfirmed ARCHIVED / Claim 0 / inventory CI green (run 43772539555). No operator action required (termination MET). GitHub archived flag remains false (operator-gated).
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0).
