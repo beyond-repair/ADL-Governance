@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T16:05Z — Randomized Portfolio Completion Sweep (acoustic-token-modem)
+- **Selected repository:** beyond-repair/acoustic-token-modem (random selection from 90-repo pool via python random.choice)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+- **Findings:** Experimental acoustic modem treating AI token IDs as digital payload. Package structure: src/acoustic_token_modem with channel (acoustic_model, noise, simulation), coding (fec, interleaving, symbol_mapper), demodulation (detector, ofdm_decoder stub, synchronizer), metrics (ber, latency, per, throughput), modulation (fsk implemented, ofdm/psk/qam stubs), protocol (crc, framing, packet, sequence), tokenizer (token_mapper, vocabulary). Tests cover channel_simulation, crc, demodulation, fec, modulation, packet, roundtrip, symbol_mapping, token_mapping. CI workflow .github/workflows/pytest.yml. Docs include CLAIM_STATUS.md (RESEARCH / claim 1, simulation only), GOVERNANCE.md, ARCHITECTURE.md, PACKET_FORMAT.md, PROTOCOL.md, RESEARCH.md, SIGNAL_MODEL.md. Milestones M0–M12 defined; FSK sim baseline present; hardware M10 not implemented. Benchmarks/results placeholder. No critical security issues. No unsupported claims (explicitly forbidden: theoretical bitrate as achieved, hardware performance, novelty without prior-art). Termination conditions met for RESEARCH class.
+- **Classification:** RESEARCH (Claim ≤1). Justified by explicit CLAIM_STATUS.md, GOVERNANCE.md, simulation-only evidence bound, stubs for advanced modulators, no hardware validation.
+- **Actions performed:** Reconfirmed classification and termination MET. Updated governance docs (this entry + PORTFOLIO_STATUS_REPORT.md + OPERATOR_QUEUE.md). No code mutations in acoustic-token-modem. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** M10 speaker/mic measurements remain future/operator-gated. Prior-art survey template. Empty benchmark results until measured.
+- **Evidence:** Live recursive tree (70 entries), README.md, CLAIM_STATUS.md, GOVERNANCE.md, pyproject.toml, pytest.yml. Code/CI > docs hierarchy observed. Deterministic verification of structure and claim caps.
+
 ## 2026-11-29T15:30Z — Master Directive v3.0 Portfolio Completion & Governance Sweep
 - **Scope:** Full inventory of user:beyond-repair (90 repos) + mandatory live verification of pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
 - **Repositories reviewed:** All 90 via GitHub search (total_count=90, incomplete_results=false); deep CI/tree/releases on pillars
