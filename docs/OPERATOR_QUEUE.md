@@ -1,10 +1,10 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-29T19:02Z
+**Last Updated:** 2026-11-29T19:11Z
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; Project-Cold-Boot reconfirmed this cycle).
-- GAP-CI-002: Observe first remote CI run for nexuscommand2 after workflow addition (recommended next).
+- GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (recommended next; CI run 46293511447 failed on npm test after typecheck success).
 - Optional: Clean SEEM-2.0 GitHub description of legacy AGI language (README/CLAIM_STATUS already correct).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce and atomicdreamlabs.
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready.
@@ -13,7 +13,7 @@
 - AtomicNexusAI: Orphan root trees (utils/, security/ etc.) remain historical leftovers; deletion operator-gated only (RESEARCH termination MET).
 - acoustic-token-modem: M10 hardware speaker/mic measurements remain future/operator-gated (RESEARCH termination MET for simulation class; no action required).
 - mend: CI workflow added 2026-11-29; observe first run conclusion (pending). Lint errors pre-existing.
-- nexuscommand2: CI workflow added 2026-11-29; observe first run conclusion (pending). .data/ historical cleanup optional.
+- nexuscommand2: CI workflow added 2026-11-29; first run failed (GAP-CI-003). .data/ historical cleanup optional.
 - Project-Cold-Boot: Godot headless smoke remains local/operator-gated (RESEARCH termination MET for structural class; no action required).
 
 ## Destructive / High-Risk (none pending)
