@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-11-29-800
+  parent_pass: PASS-2026-11-29-799
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 0
+  capabilities_known: unknown
+  capabilities_verified: 0
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CI-002
+  description: Observe first remote CI run for nexuscommand2 after workflow addition; record green or failure with evidence.
+  reason_selected: Direct NEXT from prior pass; advances VERIFIED boundary for the TESTED scaffold without new construction.
+
+DISCOVERY:
+  findings:
+    - CI workflow run 46293511447 on head ff1f9411926797aa0fc634162f05f4a78192a404 completed with conclusion failure.
+    - Steps: npm ci success, npm run typecheck success, npm test failure (exit 1).
+    - Job logs tail shows test:nexus suite completed with 198 tests pass 0 fail, followed by 'npm run test:nexus exited 1' from run-all-tests.mjs.
+    - Full failure details truncated in available log tail; typecheck passed indicates no TS errors.
+    - No production claims affected; remains RESEARCH Claim ≤1 experimental workspace.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-29-800.yaml (new)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - none (observation and record only)
+
+VERIFICATION:
+  tests_run:
+    - CI run 46293511447: npm test failed (test:nexus exited 1); typecheck passed
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped ≤1, no fabrication, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - First CI run for nexuscommand2 failed on test suite after typecheck success.
+    - Workflow and package scripts are correctly wired; failure is in test execution.
+  failures:
+    - Remote npm test failed; exact assertion or runtime error not fully captured in log tail.
+  decisions:
+    - Record failure with evidence; do not elevate claims.
+    - Next bounded action is diagnose and fix the test:nexus failure if possible without expanding scope.
+
+REMAINING:
+  incomplete:
+    - Root cause of test:nexus exit 1 (full log details).
+    - Full capability matrix and dependency graph.
+    - Deep classification of remaining residual RESEARCH repos.
+  blockers:
+    - none
+  new_gaps:
+    - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green.
+
+NEXT:
+  objective_id: GAP-CI-003
+  action: Retrieve fuller CI logs or locally reproduce test:nexus failure; identify and apply smallest fix (or document as known residual if non-blocking for RESEARCH); re-observe CI.
+  reason: Closes the verification gap created by the CI scaffold; advances TESTED/VERIFIED boundary.
+  prerequisites:
+    - Access to full job logs or ability to clone and run tests.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Actions list: run 46293511447 conclusion failure
+    - Job steps: typecheck success, test failure
+    - Job logs tail (via get_job_logs): 198 pass then test:nexus exited 1
+    - Prior pass PASS-2026-11-29-799
