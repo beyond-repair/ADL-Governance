@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-11-29T19:11Z — Basilisk Recursive Continuation (PASS-2026-11-29-800)
+- **Selected objective:** GAP-CI-002 — Observe first remote CI run for nexuscommand2 after workflow addition.
+- **Phase:** DISCOVER → VERIFY → PERSIST
+- **Findings:** CI run 46293511447 on head ff1f941 concluded failure. npm ci and typecheck succeeded; npm test failed (test:nexus exited 1). Log tail shows 198 tests pass then exit. Remains RESEARCH Claim ≤1. No claim elevation.
+- **Actions performed:** Recorded PASS-2026-11-29-800.yaml. No code changes to nexuscommand2. History preserved.
+- **Residual:** Root cause of test failure (GAP-CI-003). Full graphs remain open.
+- **Evidence:** Actions list, job steps, job logs tail via API. Commit c9d5dd35328e7c5ab06e6c75e758c7170ac5a1f0.
+
 ## 2026-11-29T19:02Z — Randomized Portfolio Completion Sweep (Project-Cold-Boot)
 - **Selected repository:** beyond-repair/Project-Cold-Boot (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
