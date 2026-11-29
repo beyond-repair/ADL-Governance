@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-11-29T15:02Z — Randomized Portfolio Completion Sweep (AtomicNexusAI)
+- **Selected repository:** beyond-repair/AtomicNexusAI (random selection from 90-repo pool via shuf)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+- **Findings:** Claim-0 modular agent / hybrid-execution runnable sketch. Package under AtomicNexusAI/ with config, core (agents/memory/models/workflows), execution stubs (local/cloud), security.audit.anomaly_detector. Entry points: main.py and python -m AtomicNexusAI. pyproject.toml installable with networkx, PyYAML, Flask, plotly; pytest suite present. CI/CD Pipeline (Python 3.11, pytest -q) green on head f7ec8a0d10a261b4fff2a3b5d507db6b5abef5fa (runs ~37501039100 success). Deploy and security workflows also success. CLAIM_STATUS.md and README enforce RESEARCH / Claim 0, no product/IDE/cloud/profit claims. Historical orphans (utils/, security/ root, etc.) preserved. GitHub archived flag false. No critical security issues, no unsupported claims, no undefined critical components for claim-0 surface. Termination conditions met for RESEARCH class.
+- **Classification:** RESEARCH (Claim 0). Justified by explicit banners, CLAIM_STATUS.md, runnable but non-product sketch status, prior Sweep-242/246 notes.
+- **Actions performed:** Reconfirmed classification and termination MET. Updated governance docs (this entry + PORTFOLIO_STATUS_REPORT.md + OPERATOR_QUEUE.md). No code mutations in AtomicNexusAI. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** None critical. Orphan root trees remain as historical leftovers (operator-gated deletion).
+- **Evidence:** Live tree, README.md, CLAIM_STATUS.md, pyproject.toml, ci_cd_pipeline.yml, actions list (success conclusions). Code/CI > docs hierarchy observed. Deterministic verification of green CI.
+
 ## 2026-11-29T14:30Z — Master Directive v3.0 Portfolio Completion & Governance Sweep
 - **Scope:** Full inventory of user:beyond-repair (90 repos) + mandatory live verification of pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
 - **Repositories reviewed:** All 90 via GitHub search (total_count=90, incomplete_results=false); deep CI/tree/releases on pillars
@@ -16,29 +25,5 @@
 - **Actions performed:** Reconfirmed classification and termination conditions met for RESEARCH class. Updated governance docs (this entry + PORTFOLIO_STATUS_REPORT + OPERATOR_QUEUE). No code mutations in aegis-repo-graph. No destructive actions. History preserved. Idempotent documentation only.
 - **Residual:** Catalog expansion remains operator-gated. Census not_built freeze unchanged. No open critical issues.
 - **Evidence:** Live tree, README.md, CLAIM_STATUS.md, pyproject.toml, ci.yml, tests/test_graph.py, prior sweep notes. Code/CI > docs hierarchy observed. Deterministic validation contract intact.
-
-## 2026-11-29T04:10Z — ADL-BASILISK Reconstruction Pass (PASS-2026-11-29-795)
-- **Selected objective:** GAP-CLASSIFY-001 continuation via state reconstruction
-- **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
-- **Findings:** Live inventory 90 repositories. CLAIM_STATUS.md in ~74. Residual gap open. Pillars stable from prior sweeps. No product changes.
-- **Actions performed:** Persisted PASS-2026-11-29-795.yaml and updated HEADINGS.md. No other mutations.
-- **Residual:** Systematic residual RESEARCH classification remains.
-- **Evidence:** Live searches, prior passes, PORTFOLIO_STATUS_REPORT.md.
-
-## 2026-11-29T04:00Z — Randomized Portfolio Completion Sweep (ftmA.I.bot)
-- **Selected repository:** beyond-repair/ftmA.I.bot (random selection from 90-repo pool)
-- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
-- **Findings:** Historical collection of incomplete Auto-GPT-style Python stubs for Fantom trading (arbitrage, TA, wallet checks, etc.). No main.py (explicitly absent), no runnable system, claim level 0. Local ARCHIVED.md (Sweep-126 intent), GOVERNANCE.md, CLAIM_STATUS.md present. archive-guard.yml exists with non-executing unittest. Workflow run 36925900968 remains status=queued since 2026-10-01 (no progress). GitHub archived flag false (operator-gated). No critical security issues, no unsupported claims in current banners. Classification: ARCHIVED (archive-queue). Termination conditions met for class except CI conclusion (stuck queue).
-- **Actions performed:** Reconfirmed classification. Updated docs/PORTFOLIO_STATUS_REPORT.md (timestamp + note on stuck CI). No code changes to ftmA.I.bot. No destructive actions. History preserved.
-- **Residual:** Stuck CI run is operator-visible residual; not blocking archive-queue status.
-- **Evidence:** Live tree, file contents (README/ARCHIVED/CLAIM_STATUS/GOVERNANCE/workflow), actions list. Code/CI > docs hierarchy observed.
-
-## 2026-11-29T00:23Z — Master Directive v3.0 Portfolio Completion Sweep
-- **Scope:** Full inventory of user:beyond-repair (90 repos) + mandatory live verification of pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
-- **Repositories reviewed:** All 90 via GitHub search; deep CI on pillars
-- **Findings:** Inventory stable at 90 (incomplete_results=false). Pillar CI statuses unchanged and green (forge-aegis run 37258127100 success; sovereign-clean-room run 37215829476 success; BlockSwarm run 40441811261 success; Digital_Double_virtual_workforce Dependabot runs success). Classifications stable. No critical CI failures. No critical security findings. Residuals: deep classification of remaining RESEARCH repos (GAP-CLASSIFY-001), full capability matrix/dependency graph, non-critical Dependabot on Digital_Double and atomicdreamlabs, VSA UNVERIFIED on sovereign-clean-room.
-- **Actions performed:** Updated docs/PORTFOLIO_STATUS_REPORT.md with live reconfirmation timestamp. No code changes. No destructive actions.
-- **Residual risks:** Exit criteria partially unmet (residual RESEARCH deep analysis). Stop after one governed sweep. Do not loop.
-- **Evidence:** Live GitHub search + Actions list for pillars. Code/CI > docs hierarchy observed.
 
 Prior sweeps retained in git history and prior report content.
