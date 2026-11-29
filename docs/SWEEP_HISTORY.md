@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-11-29T04:10Z — ADL-BASILISK Reconstruction Pass (PASS-2026-11-29-795)
+- **Selected objective:** GAP-CLASSIFY-001 continuation via state reconstruction
+- **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
+- **Findings:** Live inventory 90 repositories. CLAIM_STATUS.md in ~74. Residual gap open. Pillars stable from prior sweeps. No product changes.
+- **Actions performed:** Persisted PASS-2026-11-29-795.yaml and updated HEADINGS.md. No other mutations.
+- **Residual:** Systematic residual RESEARCH classification remains.
+- **Evidence:** Live searches, prior passes, PORTFOLIO_STATUS_REPORT.md.
+
 ## 2026-11-29T04:00Z — Randomized Portfolio Completion Sweep (ftmA.I.bot)
 - **Selected repository:** beyond-repair/ftmA.I.bot (random selection from 90-repo pool)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
