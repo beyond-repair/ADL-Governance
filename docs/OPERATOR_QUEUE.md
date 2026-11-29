@@ -1,9 +1,10 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-29T18:02Z
+**Last Updated:** 2026-11-29T18:09Z
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (recommended next bounded governed action).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; nexuscommand2 CI advanced this pass).
+- GAP-CI-002: Observe first remote CI run for nexuscommand2 after workflow addition (recommended next).
 - Optional: Clean SEEM-2.0 GitHub description of legacy AGI language (README/CLAIM_STATUS already correct).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce and atomicdreamlabs.
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready.
@@ -12,6 +13,7 @@
 - AtomicNexusAI: Orphan root trees (utils/, security/ etc.) remain historical leftovers; deletion operator-gated only (RESEARCH termination MET).
 - acoustic-token-modem: M10 hardware speaker/mic measurements remain future/operator-gated (RESEARCH termination MET for simulation class; no action required).
 - mend: CI workflow added 2026-11-29; observe first run conclusion (pending). Lint errors pre-existing.
+- nexuscommand2: CI workflow added 2026-11-29; observe first run conclusion (pending). .data/ historical cleanup optional.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0).
