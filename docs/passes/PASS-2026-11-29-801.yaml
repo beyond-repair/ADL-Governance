@@ -1,0 +1,79 @@
+PASS:
+  id: PASS-2026-11-29-801
+  parent_pass: PASS-2026-11-29-800
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 0
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CI-003
+  description: Attempt diagnosis of nexuscommand2 test:nexus non-zero exit after reported 0 failures; record evidence and residual.
+  reason_selected: Direct NEXT from PASS-2026-11-29-800; advances verification boundary for the CI scaffold.
+
+DISCOVERY:
+  findings:
+    - CI workflow (ci.yml) uses Node 22; sandbox environment has Node 20.20.2 only.
+    - Local clone + npm ci succeeded; npm run test:nexus failed immediately with "node: bad option: --experimental-strip-types" (Node 20 lacks the flag present in Node 22+).
+    - Sandbox apt/nodesource install blocked by permission (setgroups/seteuid failures); cannot elevate to Node 22 in this environment.
+    - Prior pass confirmed remote Node 22 run reported 198 tests pass 0 fail then exited 1 from run-all-tests.mjs spawn.
+    - run-all-tests.mjs correctly propagates non-zero from child suites.
+    - No code change applied; diagnosis incomplete without Node 22 reproduction.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-29-801.yaml (new)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Persistent record of diagnosis attempt and environment constraint
+
+VERIFICATION:
+  tests_run:
+    - local Node 20: test:nexus failed on missing --experimental-strip-types flag (expected)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped, no fabrication, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - GAP-CI-003 residual confirmed; full root-cause requires Node >=22.12 environment.
+    - CI is correctly configured for Node 22; local sandbox mismatch is the current blocker for reproduction.
+  failures:
+    - Could not reproduce the exact exit-1-with-0-fail behavior locally due to Node version.
+  decisions:
+    - Do not modify nexuscommand2 without verified reproduction.
+    - Record environment constraint as persistent knowledge.
+
+REMAINING:
+  incomplete:
+    - Root cause of test:nexus exit 1 on Node 22 despite 0 failed tests.
+    - Full capability matrix and dependency graph.
+    - Deep classification of remaining residual RESEARCH repos (GAP-CLASSIFY-001).
+  blockers:
+    - Sandbox lacks Node 22 and cannot install it due to permission restrictions.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-003
+  action: Reproduce test:nexus under Node 22 (local or alternative runner) to capture full stderr/exit reason; apply smallest fix if non-zero is spurious, or document as known residual if non-blocking for RESEARCH claim ≤1.
+  reason: Completes the verification loop for the CI scaffold added in prior passes.
+  prerequisites:
+    - Node >=22.12 environment or full job logs from run 46293511447.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Clone of nexuscommand2 at head ff1f9411926797aa0fc634162f05f4a78192a404
+    - npm ci success on Node 20
+    - npm run test:nexus error: bad option --experimental-strip-types
+    - Prior PASS-2026-11-29-800 CI observation
+    - ci.yml Node 22 specification
