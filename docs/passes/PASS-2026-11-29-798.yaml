@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-11-29-798
+  parent_pass: PASS-2026-11-29-797
+
+STATE:
+  global_status: CONTINUATION_AFTER_DISCOVERY
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 0
+  capabilities_verified: 1
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CI-001
+  description: Observe and record remote CI status for nexuscommand; confirm if green after scaffolding.
+  reason_selected: Next action from prior pass PASS-2026-11-29-797 / earlier GAP-CI-001; highest-value verification of recent scaffolding without fabrication.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; inventory ~90 public repositories.
+    - nexuscommand CI workflow exists (.github/workflows/ci.yml: npm ci, typecheck, test on Node 22).
+    - Live Actions page shows 12 workflow runs; latest CI #7 on commit 694e9aa completed successfully (1m 30s).
+    - Prior runs had failures related to sandbox isolation tests; later commits added skips for CI=true cases, leading to green.
+    - Classification remains RESEARCH claim ≤2; no production claims elevated.
+    - Governance pass system and SWEEP_HISTORY active with recent entries today.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-29-798.yaml
+    - docs/SWEEP_HISTORY.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - verified nexuscommand remote CI green (TESTED/VERIFIED boundary advanced for CI scaffold)
+
+VERIFICATION:
+  tests_run:
+    - remote CI observation: latest run success
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped, no fabrication, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - nexuscommand CI is currently green on main (run #7 success).
+    - Sandbox-dependent tests are skipped under CI to achieve green without claiming live isolation.
+  failures:
+    - earlier CI runs failed before skip commits; recorded as knowledge, not current state.
+  decisions:
+    - Close GAP-CI-001 as verified for current head; do not elevate claim level.
+    - Prefer continue on classification residual over new builds.
+
+REMAINING:
+  incomplete:
+    - Full capability matrix and dependency graph.
+    - Deep classification of remaining RESEARCH repos (GAP-CLASSIFY-001).
+  blockers:
+    - none for this verification
+  new_gaps:
+    - none newly discovered this pass
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select one residual RESEARCH repository for deep classification audit (CLAIMED vs IMPLEMENTED vs TESTED vs VERIFIED), update governance docs only if needed, persist next pass.
+  reason: Highest-value remaining progressive gap after CI verification; advances ecosystem model without duplication or claim elevation.
+  prerequisites:
+    - Live inventory access; existing CLAIM_STATUS or README for selected repo.
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - Live browser observation of https://github.com/beyond-repair/nexuscommand/actions (latest CI #7 success on 694e9aa)
+    - Contents of .github/workflows/ci.yml
+    - Prior pass records and SWEEP_HISTORY.md headings
