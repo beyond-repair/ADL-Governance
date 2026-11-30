@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-11-30T01:05Z (UTC) (PASS-2026-11-30-803 — nexuscommand2 reconfirmed RESEARCH, GAP-CI-003 residual)
+**Last Updated:** 2026-11-30T01:22Z (UTC) (PASS-2026-11-30-804 — Pillar live verification reconfirmed: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
 
 **Account:** beyond-repair
 
@@ -16,10 +16,16 @@
 ## Phase-2 Classification (stable)
 **ACTIVE (pillars + governance):** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance
 
-**RESEARCH:** ... **nexuscommand2 (TanStack Start / Vite app-builder-workspace experimental demo, Claim ≤1, CLAIM_STATUS.md + README.md present, local tests, CI added, first run failed on npm test (run 46293511447, test:nexus exited 1 after 198 pass/0 fail), termination MET for class pending green, reconfirmed 2026-11-30T01:05Z)** ...
+**RESEARCH:** ... **nexuscommand2 (TanStack Start / Vite app-builder-workspace experimental demo, Claim ≤1, CLAIM_STATUS.md + README.md present, local tests, CI added, first run failed on npm test (run 46293511447, test:nexus exited 1 after 198 pass/0 fail), termination MET for class pending green, reconfirmed prior cycle)** ...
+
+## Phase-3 Live Verification (this cycle)
+- **forge-aegis**: CI success on main (run 37258127100, head e7188d5). Releases: empty. Tags: empty. Dependabot open: none. Classification ACTIVE retained (software sketch, claim-capped).
+- **sovereign-clean-room**: Recent CI on seem-completion-pass PR (success on 37215829476 after float precision fix; prior failures). Releases: empty. Tags: empty. Dependabot open: none. VSA completeness remains UNVERIFIED. Classification ACTIVE retained.
+- **BlockSwarm**: CI success on main (run 40441811261, head 026c363). Releases: empty. Tags: empty. Dependabot open: none. Classification ACTIVE retained.
+- **Digital_Double_virtual_workforce**: Dependabot updates success on main (runs ~41336110959, head ad0c3bd). Releases: empty. Tags: empty. Dependabot open: medium (vite family, GHSA-rq7h-c2jc-7f22 etc.). Classification ACTIVE retained. Non-critical residuals noted.
 
 ## Residual Findings
-GAP-CI-003: nexuscommand2 test:nexus non-zero exit after 0 failures (reconfirmed this cycle). No critical CI failures otherwise. No critical security findings. 
+GAP-CI-003: nexuscommand2 test:nexus non-zero exit after 0 failures (prior cycle, residual). No critical CI failures on pillars. No critical security findings. Medium Dependabot on Digital_Double_virtual_workforce non-blocking for experimental/dev scope.
 
 **Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos. This cycle inventory and pillar live verification reconfirmed. Inventory defined, classifications stable, no unsupported claims. Stop after one governed sweep. Do not loop.
 
