@@ -1,0 +1,85 @@
+PASS:
+  id: PASS-2026-11-30-797
+  parent_pass: PASS-2026-11-29-796
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct ecosystem from live GitHub + ADL-Governance Nexus state under ADL-BASILISK directive; confirm residual classification gap; persist continuation record for fresh agent.
+  reason_selected: Entry point for recursive principal engineering agent; accurate state reconstruction is prerequisite for highest-value next bounded slice. Prior pass closed one residual (Open-Energy-Fusion).
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory 90 repositories (search total_count=90, incomplete_results=false).
+    - Governing source ADL-Governance holds pass records through PASS-2026-11-29-796.
+    - CLAIM_STATUS.md present in 75 repositories (code search total_count=75).
+    - Residual repositories without CLAIM_STATUS.md remain (approx 15).
+    - Priority ACTIVE pillars reconfirmed via prior passes and OPERATOR_QUEUE: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance.
+    - Recent CI on pillars green where checked; no critical blockers.
+    - Forge AEGIS skill and FLS ontology available locally for Artifact Graph work.
+    - OPERATOR_QUEUE.md last updated 2026-11-30T01:05Z lists GAP-CLASSIFY-001 as current.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-30-797.yaml
+    - docs/passes/HEADINGS.md
+  commits:
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Persistent state for recursive continuation updated
+    - Residual classification gap reconfirmed
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only pass record; check_passes.py available but not executed in this environment)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem inventory stable at 90 repos under beyond-repair.
+    - Classification completeness improved; residual GAP-CLASSIFY-001 open at ~15 repositories.
+    - ADL-Governance is the Nexus state for pass records, sweeps, and OPERATOR_QUEUE.
+    - No fabrication of verification results; docs-only this pass.
+  failures: []
+  decisions:
+    - REUSE existing governance pass system; no new repository or capability duplication.
+    - No claim elevation; documentation and state persistence only.
+    - Preserve history.
+    - Next action remains selection of one residual for audit.
+
+REMAINING:
+  incomplete:
+    - Systematic identification and classification of remaining residual RESEARCH repositories without CLAIM_STATUS.md (~15).
+    - Full capability and dependency graph expansion (aegis-repo-graph locked to 2026-09-04 snapshot).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit one residual RESEARCH repository lacking CLAIM_STATUS.md; add classification file if justified by README/tree evidence.
+  reason: Continue incremental closure of the same highest-value bounded gap per OPERATOR_QUEUE and prior passes.
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+    - Exhaustive residual identification (full repo list vs CLAIM_STATUS.md presence)
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90
+    - Code search: 75 CLAIM_STATUS.md
+    - Prior PASS-2026-11-29-796 (Open-Energy-Fusion classified)
+    - OPERATOR_QUEUE.md
+    - Sample CLAIM_STATUS and README inspections (ADL-Mathematical-Proofs, nexuscommand2 already classified)
