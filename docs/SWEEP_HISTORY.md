@@ -1,5 +1,19 @@
 # Sweep History
 
+## 2026-11-30T01:22Z — Pillar Live Verification Sweep
+- **Scope:** Phase-3 mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. Inventory reconfirmed at 90.
+- **Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN
+- **Findings:**
+  - forge-aegis: CI success (run 37258127100 on e7188d5). No releases/tags. No open Dependabot. ACTIVE retained.
+  - sovereign-clean-room: Recent CI success on PR branch after float precision mitigation (run 37215829476). No releases/tags. No open Dependabot. VSA UNVERIFIED residual. ACTIVE retained.
+  - BlockSwarm: CI success (run 40441811261 on 026c363). No releases/tags. No open Dependabot. ACTIVE retained.
+  - Digital_Double_virtual_workforce: Dependabot success runs on ad0c3bd. No releases/tags. Open medium Dependabot (vite, GHSA-rq7h-c2jc-7f22). ACTIVE retained. Non-critical.
+- **Actions performed:** Live Actions, releases, tags, Dependabot queries. Updated governance docs. No code mutations. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** GAP-CI-003 (nexuscommand2, prior). Medium Dependabot on Digital_Double (non-critical). VSA completeness UNVERIFIED. Deep classification of residual RESEARCH/SUPERSEDED continues as GAP-CLASSIFY-001.
+- **Evidence:** Live GitHub Actions runs, list_releases (empty), list_tags (empty), list_dependabot_alerts. Code/CI > docs hierarchy observed. Deterministic verification.
+
+Prior content retained below for continuity.
+
 ## 2026-11-30T01:05Z — Randomized Portfolio Completion Sweep (nexuscommand2)
 - **Selected repository:** beyond-repair/nexuscommand2 (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
