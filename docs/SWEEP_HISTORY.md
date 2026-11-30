@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-11-30T15:28Z — BASILISK Directive Reconstruction Sweep
+- **Selected objective:** Reconstruct ecosystem upon recursive engineering directive invocation; confirm live inventory and prior state.
+- **Phase:** DISCOVER → AUDIT → MODEL → SELECT SMALL SLICE (classification continuation)
+- **Findings:** Live inventory 90 repositories. ADL-Governance governing with active pass checker and history. Latest PASS-2026-11-30-805 on topological-pinch (RESEARCH confirmed). Pillars and research clusters as previously documented. Recursive loop operational.
+- **Actions performed:** Live get_me, search_repositories, tree/contents on governance, latest pass. Created PASS-2026-11-30-806.yaml. Updated this history. No code changes outside governance docs. History preserved.
+- **Residual:** GAP-CLASSIFY-001 continues. Full graphs residual. Stop after governed pass.
+- **Evidence:** Live GitHub tools, prior pass records, SWEEP_HISTORY consistency.
+
 ## 2026-11-30T10:16Z — Randomized Selection Sweep (-text-informational-fork-protocol-)
 - **Selected repository:** beyond-repair/-text-informational-fork-protocol- (random from portfolio of 90; seed 20261130)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → IMPLEMENT (docs only) → DOCUMENT → GOVERN
