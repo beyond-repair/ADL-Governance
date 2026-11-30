@@ -1,5 +1,15 @@
 # Sweep History
 
+## 2026-11-30T04:00Z — Randomized Selection Sweep (finite-gasket-spectral-derivatives)
+- **Selected repository:** beyond-repair/finite-gasket-spectral-derivatives (random from portfolio of 90)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** RESEARCH / Claim ≤1 confirmed. Extensive finite discrete kernel identities, residue chain exhaustive checks to k≤54 with green local tests and prior CI success. No continuum/selected W/thrust claims. Parent coherence-drive; geometry dep sierpinski-geometry-045. Tree: scripts (CLI, checks), tests (pytest), CI workflow present (kernel.yml runs pytest), CLAIM_STATUS.md detailed, README comprehensive with theorems.
+- **Actions performed:** Live tree, README/CLAIM_STATUS inspection, workflow review. No code mutations in target. History preserved. Idempotent documentation only.
+- **Residual:** GAP-CLASSIFY-001 continues for other residuals. Exact h_n for all n open (residue conjecture). No critical issues. License missing (operator-only per CLAIM_STATUS).
+- **Evidence:** Live GitHub get_file_contents, tree. Code/docs hierarchy. Deterministic verification of classification.
+
+Prior content retained below for continuity.
+
 ## 2026-11-30T03:15Z — Pillar Live Verification Sweep
 - **Scope:** Phase-1 inventory reconfirmation + Phase-3 mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. Full 90-repo census.
 - **Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN
