@@ -1,5 +1,15 @@
 # Sweep History
 
+## 2026-11-30T03:10Z — Deep Classification Sweep (informational-flux-identity / PASS-2026-11-30-804)
+- **Selected repository:** beyond-repair/informational-flux-identity
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** RESEARCH / Claim ≤1 confirmed. Flux identity verified in tests; extensive gasket fractional theorems (AQ etc.) with green CI (run 46344008116 success on 9adacd70). No thrust/continuum claims. Parent coherence-drive.
+- **Actions performed:** Live tree, CLAIM_STATUS, CI workflow and runs. No code mutations in target. Persisted PASS-2026-11-30-804.yaml. History preserved.
+- **Residual:** GAP-CLASSIFY-001 continues.
+- **Evidence:** Live GitHub tree, get_file_contents, Actions list (success).
+
+Prior content retained below for continuity.
+
 ## 2026-11-29T22:05Z EST — Randomized Portfolio Completion Sweep (SEEM-Cognitive_Microservice)
 - **Selected repository:** beyond-repair/SEEM-Cognitive_Microservice (random selection from 90-repo pool via python random.choice)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
