@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-11-30-802
+  parent_pass: PASS-2026-11-29-801
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 1
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: RESIDUAL-CI-coherence-drive
+  description: Observe and confirm first green CI run for coherence-drive pytest workflow added in prior sweep; update governance residual.
+  reason_selected: Closes explicit residual "pending first green run observation" from PORTFOLIO_STATUS_REPORT and SWEEP_HISTORY; highest-value verification boundary available in current environment.
+
+DISCOVERY:
+  findings:
+    - Live Actions list for coherence-drive shows workflow run 46326567346 (push to main, head a2c7df5) completed with conclusion success.
+    - Job "test" succeeded all steps including pytest -q.
+    - Subsequent PR run 46327089534 failed (unrelated to the scaffold residual).
+    - Inventory remains stable at 90 repositories.
+    - Prior residual for coherence-drive CI is now closed.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/PORTFOLIO_STATUS_REPORT.md (updated residual note)
+    - docs/passes/PASS-2026-11-30-802.yaml (new)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Verified CI green for coherence-drive RESEARCH index (Claim ≤2)
+
+VERIFICATION:
+  tests_run:
+    - remote CI run 46326567346: pytest success on Python 3.11
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped, no fabrication, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - coherence-drive CI workflow is functional and green on main.
+    - Residual "pending first green run observation" closed.
+  failures: []
+  decisions:
+    - Document observation and close residual without further code changes.
+    - Next pass should address GAP-CLASSIFY-001 or other open residuals.
+
+REMAINING:
+  incomplete:
+    - Full capability matrix and dependency graph.
+    - Deep classification of remaining residual RESEARCH repos (GAP-CLASSIFY-001).
+    - nexuscommand2 GAP-CI-003 root cause (Node 22 environment required).
+  blockers:
+    - None for this objective.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select one residual RESEARCH repository lacking recent deep audit, inspect tree/CLAIM_STATUS/tests/CI, confirm or update classification, persist pass record.
+  reason: Highest-value open gap from residual findings; advances global model completeness.
+  prerequisites:
+    - Live tree and Actions access for selected repo.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Actions list run 46326567346 conclusion=success
+    - Job steps all success
+    - ci.yml content confirmed
+    - Prior PASS-2026-11-29-801 and PORTFOLIO_STATUS_REPORT residuals
