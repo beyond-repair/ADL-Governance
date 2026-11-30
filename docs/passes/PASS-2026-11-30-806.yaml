@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-11-30-806
+  parent_pass: PASS-2026-11-30-805
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 2
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct current ecosystem from live GitHub and prior Nexus/governance state upon BASILISK recursive directive invocation; confirm inventory and select next residual RESEARCH classification slice.
+  reason_selected: Fresh agent session invoking full recursive loop; highest-value first action is accurate reconstruction before selecting bounded slice, ensuring no stale plan.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 90 public/private repositories via search (total_count=90).
+    - ADL-Governance is the governing constitution repo with active pass system, SWEEP_HISTORY, OPERATOR_QUEUE, claim validation.
+    - Latest prior pass PASS-2026-11-30-805 classified topological-pinch as RESEARCH / Claim ≤1 with green CI.
+    - Portfolio has pillars (forge-aegis ACTIVE but RELEASE_BLOCKED_BY_OPERATOR, Digital_Double_virtual_workforce ACTIVE, etc.) and majority RESEARCH clusters (coherence-drive satellites, agent experiments).
+    - Nexus state partially in ADL-Nexus (RESEARCH) and pass records; no single central runtime Nexus observed in this reconstruction.
+    - Inventory stable; prior sweeps document CI greens and claim caps.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-30-806.yaml (new)
+    - docs/SWEEP_HISTORY.md (updated)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Confirmed live reconstruction of 90-repo ecosystem under ADL-Governance; recursive pass system operational.
+
+VERIFICATION:
+  tests_run:
+    - Not executed this pass; prior CI observations retained from history.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped, no fabrication, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem under active recursive governance via ADL-Governance passes; inventory 90.
+    - GAP-CLASSIFY-001 remains primary open residual for deep classification of RESEARCH repos.
+  failures: []
+  decisions:
+    - Continue incremental classification rather than full matrix this pass.
+    - Next slice: audit one residual RESEARCH repository (e.g. sierpinski-geometry-045).
+
+REMAINING:
+  incomplete:
+    - Full capability matrix, dependency graph, authority graph across all 90.
+    - Deep classification of remaining residual RESEARCH/SUPERSEDED.
+    - nexuscommand2 GAP-CI-003.
+  blockers:
+    - None for this reconstruction.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and deep-audit next residual RESEARCH repository (sierpinski-geometry-045 or equivalent from prior next), inspect tree/CLAIM_STATUS/tests/CI, confirm classification, persist pass.
+  reason: Advances the open classification gap one bounded slice; follows prior NEXT action.
+  prerequisites:
+    - Live access to selected repository tree and Actions.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Live github___get_me, search_repositories (total 90)
+    - ADL-Governance tree, README, SWEEP_HISTORY, OPERATOR_QUEUE, latest PASS-2026-11-30-805
+    - Prior pass records up to 805
