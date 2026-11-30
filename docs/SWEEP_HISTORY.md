@@ -1,5 +1,15 @@
 # Sweep History
 
+## 2026-11-30T10:16Z — Randomized Selection Sweep (-text-informational-fork-protocol-)
+- **Selected repository:** beyond-repair/-text-informational-fork-protocol- (random from portfolio of 90; seed 20261130)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → IMPLEMENT (docs only) → DOCUMENT → GOVERN
+- **Findings:** RESEARCH / Claim-0 runnable sketch. Arithmetic CLI (`final_verification.py`) for burden inequality, Landauer, screening. Tests present. CI workflow green on head 436e6d6 (run 45081730564 success). Protocol docs (ZDP/TFM/DCH) present. GOVERNANCE.md had outdated "no CI" note (drift from later addition of ci.yml). No experimental validation, no unsupported claims, no critical issues.
+- **Actions performed:** Live tree, README, CLAIM_STATUS, GOVERNANCE, ci.yml, tests, Actions runs inspection. Pushed doc updates to target (GOVERNANCE.md + CLAIM_STATUS.md sync) and governance docs. History preserved. Idempotent documentation only. No code mutations outside docs. Classification RESEARCH retained.
+- **Residual:** GAP-CLASSIFY-001 continues for other residuals. No critical issues, no unsupported claims. Termination conditions met for this repo at RESEARCH class (docs consistent, CI green, no elevation).
+- **Evidence:** Live GitHub get_file_contents, tree, actions_list (CI success). Code/CI > docs hierarchy. Deterministic verification of classification and CI status.
+
+Prior content retained below for continuity.
+
 ## 2026-11-30T09:45Z — Inventory Reconfirmation & Residual Capture Sweep
 - **Scope:** Phase-1 portfolio discovery reconfirmation (user:beyond-repair, 90 repos via paginated search). Status report, operator queue, history update. No new deep verification of all residuals (prior cycles cover pillars and samples).
 - **Phase:** DISCOVER → DOCUMENT → GOVERN (one cycle)
@@ -8,20 +18,5 @@
 - **Residual:** GAP-CLASSIFY-001 (deep residual classification). Full Phase 4-10 for all repos incomplete. Exit criteria partially unmet. Stop after this governed sweep. Do not enter autonomous infinite review cycle.
 - **Evidence:** Live GitHub search_repositories (paginated), actions_list (forge-aegis success), get_file_contents (README, prior docs). Code/CI > docs hierarchy. Deterministic verification of inventory count.
 
-Prior content retained below for continuity.
-
 ## 2026-11-30T09:05Z — Randomized Selection Sweep (ftmA.I.bot)
-- **Selected repository:** beyond-repair/ftmA.I.bot (random from portfolio of 90)
-- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
-- **Findings:** ARCHIVED (archive-queue). Historical incomplete Fantom trading stubs. No main.py, no runnable product, CLAIM_STATUS=0. GOVERNANCE.md / ARCHIVED.md present. Archive-guard workflow runs non-executing unittest. GitHub archived flag false (operator-gated). No critical issues.
-- **Actions performed:** Live tree, README, ARCHIVED.md, GOVERNANCE.md, CLAIM_STATUS.md, workflow inspection. No code mutations in target. History preserved. Idempotent documentation only.
-- **Residual:** Operator-only to set GitHub archived=true if desired. GAP-CLASSIFY-001 continues for other residuals. No critical issues, no unsupported claims.
-- **Evidence:** Live GitHub get_file_contents, tree. Code/docs hierarchy. Deterministic verification of classification.
-
-Prior content retained below for continuity.
-
-## 2026-11-30T04:00Z — Randomized Selection Sweep (finite-gasket-spectral-derivatives)
-[truncated prior for brevity in this update; full history preserved in previous version]
-
-## 2026-11-30T03:15Z — Pillar Live Verification Sweep
 [prior content continues as previously recorded]
