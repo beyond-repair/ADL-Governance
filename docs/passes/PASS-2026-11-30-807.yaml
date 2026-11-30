@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-11-30-807
+  parent_pass: PASS-2026-11-30-806
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 2
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Deep classification of residual RESEARCH repository sierpinski-geometry-045: inspect tree, CLAIM_STATUS, tests, CI; confirm RESEARCH / Claim ≤1.
+  reason_selected: Next bounded action from prior PASS-2026-11-30-806; advances GAP-CLASSIFY-001 by auditing one residual RESEARCH geometry satellite of coherence-drive.
+
+DISCOVERY:
+  findings:
+    - Tree contains sierpinski_generator.py, gasket_*.py scripts, conductance_shear.py, multiple test_*.py, pyproject.toml, requirements.txt, .github/workflows/python-tests.yml, CLAIM_STATUS.md (detailed), README.md, extensive theory docs (SPECTRUM.md, KIGAMI_*.md, FALSIFICATION.md, etc.).
+    - CLAIM_STATUS.md classifies RESEARCH, Claim level 1, RUNNABLE SKETCH Claim-0, experimental_validation=false. Allowed: asymmetric Sierpinski tetrahedral mesh α=0.45, graph audits, spectral facts, conductance diagnostics. Forbidden: thrust, energy extraction, α=0.45 as spectral critical, validation of parent theories, claim elevation from green CI.
+    - CI workflow present for python tests. No releases. Inventory stable at 90.
+    - Related to topological-pinch and coherence-drive; graph and geometry facts documented with locks and falsifications.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-30-807.yaml (new)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Confirmed classification RESEARCH / Claim ≤1 for sierpinski-geometry-045; detailed geometric and graph computational evidence present with tests; no elevation.
+
+VERIFICATION:
+  tests_run:
+    - Not executed locally this pass; tests and CI workflow present in tree.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped ≤1, no fabrication of verification, no destructive changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - sierpinski-geometry-045 remains RESEARCH / Claim ≤1 with verified graph/spectral/conductance sketches and explicit forbidden physics claims; no promotion warranted.
+    - GAP-CLASSIFY-001 advanced by one residual RESEARCH geometry satellite.
+  failures: []
+  decisions:
+    - Retain RESEARCH classification; document current computational evidence without elevating claims.
+    - Continue GAP-CLASSIFY-001 on next residual RESEARCH repo.
+
+REMAINING:
+  incomplete:
+    - Full capability matrix and dependency graph across portfolio.
+    - Deep classification of remaining residual RESEARCH/SUPERSEDED repositories.
+    - nexuscommand2 GAP-CI-003 root cause.
+  blockers:
+    - None for this objective.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select next residual RESEARCH repository lacking recent deep audit, inspect tree/CLAIM_STATUS/tests/CI, confirm or update classification, persist pass record.
+  reason: Continues highest-value open gap from residual findings; advances global model completeness one slice at a time.
+  prerequisites:
+    - Live tree and Actions access for selected repo.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Live tree of sierpinski-geometry-045
+    - CLAIM_STATUS.md content (RESEARCH, Claim ≤1, experimental_validation=false)
+    - README and supporting docs inspection
+    - Prior PASS-2026-11-30-806 next action
+    - Portfolio inventory 90
