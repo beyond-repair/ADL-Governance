@@ -1,20 +1,21 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-30T09:05Z
+**Last Updated:** 2026-11-30T09:45Z
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars and inventory reconfirmed; ftmA.I.bot confirmed ARCHIVED/archive-queue this cycle).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars and inventory reconfirmed this cycle; prior: ftmA.I.bot ARCHIVED intent, finite-gasket RESEARCH).
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready.
 - finite-gasket-spectral-derivatives: License choice operator-only (no LICENSE in tree). Residue conjecture for exact h_n all n remains open (research).
 - ftmA.I.bot: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED intent documented). No further action required.
+- Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report).
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 
 ## Destructive / High-Risk (none pending)
-No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0).
+No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite).
 
-Evidence hierarchy enforced. No unsupported claims.
+Evidence hierarchy enforced. No unsupported claims. One governed sweep complete; residuals recorded; stop.
