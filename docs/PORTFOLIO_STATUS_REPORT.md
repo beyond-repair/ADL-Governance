@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-11-30T04:00Z (Sweep-2026-11-30-0400 — Randomized finite-gasket-spectral-derivatives)
+**Last Updated:** 2026-11-30T09:05Z (Sweep-2026-11-30-0905 — Randomized ftmA.I.bot)
 
 **Account:** beyond-repair
 
@@ -20,10 +20,11 @@
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: ftmA.I.bot confirmed archive-queue (CLAIM 0, incomplete stubs, archive-guard CI).
 
 ## Phase-3 Live Verification (this cycle)
-- **finite-gasket-spectral-derivatives**: RESEARCH retained. Tree verified with scripts/, tests/, .github/workflows/kernel.yml (pytest), CLAIM_STATUS.md (detailed up to k=54), comprehensive README. No releases/tags noted. Claim ≤1 enforced; no continuum/selected W/force. Prior CI success referenced in CLAIM_STATUS.
+- **ftmA.I.bot**: ARCHIVED (archive-queue). Historical incomplete Fantom trading stubs. No main.py, no runnable product, CLAIM_STATUS=0. GOVERNANCE.md / ARCHIVED.md present. Archive-guard workflow runs non-executing unittest. GitHub archived flag false (operator-gated). No critical issues.
+- Prior: finite-gasket-spectral-derivatives RESEARCH retained.
 - Prior pillars reconfirmed in previous cycle (see history).
 
 ## Residual Findings
@@ -31,7 +32,7 @@ GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED
 GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle).
 No critical CI failures on this selection or pillars. No critical security findings. License missing in selected repo (operator-only).
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos. This cycle inventory and selected RESEARCH live verification reconfirmed. Inventory defined, classifications stable, no unsupported claims. Stop after one governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos. This cycle inventory and selected ARCHIVED live verification reconfirmed. Inventory defined, classifications stable, no unsupported claims. Stop after one governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims.
