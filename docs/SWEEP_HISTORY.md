@@ -1,5 +1,16 @@
 # Sweep History
 
+## 2026-11-30T02:05Z — Randomized Portfolio Completion Sweep (ftmA.I.bot)
+- **Selected repository:** beyond-repair/ftmA.I.bot (random selection from 90-repo pool via python random.choice with seed)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
+- **Findings:** Historical collection of incomplete Auto-GPT-style Python stubs for Fantom trading, arbitrage, wallet checks. No main.py, no coherent runnable system. Local ARCHIVED.md (Sweep-126) and CLAIM_STATUS.md / GOVERNANCE.md enforce RESEARCH (archive-queue) / Claim 0. Non-executing archive-guard tests and workflow present. Two Actions runs for archive-guard remain status=queued (36925900968 since 2026-10-01; new 46338308471 triggered this cycle also queued). Cancel of old run returns 409. GitHub archived flag false (operator-gated). No unsupported claims, no critical security, no live keys. Listed in archive_queue.md.
+- **Classification:** RESEARCH (archive-queue, Claim 0). Justified by CLAIM_STATUS.md, GOVERNANCE.md, ARCHIVED.md intent, absence of entrypoint/runnable product, and claim caps. Termination conditions MET for class. GitHub archive flag remains operator-only.
+- **Actions performed:** Live tree, key docs (README, ARCHIVED, CLAIM_STATUS, GOVERNANCE, tests, workflow), Actions status check, attempted cancel (failed 409), triggered new workflow run (queued). Updated governance docs. No code mutations in ftmA.I.bot. No destructive actions. History preserved. Idempotent documentation only.
+- **Residual:** Stuck queued archive-guard runs (non-blocking). GitHub archived=true remains operator-gated (see archive_queue.md).
+- **Evidence:** Live tree, docs, Actions runs (queued), archive_queue.md. Code/docs > claims. Deterministic verification of claim caps and invariants.
+
+Prior content retained below for continuity.
+
 ## 2026-11-30T01:22Z — Pillar Live Verification Sweep
 - **Scope:** Phase-3 mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. Inventory reconfirmed at 90.
 - **Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN
