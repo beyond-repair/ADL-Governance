@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-11-30T16:11Z — Randomized Selection Sweep (scale-functional-I)
+- **Selected repository:** beyond-repair/scale-functional-I (random from portfolio of 90)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** RESEARCH / Claim level 1. Declared scale functional I = Perimeter / sqrt(Area), beta_I = dI / d ln w. No zero of beta_I on tested dumbbell families (Neumann/Dirichlet). Lattice Seeley proxy rejected (a0 < 0). experimental_validation=false, thrust_validated=false, energy_extraction_validated=false. Tests present. CI workflow green on head be0758a (run 38651508445 success). Docs consistent (README, CLAIM_STATUS, RESULT, FUNCTIONAL). No experimental validation, no unsupported claims, no critical issues.
+- **Actions performed:** Live tree, README, CLAIM_STATUS, RESULT, ci.yml, Actions runs inspection. Updated PORTFOLIO_STATUS_REPORT.md and this history. History preserved. Idempotent documentation only. No code mutations outside governance docs. Classification RESEARCH retained.
+- **Residual:** GAP-CLASSIFY-001 continues for other residuals. No critical issues, no unsupported claims. Termination conditions met for this repo at RESEARCH class (docs consistent, CI green, no elevation).
+- **Evidence:** Live GitHub get_file_contents, tree, actions_list (CI success). Code/CI > docs hierarchy. Deterministic verification of classification and CI status.
+
 ## 2026-11-30T15:45Z — Key Pillars Live Verification Sweep
 - **Scope:** Phase-1 inventory reconfirmation + Phase-3 mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
 - **Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN (one cycle)
