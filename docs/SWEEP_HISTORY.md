@@ -1,5 +1,15 @@
 # Sweep History
 
+## 2026-11-30T09:05Z — Randomized Selection Sweep (ftmA.I.bot)
+- **Selected repository:** beyond-repair/ftmA.I.bot (random from portfolio of 90)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** ARCHIVED (archive-queue intent). Historical collection of incomplete Auto-GPT-style Python stubs for Fantom trading experiments. No main.py, no coherent runnable system, no product claims. CLAIM_STATUS=0. GOVERNANCE.md notes RESEARCH (archive-queue) with GitHub archived flag false (operator-gated). ARCHIVED.md from Sweep-126. Archive-guard CI workflow present (unittest invariants, non-executing). Tree consists of many small stub scripts, CSV samples, installers, and tests/test_archive_invariants.py.
+- **Actions performed:** Live tree, README, ARCHIVED.md, GOVERNANCE.md, CLAIM_STATUS.md, workflow inspection. No code mutations in target. History preserved. Idempotent documentation only.
+- **Residual:** Operator-only to set GitHub archived=true if desired. GAP-CLASSIFY-001 continues for other residuals. No critical issues, no unsupported claims.
+- **Evidence:** Live GitHub get_file_contents, tree. Code/docs hierarchy. Deterministic verification of classification.
+
+Prior content retained below for continuity.
+
 ## 2026-11-30T04:00Z — Randomized Selection Sweep (finite-gasket-spectral-derivatives)
 - **Selected repository:** beyond-repair/finite-gasket-spectral-derivatives (random from portfolio of 90)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
