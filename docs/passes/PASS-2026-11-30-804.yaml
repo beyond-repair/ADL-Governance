@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-11-30-804
+  parent_pass: PASS-2026-11-30-803
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: 2
+  gaps_remaining: many
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Deep classification of residual RESEARCH repository informational-flux-identity: inspect tree, CLAIM_STATUS, tests, CI; confirm RESEARCH / Claim ≤1.
+  reason_selected: Next bounded action from prior PASS-2026-11-30-803; advances GAP-CLASSIFY-001 by auditing one high-complexity RESEARCH satellite of coherence-drive.
+
+DISCOVERY:
+  findings:
+    - Tree contains scripts/ (flux_identity.py, cli.py, numerous gasket_fractional_*.py theorem scripts), tests/ (test_flux_identity.py, test_cli.py), pyproject.toml, .github/workflows/ci.yml, CLAIM_STATUS.md (very large), README.md (large), GASKET.md, witness.json, docs/.
+    - CLAIM_STATUS.md classifies RESEARCH, Claim ceiling 1 (finite-rectangle algebraic identity plus explicit integer witness). Verified flux identity (signed outward flux = summed cell divergence), 16x16 witness, 1D summation-by-parts. Extensive theorems on fractional gasket norms (Theorem AQ et al. settling limits, floors >0 for α=0.45, no continuum/thrust). No laboratory thrust, selected W, continuum limit, gasket force claimed.
+    - CI workflow ci.yml runs unittest on tests/test_flux_identity.py with numpy on Python 3.12. Recent runs (latest #177 on head 9adacd70) success. Parent: coherence-drive.
+    - Inventory stable at 90 repositories.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-30-804.yaml (new)
+    - docs/SWEEP_HISTORY.md (updated)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Confirmed classification RESEARCH / Claim ≤1 for informational-flux-identity; fractional norm theorems and flux identity verified present with green CI.
+
+VERIFICATION:
+  tests_run:
+    - Not executed locally this pass; CI success observed on head (run 46344008116 success).
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history-preserving, claim-capped ≤1, no fabrication of verification, no destructive changes, RESEARCH termination conditions met for class)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - informational-flux-identity remains RESEARCH / Claim ≤1 with verified flux identity and extensive fractional gasket computational evidence; no promotion warranted.
+    - GAP-CLASSIFY-001 advanced by one residual RESEARCH satellite.
+  failures: []
+  decisions:
+    - Retain RESEARCH classification; document current theorem frontier without elevating claims.
+    - Continue GAP-CLASSIFY-001 on next residual RESEARCH repo.
+
+REMAINING:
+  incomplete:
+    - Full capability matrix and dependency graph across portfolio.
+    - Deep classification of remaining residual RESEARCH/SUPERSEDED repositories.
+    - nexuscommand2 GAP-CI-003 root cause.
+  blockers:
+    - None for this objective.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select next residual RESEARCH repository lacking recent deep audit (e.g. topological-pinch), inspect tree/CLAIM_STATUS/tests/CI, confirm or update classification, persist pass record.
+  reason: Continues highest-value open gap from residual findings; advances global model completeness one slice at a time.
+  prerequisites:
+    - Live tree and Actions access for selected repo.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Live tree of informational-flux-identity
+    - CLAIM_STATUS.md content (RESEARCH, Claim ≤1)
+    - CI runs success (latest 46344008116)
+    - Prior PASS-2026-11-30-803 next action
+    - Portfolio inventory 90
