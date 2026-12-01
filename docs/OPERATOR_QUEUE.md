@@ -1,12 +1,12 @@
 # Operator Queue
 
-**Last Updated:** 2026-11-30T23:20Z
+**Last Updated:** 2026-11-30T21:23 EST
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars and samples live-verified in prior cycles).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars live-verified this cycle: CI/releases/tags/docs checked).
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
-- Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
-- sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready.
+- Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
+- sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch.
 - finite-gasket-spectral-derivatives: License choice operator-only (no LICENSE in tree). Residue conjecture for exact h_n all n remains open (research).
 - ftmA.I.bot: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED intent documented). No further action required.
 - test: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / ARCHIVE QUEUE documented). Termination MET. No further action required.
@@ -17,6 +17,6 @@
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite).
+None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite). Recent form-data pin closed one CVE.
 
 Evidence hierarchy enforced. No unsupported claims. One governed sweep complete; residuals recorded; stop.
