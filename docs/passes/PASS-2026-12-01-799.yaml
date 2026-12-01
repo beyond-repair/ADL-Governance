@@ -1,0 +1,82 @@
+PASS:
+  id: PASS-2026-12-01-799
+  parent_pass: PASS-2026-11-30-797
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual RESEARCH/ARCHIVED repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap per prior pass NEXT and OPERATOR_QUEUE. Incremental progress on ~13 residuals.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; inventory ~90 (public search 81 + privates).
+    - CLAIM_STATUS.md presence confirmed in 77+ repositories via code search (total_count=77).
+    - Residual identified: btc-trading lacked CLAIM_STATUS.md despite README/ARCHIVED.md declaring ARCHIVE QUEUE / Claim 0.
+    - Tree inspection: historical CSV + incomplete sketch files only; no product, model, or live trading.
+    - OPERATOR_QUEUE.md current as of 2026-12-01 lists GAP-CLASSIFY-001 as active.
+    - Other sampled repos (beyond-repair profile, Agent-Snake, etc.) already classified.
+
+CHANGES:
+  repositories:
+    - btc-trading
+    - ADL-Governance
+  files:
+    - btc-trading/CLAIM_STATUS.md
+    - docs/passes/PASS-2026-12-01-799.yaml
+  commits:
+    - btc-trading: 492242b7e4f1d73cd0ee763c6764028a04242af0
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for btc-trading closed (ARCHIVED / Claim 0)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only; inventory/CI not re-executed)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (credential note already in README; no new secrets)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - btc-trading is ARCHIVED historical sketch (Claim 0). CLAIM_STATUS.md now present and consistent.
+    - Residual count reduced by 1. Classification gap remains for remaining ~12.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README + tree evidence only. No fabrication.
+    - Preserve history. Operator-only for GitHub archived flag.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining ~12 residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs (aegis-repo-graph snapshot locked).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md (exhaustive residual list via full repo inventory vs file presence); add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Full residual identification
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live code search total_count=77 for CLAIM_STATUS.md
+    - btc-trading tree and README inspection
+    - Commit 492242b7e4f1d73cd0ee763c6764028a04242af0 on btc-trading
+    - Prior PASS-2026-11-30-797
