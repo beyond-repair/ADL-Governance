@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-11-30T23:20Z (Sweep-2026-11-30-2320 — Residual Reconfirmation)
+**Last Updated:** 2026-11-30T21:23 EST (Sweep-2026-11-30-2123 — Pillar Live Verification)
 
 **Account:** beyond-repair
 
@@ -24,8 +24,11 @@
 
 ## Phase-3 Live Verification (this cycle)
 * Inventory reconfirmed at 90.
-* Pillars retain ACTIVE classification from prior live verification (CI, releases/tags, docs checked earlier today). No new critical CI failures or security findings observed in residual review.
-* No unsupported implementation claims introduced.
+* **forge-aegis:** CI success (run 37258127100, conclusion success). No releases, no tags. README claim-capped RUNNABLE SKETCH / software (tests present: validator 2, pipeline 8). ACTIVE retained.
+* **sovereign-clean-room:** Python tests workflow active. Recent runs mixed (latest PR success, prior PR failures on branch). No releases, no tags. README notes decorative metrics, partial benchmarks only when recorded. ACTIVE retained (VSA completeness UNVERIFIED residual).
+* **BlockSwarm:** Foundry CI success (run 40441811261, conclusion success). No releases, no tags (README tag lineage claim-capped; list empty). README claim-capped ACTIVE software (AI advises cannot execute). ACTIVE retained.
+* **Digital_Double_virtual_workforce:** Dependabot CI success (recent runs success). No releases, no tags. README claim-capped ACTIVE software (Python core + optional UI). ACTIVE retained. Medium Dependabot residuals noted (prior).
+* No new critical CI failures on pillars. No critical security findings. No unsupported implementation claims.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (majority of the 90).
