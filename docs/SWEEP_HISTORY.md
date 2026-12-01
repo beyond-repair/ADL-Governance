@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-01T09:06 EST — Randomized Selection Sweep (stress-tensor-modification)
+- **Selected repository:** beyond-repair/stress-tensor-modification (random from portfolio of 90)
+- **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+- **Findings:** RESEARCH / claim-capped. Executable Maxwell stress + BEM surface evaluators on shared 0.45 asymmetric Sierpinski mesh (open gasket). experimental_validation=false, thrust_validated=false, reactionless=false, epsilon_F not implemented/reported. Tree: physics_evaluator.py (Maxwell T_ij integral), bem_sierpinski.py / rf_bem_sierpinski.py / fullwave_bem.py, local_geometry.py (frozen face subdivision), cli.py, tests/ (physics_evaluator, surface_diagnostics), docs/ (BEM explorations, LOOP_STATUS etc.), CLAIM_STATUS.md, .github/workflows/python-tests.yml (numpy+pytest, runs evaluator + pytest). CI success on main (run #9 on 9605953b). No releases/tags. Docs and CLAIM_STATUS consistent with claim caps; README explicit on gaps (closed-conductor null miss, |A|/c ~1.22e-9 N/W vs 3e-8 target, photon ceiling 1/c). Quarantined snippet. No unsupported claims, no critical issues. Termination conditions met for RESEARCH class.
+- **Actions performed:** Live tree, README, CLAIM_STATUS, pyproject.toml, requirements, CI workflow, Actions runs inspection. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, and this history. History preserved. Idempotent documentation only. No code mutations outside governance docs. Classification RESEARCH retained.
+- **Residual:** GAP-CLASSIFY-001 continues for other residuals. No critical issues, no unsupported claims.
+- **Evidence:** Live GitHub get_repository_tree, get_file_contents, actions_list (workflow runs success). Code/CI > docs hierarchy. Deterministic verification of classification and CI status on main.
+
 ## 2026-11-30T22:05 EST — Randomized Selection Sweep (coherence-drive)
 - **Selected repository:** beyond-repair/coherence-drive (random from portfolio of 90)
 - **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN

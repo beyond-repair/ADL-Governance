@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-11-30T22:05 EST (Sweep-2026-11-30-2205 — Randomized Selection: coherence-drive)
+**Last Updated:** 2026-12-01T09:06 EST (Sweep-2026-12-01-0906 — Randomized Selection: stress-tensor-modification)
 
 **Account:** beyond-repair
 
@@ -9,21 +9,21 @@
 **Governing Source:** ADL-Governance
 
 ## Inventory Summary
-* Total: 90 (confirmed via live GitHub search on 2026-11-30)
+* Total: 90 (confirmed via live GitHub search on 2026-11-30; stable)
 * GitHub archived flag: only CFT-v3.0
 * All others non-archived
 
 ## Phase-2 Classification (stable)
 **ACTIVE (pillars + governance):** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: coherence-drive confirmed RESEARCH / Claim-0 runnable sketch (Stage 1 frozen, experimental_validation=false, thrust_validated=false, energy_extraction_validated=false).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: stress-tensor-modification confirmed RESEARCH / claim-capped (experimental_validation=false, thrust_validated=false, reactionless closed thrust=false, epsilon_F not reported). Maxwell stress + toy BEM on open 0.45 gasket. CI green on main (latest run success). Docs/CLAIM_STATUS consistent. No unsupported claims.
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **coherence-drive:** Tree verified (CLI, discoveries/ ledger DISC-0001..0017, docs/MATH_THEORY_CLOSURE.md et al., tests/ for claims/docs/ledger, CI workflow). CI success on main head a2c7df5 (run #1 success). Failed runs on open PR branch discoveries/2026-10-02-corpus-slice (non-critical for main). No releases/tags. Classification RESEARCH retained. Docs consistent, no claim elevation, no unsupported claims. GitHub description stale (noted in CLAIM_STATUS). Termination conditions met for RESEARCH class.
+* **stress-tensor-modification:** Tree verified (physics_evaluator.py, bem_sierpinski.py, rf_bem, fullwave_bem, local_geometry.py, cli.py, tests/, docs/, CLAIM_STATUS.md, .github/workflows/python-tests.yml). CI success on main head 9605953b (run #9 success; prior PR runs success). No releases/tags observed. Classification RESEARCH retained. README and CLAIM_STATUS explicit on limits (no thrust, no closed null, photon ceiling below target). physics_evaluator_snippet.py quarantined. Termination conditions met for RESEARCH class.
 * Prior inventory and pillars stable.
 
 ## Residual Findings
