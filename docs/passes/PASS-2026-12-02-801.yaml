@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-02-801
+  parent_pass: PASS-2026-12-01-800
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap. VigilE.S.A.-Enhanced-Security identified as residual with CLAIMS.md/GOVERNANCE.md but no CLAIM_STATUS.md.
+
+DISCOVERY:
+  findings:
+    - Inventory remains ~90. CLAIM_STATUS.md present in 79 repositories prior to this pass (search total_count=79).
+    - VigilE.S.A.-Enhanced-Security lacked root CLAIM_STATUS.md. Tree (SHA 6435ea1): Rust Cargo project with mocks, tests, claim0-tests.yml, CLAIMS.md, GOVERNANCE.md, README declaring ARCHIVE / Claim 0.
+    - README and GOVERNANCE.md confirm ARCHIVED documentary with Claim-0 runnable sketch; offensive paths are stubs; no production claims. Prior Sweep-193 lock.
+    - Other residuals remain (e.g., CFTv3.3-IQG-Unified-Framework, Digital_Double_virtual_workforce).
+
+CHANGES:
+  repositories:
+    - beyond-repair/VigilE.S.A.-Enhanced-Security
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created in VigilE.S.A.-Enhanced-Security)
+    - docs/passes/PASS-2026-12-02-801.yaml
+  commits:
+    - VigilE.S.A.-Enhanced-Security: c5ba7404c29c205ced7c1f8b979d92cbd215dc2b
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for VigilE.S.A.-Enhanced-Security closed (ARCHIVED / Claim 0)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only addition; existing claim0-tests CI not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (no new secrets or surface; stubs already refuse)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - VigilE.S.A.-Enhanced-Security is ARCHIVED Claim-0 runnable sketch (local mocks only). CLAIM_STATUS.md now present and consistent with README/CLAIMS/GOVERNANCE/tree.
+    - Residual count reduced by 1. Classification gap remains for remaining ~10.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README, CLAIMS.md, GOVERNANCE.md, and tree evidence only. No fabrication.
+    - Preserve history. Operator-only for GitHub archived flag or tag/release.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining ~10 residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs (aegis-repo-graph snapshot locked).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md (e.g., CFTv3.3-IQG-Unified-Framework or Digital_Double_virtual_workforce); add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Full residual identification
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live tree observation SHA 6435ea172df54567f6bbad3ff01d2d279f2b4179
+    - README.md, CLAIMS.md, GOVERNANCE.md inspection
+    - CLAIM_STATUS.md commit c5ba7404c29c205ced7c1f8b979d92cbd215dc2b on VigilE.S.A.-Enhanced-Security
+    - Prior PASS-2026-12-01-800 and code search total_count=79
