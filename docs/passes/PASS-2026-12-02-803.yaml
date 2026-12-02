@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-02-803
+  parent_pass: PASS-2026-12-02-802
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap. sovereign-clean-room is an ACTIVE pillar identified as residual without root CLAIM_STATUS.md.
+
+DISCOVERY:
+  findings:
+    - Inventory remains ~90. CLAIM_STATUS.md present in 81 repositories prior to this pass (search total_count=81 after prior).
+    - sovereign-clean-room lacked root CLAIM_STATUS.md. Tree (SHA 4878918c): extensive core/ (clean_room_cli, memory, ledger, VSA, memskill_*, physics, etc.), tests/, .github/workflows/python-tests.yml, README.md declaring ACTIVE, offline-first, non-claims explicit.
+    - README confirms offline cognitive substrate, cryptographic gates, CI presence, explicit "not a mind" and measurement caveats.
+    - Other residuals remain.
+
+CHANGES:
+  repositories:
+    - beyond-repair/sovereign-clean-room
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created in sovereign-clean-room)
+    - docs/passes/PASS-2026-12-02-803.yaml
+  commits:
+    - sovereign-clean-room: 97672b8c38c0ca891562fd90de980888795c7f15
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for sovereign-clean-room closed (ACTIVE / software runnable sketch, offline-first, claim-capped)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only addition; existing CI not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (no new secrets or surface)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - sovereign-clean-room is ACTIVE software runnable sketch (offline cognitive substrate with gates and CI). CLAIM_STATUS.md now present and consistent with README/tree/CI presence.
+    - Residual count reduced by 1. Classification gap remains for remaining residuals.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README, tree, and CI presence only. No fabrication.
+    - Preserve history. Operator-only for Dependabot merges or releases.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs (aegis-repo-graph snapshot locked).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md; add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Full residual identification
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live tree observation SHA 4878918cf9f95d3c19e1890bef6d2fd6713e0a16
+    - README.md inspection
+    - CLAIM_STATUS.md commit 97672b8c38c0ca891562fd90de980888795c7f15 on sovereign-clean-room
+    - Prior PASS-2026-12-02-802
