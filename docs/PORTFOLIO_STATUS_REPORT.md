@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-01T18:21 EST (Sweep-2026-12-01-1821 — Inventory Reconfirm + Pillar CI Reverify + Residual Check)
+**Last Updated:** 2026-12-01T19:01 EST (Sweep-2026-12-01-1901 — Randomized Selection: CFTv3.3-IQG-Unified-Framework)
 
 **Account:** beyond-repair
 
@@ -16,19 +16,15 @@
 ## Phase-2 Classification (stable)
 **ACTIVE (pillars + governance):** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. ADL-Nexus re-confirmed RESEARCH (layered platform, CI green, not production).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: CFTv3.3-IQG-Unified-Framework confirmed RESEARCH / Claim-≤2 consistency ledger (symbol lock frozen n-3, docs-presence CI green, no physics executables in tree, Bullet Cluster FAIL retained).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **forge-aegis:** CI success on main head e7188d529739652a2dd6264bd3d328c1f72e60e5 (run 37258127100 success). No releases/tags. Claim-capped RUNNABLE SKETCH. Classification ACTIVE retained.
-* **sovereign-clean-room:** CI success on main head 4878918cf9f95d3c19e1890bef6d2fd6713e0a16. No releases/tags. Classification ACTIVE retained.
-* **BlockSwarm:** CI success on main head 026c3631d9585adeed53b960f5ee7037bf76250c (Foundry run 40441811261 success). No releases/tags. Classification ACTIVE retained.
-* **Digital_Double_virtual_workforce:** Dependabot CI success on main head ad0c3bd7328a9e7917b8f6ac0143a4f68429ebea. No releases/tags. Classification ACTIVE retained.
-* **ADL-Nexus (residual):** Tree shows layered architecture (layer0-8), tests/, CI success on recent main (run 46666778700 success on 19769126). Classification RESEARCH retained. No unsupported claims.
-* Inventory stable at 90. Pillars retain ACTIVE. No critical CI failures. No critical security findings. No unsupported claims.
+* **CFTv3.3-IQG-Unified-Framework:** Tree verified (README.md, RESEARCH.md, CONSISTENCY.md, GOVERNANCE.md, .github/workflows/ci.yml, tests/ for docs-presence and symbol-lock). CI success on main head 5e7e5ba91e13ddfe6bc405d2da6a4dc0d0245ace (docs-ci runs #4-8 success, latest 2026-10-06). No releases/tags. Classification RESEARCH retained. Docs consistent, claim ≤2 locked, no claim elevation, no unsupported claims (explicitly not a thruster, no experimental confirmation). GitHub description not checked for staleness this cycle. Termination conditions met for RESEARCH class.
+* Prior inventory and pillars stable.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
