@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-01T22:00 EST
+**Last Updated:** 2026-12-01T22:14 EST
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; this cycle quantum_A.I._optimization.py live-verified: CI/docs/tests checked, ARCHIVED retained, termination MET for class).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; this cycle BlockSwarm residual closed: CLAIM_STATUS.md added locking ACTIVE / software runnable sketch with advice/execution invariant; ~11 residuals remain).
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch.
@@ -16,6 +16,7 @@
 - stress-tensor-modification: Optional operator note on GitHub description if stale (current CLAIM_STATUS and README authoritative; no thrust claims). Stage-2 continuum nulls on branch stage2-numerical-closure (not default).
 - CFTv3.3-IQG-Unified-Framework: Optional operator note on GitHub description if stale (current README/GOVERNANCE/CLAIM_STATUS authoritative; synthesis ledger only, claim ≤2). No further action required.
 - quantum_A.I._optimization.py: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / archive_queue documented). Termination MET. No further action required.
+- BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired (CLAIM_STATUS notes candidate; no further action required for classification).
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
@@ -23,4 +24,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite). Recent form-data pin closed one CVE.
 
-Evidence hierarchy enforced. No unsupported claims. One governed sweep complete; residuals recorded; stop.
+Evidence hierarchy enforced. No unsupported claims. One governed residual classification complete; residuals recorded; stop.
