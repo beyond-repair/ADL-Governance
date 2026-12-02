@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T17:43 EST — Residual Classification: Digital_Double_virtual_workforce (PASS-2026-12-02-802)
+- **Scope:** GAP-CLASSIFY-001 residual selection — Digital_Double_virtual_workforce lacked root CLAIM_STATUS.md. DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN.
+- **Phase:** Bounded residual closure.
+- **Findings:** Live inventory 90. Tree (SHA ad0c3bd): Python package digital_double, tests/, src/ (Vite), package.json, pyproject.toml, .github/workflows/ci.yml, CANONICAL.md, README.md declaring ACTIVE. Public canonical typed virtual-workforce product surface; Python core primary; optional UI secondary and not wired. No production autonomous claims. Added CLAIM_STATUS.md locking ACTIVE / software runnable sketch.
+- **Actions performed:** Live tree/README/CANONICAL inspection. Created CLAIM_STATUS.md (commit 1905d2f). Persisted PASS-2026-12-02-802.yaml (commit 6012fd2). Updated this history. No code mutations outside classification and governance docs. History preserved.
+- **Residual:** GAP-CLASSIFY-001 continues (~9 remaining). Full capability graphs residual.
+- **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/tests/CI > docs hierarchy. Deterministic verification.
+
 ## 2026-12-02T12:30 EST — Phase 3 Mandatory Live Verification of Four Pillars
 - **Scope:** Explicit Phase 3 verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. DISCOVER → VERIFY → CLASSIFY → DOCUMENT → GOVERN.
 - **Phase:** Bounded pillar verification.
