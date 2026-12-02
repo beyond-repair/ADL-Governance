@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-01-800
+  parent_pass: PASS-2026-12-01-799
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap. BlockSwarm identified as ACTIVE pillar without root CLAIM_STATUS.md.
+
+DISCOVERY:
+  findings:
+    - Inventory remains ~90. CLAIM_STATUS.md present in 78 repositories prior to this pass.
+    - BlockSwarm lacked root CLAIM_STATUS.md. Tree (SHA 026c363): contracts/, test/ Foundry suite, foundry.yml CI, GOVERNANCE.md, README declaring ACTIVE (P2) and invariant "AI advises. It cannot execute."
+    - GOVERNANCE.md notes last verified CI green on prior head; no production deployment claims.
+    - Other residuals remain (e.g., VigilE.S.A.-Enhanced-Security, CFTv3.3-IQG-Unified-Framework, Digital_Double_virtual_workforce).
+
+CHANGES:
+  repositories:
+    - beyond-repair/BlockSwarm
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created in BlockSwarm)
+    - docs/passes/PASS-2026-12-01-800.yaml
+  commits:
+    - BlockSwarm: ec35d43fbe2517e052b5aaab6ce008307d3b1951
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for BlockSwarm closed (ACTIVE / software runnable sketch)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only addition; existing Foundry CI not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (no new secrets or surface)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - BlockSwarm is ACTIVE execution substrate with Foundry-tested advice/execution separation invariant. Claim capped at software/runnable sketch. CLAIM_STATUS.md now present and consistent.
+    - Residual count reduced by 1. Classification gap remains for remaining ~11.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README, GOVERNANCE.md, and tree evidence only. No fabrication.
+    - Preserve history. Operator-only for GitHub archived flag or tag/release.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining ~11 residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs (aegis-repo-graph snapshot locked).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md (e.g., VigilE.S.A.-Enhanced-Security or CFTv3.3-IQG-Unified-Framework); add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Full residual identification
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live tree observation SHA 026c3631d9585adeed53b960f5ee7037bf76250c
+    - README and GOVERNANCE.md inspection
+    - CLAIM_STATUS.md commit ec35d43fbe2517e052b5aaab6ce008307d3b1951 on BlockSwarm
+    - Prior PASS-2026-12-01-799 and OPERATOR_QUEUE
