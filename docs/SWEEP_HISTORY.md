@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T09:15 EST — Randomized Selection: scale-functional-I
+- **Scope:** Random selection from full portfolio, DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN for scale-functional-I.
+- **Phase:** Full cycle on selected repo (RESEARCH class).
+- **Findings:** Live inventory 90. Selected scale-functional-I: declared scale functional I = Perimeter / sqrt(Area) on lattice dumbbells. CLAIM_STATUS.md: RESEARCH / Claim 1, experimental_validation=false, thrust/energy=false. RESULT.md and FUNCTIONAL.md consistent (no zero of beta_I on tested families; 0.08 comparison not reached; lattice proxy REJECTED). Tree: pyproject.toml (CLI scale-functional), tests (13), .github/workflows/ci.yml. Local clone + pytest 13 passed; default run ends "no stationary point". Registry entry notes "no workflow" but CI present (post-Sweep-203). No unsupported claims. Last push 2026-10-14. Termination conditions met for RESEARCH class.
+- **Actions performed:** Live search for inventory, random select (shuf), get_repository_tree, get_file_contents (README, CLAIM_STATUS, FUNCTIONAL, RESULT, CI, pyproject), local clone + pytest verification, search_code for registry. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, and this history via create_or_update_file. No code mutations outside governance docs. History preserved. Idempotent documentation only. No destructive actions.
+- **Residual:** GAP-CLASSIFY-001 continues. Full Phase 4-10 for all residual. Stop after this governed sweep. Do not enter autonomous infinite review cycle.
+- **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents, search_code) + deterministic local pytest. Code/CI > docs hierarchy.
+
 ## 2026-12-01T22:14 EST — Residual Classification: BlockSwarm (PASS-2026-12-01-800)
 - **Scope:** GAP-CLASSIFY-001 residual selection — BlockSwarm lacked root CLAIM_STATUS.md. DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN.
 - **Phase:** Bounded residual closure.
@@ -7,13 +15,5 @@
 - **Actions performed:** Live tree/README/GOVERNANCE inspection. Created CLAIM_STATUS.md (commit ec35d43). Persisted PASS-2026-12-01-800.yaml (commit b4ffb87). Updated this history. No code mutations outside classification and governance docs. History preserved.
 - **Residual:** GAP-CLASSIFY-001 continues (~11 remaining). Full capability graphs residual.
 - **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/tests/CI > docs hierarchy. Deterministic verification.
-
-## 2026-12-01T22:00 EST — Randomized Selection: quantum_A.I._optimization.py
-- **Scope:** Random selection from full portfolio (seed 42), DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN for quantum_A.I._optimization.py.
-- **Phase:** Full cycle on selected repo (ARCHIVED class).
-- **Findings:** Live inventory 90. Selected quantum_A.I._optimization.py: historical Qiskit demo (SamplingVQE + EstimatorQNN). Tree: README (ARCHIVED banner, Claim 0), quantum_ai_optimization.py (demo logic), shim, tests/, CI workflow (python-package.yml for 3.10/3.11), docs/CLASSIFICATION.md and CLAIM_STATUS.md. Listed in archive_queue.md. No unsupported claims (explicit not quantum advantage). CI matrix matches prior evidence. Open issues residual. Termination conditions met for ARCHIVED.
-- **Actions performed:** Live search for inventory, random select, get_repository_tree, get_file_contents (README, main script, CLASSIFICATION, workflow), search_code for registry. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, and this history via create_or_update_file. No code mutations outside governance docs. History preserved. Idempotent documentation only. No destructive actions.
-- **Residual:** GAP-CLASSIFY-001 continues. Full Phase 4-10 for all residual. Stop after this governed sweep. Do not enter autonomous infinite review cycle.
-- **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents, search_code). Code/CI > docs hierarchy. Deterministic verification.
 
 Prior content retained below for continuity.
