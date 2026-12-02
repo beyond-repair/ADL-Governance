@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T21:12 UTC — Residual Classification: sovereign-clean-room (PASS-2026-12-02-803)
+- **Scope:** GAP-CLASSIFY-001 residual selection — sovereign-clean-room lacked root CLAIM_STATUS.md. DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN.
+- **Phase:** Bounded residual closure.
+- **Findings:** Live inventory ~90. Tree (SHA 4878918c): extensive core/ modules (CLI, memory, ledger, VSA, memskill governance, physics, etc.), tests/, .github/workflows/python-tests.yml, README.md declaring ACTIVE, offline-first, explicit non-claims (not a mind; decorative bars not measurements). Added CLAIM_STATUS.md locking ACTIVE / software runnable sketch, offline-first, claim-capped.
+- **Actions performed:** Live tree/README inspection. Created CLAIM_STATUS.md (commit 97672b8). Persisted PASS-2026-12-02-803.yaml (commit 99df986). Updated this history. No code mutations outside classification and governance docs. History preserved.
+- **Residual:** GAP-CLASSIFY-001 continues. Full capability graphs residual.
+- **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/tests/CI > docs hierarchy. Deterministic verification.
+
 ## 2026-12-02T16:15 EST — Randomized Selection: thrust-target-30
 - **Scope:** Random selection from full portfolio, DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN for thrust-target-30.
 - **Phase:** Full cycle on selected repo (RESEARCH class).
