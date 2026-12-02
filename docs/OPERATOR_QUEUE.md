@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-01T18:21 EST
+**Last Updated:** 2026-12-01T19:01 EST
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; pillars live-verified this cycle: CI/releases/tags/docs checked, ACTIVE retained, ADL-Nexus residual checked RESEARCH, termination MET for class).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories (continued; this cycle CFTv3.3-IQG-Unified-Framework live-verified: CI/docs/tests checked, RESEARCH retained, termination MET for class).
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch.
@@ -14,6 +14,7 @@
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
 - stress-tensor-modification: Optional operator note on GitHub description if stale (current CLAIM_STATUS and README authoritative; no thrust claims). Stage-2 continuum nulls on branch stage2-numerical-closure (not default).
+- CFTv3.3-IQG-Unified-Framework: Optional operator note on GitHub description if stale (current README/GOVERNANCE/CLAIM_STATUS authoritative; synthesis ledger only, claim ≤2). No further action required.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
