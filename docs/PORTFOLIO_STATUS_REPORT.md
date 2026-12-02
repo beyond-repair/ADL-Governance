@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-01T19:01 EST (Sweep-2026-12-01-1901 — Randomized Selection: CFTv3.3-IQG-Unified-Framework)
+**Last Updated:** 2026-12-01T22:00 EST (Sweep-2026-12-01-2200 — Randomized Selection: quantum_A.I._optimization.py)
 
 **Account:** beyond-repair
 
@@ -16,14 +16,14 @@
 ## Phase-2 Classification (stable)
 **ACTIVE (pillars + governance):** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: CFTv3.3-IQG-Unified-Framework confirmed RESEARCH / Claim-≤2 consistency ledger (symbol lock frozen n-3, docs-presence CI green, no physics executables in tree, Bullet Cluster FAIL retained).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. Prior cycle: CFTv3.3-IQG-Unified-Framework confirmed RESEARCH / Claim-≤2 consistency ledger.
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0.
 
 ## Phase-3 Live Verification (this cycle)
-* **CFTv3.3-IQG-Unified-Framework:** Tree verified (README.md, RESEARCH.md, CONSISTENCY.md, GOVERNANCE.md, .github/workflows/ci.yml, tests/ for docs-presence and symbol-lock). CI success on main head 5e7e5ba91e13ddfe6bc405d2da6a4dc0d0245ace (docs-ci runs #4-8 success, latest 2026-10-06). No releases/tags. Classification RESEARCH retained. Docs consistent, claim ≤2 locked, no claim elevation, no unsupported claims (explicitly not a thruster, no experimental confirmation). GitHub description not checked for staleness this cycle. Termination conditions met for RESEARCH class.
+* **quantum_A.I._optimization.py:** Tree verified (README.md with ARCHIVED banner, quantum_ai_optimization.py demo, quantum_A.I._optimization.py shim, tests/, .github/workflows/python-package.yml for 3.10/3.11, docs/CLASSIFICATION.md, CLAIM_STATUS.md). Classification ARCHIVED retained (historical Qiskit sketch, in archive_queue.md). No unsupported claims (explicitly not quantum advantage). CI workflow present; prior note on 3.9 failure resolved by matrix. Termination conditions met for ARCHIVED class. Open issues (16) are residual non-critical.
 * Prior inventory and pillars stable.
 
 ## Residual Findings
