@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-02-802
+  parent_pass: PASS-2026-12-02-801
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap. Digital_Double_virtual_workforce is an ACTIVE pillar identified as residual without root CLAIM_STATUS.md.
+
+DISCOVERY:
+  findings:
+    - Inventory remains 90. CLAIM_STATUS.md present in 80 repositories prior to this pass.
+    - Digital_Double_virtual_workforce lacked root CLAIM_STATUS.md. Tree (SHA ad0c3bd): Python package digital_double, tests/, src/ (Vite), package.json, pyproject.toml, .github/workflows/ci.yml, CANONICAL.md, README.md declaring ACTIVE.
+    - README and CANONICAL.md confirm public canonical typed virtual-workforce product surface; Python core primary; optional UI secondary and not wired.
+    - Other residuals remain (e.g., sovereign-clean-room, CFTv3.3-IQG-Unified-Framework, AEGIS-Project-Nehemiah-).
+
+CHANGES:
+  repositories:
+    - beyond-repair/Digital_Double_virtual_workforce
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created in Digital_Double_virtual_workforce)
+    - docs/passes/PASS-2026-12-02-802.yaml
+  commits:
+    - Digital_Double_virtual_workforce: 1905d2f1f69bfd6fecb87714acfb7be98bf78173
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for Digital_Double_virtual_workforce closed (ACTIVE / software runnable sketch)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only addition; existing CI not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (no new secrets or surface)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Digital_Double_virtual_workforce is ACTIVE software runnable sketch (Python core + optional UI). CLAIM_STATUS.md now present and consistent with README/CANONICAL/tree/CI presence.
+    - Residual count reduced by 1. Classification gap remains for remaining ~9.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README, CANONICAL.md, tree, and CI presence only. No fabrication.
+    - Preserve history. Operator-only for Dependabot merges or releases.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining ~9 residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs (aegis-repo-graph snapshot locked).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md (e.g., sovereign-clean-room or CFTv3.3-IQG-Unified-Framework); add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Full residual identification
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live tree observation SHA ad0c3bd7328a9e7917b8f6ac0143a4f68429ebea
+    - README.md, CANONICAL.md inspection
+    - CLAIM_STATUS.md commit 1905d2f1f69bfd6fecb87714acfb7be98bf78173 on Digital_Double_virtual_workforce
+    - Prior PASS-2026-12-02-801 and code search total_count=80
