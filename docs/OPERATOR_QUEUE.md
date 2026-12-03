@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-03T14:03 UTC
+**Last Updated:** 2026-12-03T17:15 UTC
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; pillars reconfirmed ACTIVE via live Phase 3 verification; Digital_Double_virtual_workforce residual closed via CLAIM_STATUS.md; sovereign-clean-room residual closed; CFTv3.3-IQG-Unified-Framework residual closed; thrust-target-30 RESEARCH Claim 0 termination MET; Agent-Snake ARCHIVED Claim 0 termination MET; btc-trading ARCHIVED Claim 0 termination MET; AEGIS-Project-Nehemiah- ACTIVE spec sibling reconfirmed; AtomicNexusAI RESEARCH Claim 0 reconfirmed; adl-function-census RESEARCH Claim ≤1 reconfirmed; CFT-v3.0 SUPERSEDED/ARCHIVED Claim 0 reconfirmed; termination MET for pillar and spec class and recent RESEARCH/ARCHIVED). Remaining residuals include ADL-Governance, Sovereign-OS, fantom_trading_bot_2, os-family-constitution-map.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; pillars reconfirmed ACTIVE via live Phase 3 verification; Digital_Double_virtual_workforce residual closed via CLAIM_STATUS.md; sovereign-clean-room residual closed; CFTv3.3-IQG-Unified-Framework residual closed; thrust-target-30 RESEARCH Claim 0 termination MET; Agent-Snake ARCHIVED Claim 0 termination MET; btc-trading ARCHIVED Claim 0 termination MET; AEGIS-Project-Nehemiah- ACTIVE spec sibling reconfirmed; AtomicNexusAI RESEARCH Claim 0 reconfirmed; adl-function-census RESEARCH Claim ≤1 reconfirmed; CFT-v3.0 SUPERSEDED/ARCHIVED Claim 0 reconfirmed; Sovereign-OS RESEARCH Claim 0 reconfirmed via PASS-2026-12-03-800; termination MET for pillar and spec class and recent RESEARCH/ARCHIVED). Remaining residuals include ADL-Governance, fantom_trading_bot_2, os-family-constitution-map.
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch. Root CLAIM_STATUS.md now present.
