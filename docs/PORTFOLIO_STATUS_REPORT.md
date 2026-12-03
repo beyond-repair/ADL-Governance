@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-02T19:05 EST (Sweep-2026-12-02-1905 — Randomized Selection Agent-Snake)
+**Last Updated:** 2026-12-02T20:10 EST (Sweep-2026-12-02-2010 — Randomized Selection quantum_A.I._optimization.py)
 
 **Account:** beyond-repair
 
@@ -20,10 +20,10 @@
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: Agent-Snake confirmed ARCHIVED (archive queue) / Claim 0 (historical AutoGPT-module sketch; no product, no CI, termination MET).
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: quantum_A.I._optimization.py reconfirmed ARCHIVED (archive queue) / Claim 0 (historical Qiskit sketch; SamplingVQE + EstimatorQNN demo; no quantum advantage, no product).
 
 ## Phase-3 Live Verification (this cycle)
-* **Agent-Snake:** Tree verified (SHA 925a09b0: ARCHIVED.md, CLAIM_STATUS.md, README.md declaring ARCHIVE QUEUE / Claim 0, preserved sketch files only). Classification ARCHIVED / Claim level 0 retained. No workflows, no releases/tags, no unsupported claims (explicitly historical, not trained product). Termination conditions met for ARCHIVED class. GitHub archive flag operator-gated (false).
+* **quantum_A.I._optimization.py:** Tree verified (SHA 6e5e1070: README.md, docs/CLAIM_STATUS.md, docs/CLASSIFICATION.md, quantum_ai_optimization.py, tests/, .github/workflows/python-package.yml for 3.10/3.11, requirements.txt). Classification ARCHIVED / Claim level 0 retained. Explicitly historical demo sketch (feasible binary QP, NumPy reference, SamplingVQE path, in-sample QNN); no quantum advantage, profit, live trading, or product claims. CI matrix matches prior evidence (3.9 removed). Termination conditions met for ARCHIVED class. GitHub archive flag operator-gated (false).
 * Prior inventory and pillars stable.
 
 ## Residual Findings
