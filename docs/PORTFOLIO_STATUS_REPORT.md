@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-02T20:22 EST (Sweep-2026-12-02-2022 — Live inventory confirmation and residual continuity)
+**Last Updated:** 2026-12-02T21:00 EST (Sweep-2026-12-02-2100 — Randomized Selection: btc-trading)
 
 **Account:** beyond-repair
 
@@ -20,17 +20,15 @@
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycles: quantum_A.I._optimization.py, Agent-Snake reconfirmed ARCHIVED / Claim 0.
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: btc-trading reconfirmed ARCHIVED / Claim 0 (historical KuCoin/CSV inventory sketch only; no model, no live execution).
 
 ## Phase-3 Live Verification (this cycle)
-* Live inventory reconfirmed at 90.
-* Pillars retain ACTIVE under claim discipline from prior verifications today.
-* No new critical CI failures or security findings observed in this continuity check.
+* **btc-trading:** Tree verified (BTC-USD.csv, btc_inventory.py, tests/test_inventory.py, .github/workflows/ci.yml inventory tests, CLAIM_STATUS.md / ARCHIVED.md / README.md). Classification ARCHIVED / Claim level 0 retained. No model, no live trading, no profitability claims. CI is inventory-only (stdlib unittest). Credential removed from HEAD (history retained). Termination conditions met for ARCHIVED class. GitHub archived flag remains false (operator-gated).
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (~7 remaining).
 GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle).
-No critical CI failures on reviewed pillars. No critical security findings.
+No critical CI failures on reviewed pillars or this cycle. No critical security findings.
 Full capability inventory, dependency graph, and Phase 4-10 for all residual repositories remain open.
 
 **Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. Classifications for pillars and recent ARCHIVED/RESEARCH stable, no unsupported claims. Stop after one governed sweep. Do not loop.
