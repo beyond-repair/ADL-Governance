@@ -1,0 +1,72 @@
+PASS:
+  id: PASS-2026-12-03-801
+  parent_pass: PASS-2026-12-03-800
+
+STATE:
+  global_status: DISCOVERY_IN_PROGRESS
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Verify residual classification for os-family-constitution-map
+  reason_selected: Next residual from prior pass NEXT action; bounded audit of one RESEARCH repo.
+
+DISCOVERY:
+  findings:
+    - os-family-constitution-map exists with Python identity map, validator, tests, CI workflow, MIT license.
+    - Description: Claim-capped identity map for Sovereign-OS family. No kernel claim.
+    - Tree confirms map/, tests/, .github/workflows/ci.yml present.
+    - Last push 2026-10-08; classification RESEARCH / Claim ≤1 reconfirmed; termination MET.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-03-801.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Classification residual closed for os-family-constitution-map (reconfirmed RESEARCH Claim ≤1)
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree and repo metadata inspection: PASS
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (docs and structure match classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - os-family-constitution-map remains RESEARCH Claim ≤1; no promotion without further evidence.
+  failures:
+    - None
+  decisions:
+    - Do not create new implementation; reconfirm existing classification.
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs for 90 repos
+    - Remaining residuals: ADL-Governance self, fantom_trading_bot_2, GAP-CI-003 nexuscommand2
+  blockers:
+    - None for this slice
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Audit next residual (e.g. fantom_trading_bot_2 or self-audit ADL-Governance or diagnose nexuscommand2 CI)
+  reason: Continue systematic classification and close remaining operator queue items
+  prerequisites:
+    - Access to live GitHub state
+
+PROVENANCE:
+  state_commit: this
+  evidence:
+    - Live get_repository_tree and search_repositories on os-family-constitution-map
+    - Prior PASS-2026-12-03-800 and OPERATOR_QUEUE.md
