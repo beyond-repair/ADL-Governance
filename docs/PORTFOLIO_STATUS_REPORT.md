@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-02T21:16 EST (Sweep-2026-12-02-2116 — Residual Verification: AEGIS-Project-Nehemiah-)
+**Last Updated:** 2026-12-03T03:01 UTC (Sweep-2026-12-03-0301 — Randomized Selection: AtomicNexusAI)
 
 **Account:** beyond-repair
 
@@ -18,17 +18,17 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. Prior cycle: thrust-target-30 confirmed RESEARCH / Claim 0.
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: AtomicNexusAI confirmed RESEARCH / Claim 0 (runnable sketch).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). This cycle: btc-trading reconfirmed ARCHIVED / Claim 0 (historical KuCoin/CSV inventory sketch only; no model, no live execution).
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle: btc-trading reconfirmed ARCHIVED / Claim 0.
 
 ## Phase-3 Live Verification (this cycle)
-* **AEGIS-Project-Nehemiah-:** Tree verified (SHA 0363a65c): README.md, SECURITY.md, LICENSE (MIT), adr/, fls/, forge-language/, .github/. Docs-only. Classification ACTIVE (spec sibling) retained. Claim software / not raised by README. No executable code; aligns to forge-aegis v0.1+ validation contract. CI docs-presence only (prior Sweep-390). Branches: main only. No unsupported claims.
+* **AtomicNexusAI:** Tree verified (SHA f7ec8a0d): README.md (RESEARCH / Claim-0 runnable sketch; historical archive-queue repaired), ARCHIVED.md (historical note), main.py, AtomicNexusAI/ package (config, core/agents/memory/models/workflows, execution stubs, security/audit), tests/, .github/workflows/ (ci_cd_pipeline.yml, deploy.yml, security_audit.yml), pyproject.toml. Claim-0: local demo (autonomous + collaborative agents on NetworkX DAG, hybrid stub, memory/anomaly), pytest suite. Not claimed: full IDE, real cloud/K8s, production security. Classification RESEARCH retained. Branches: main. No unsupported claims. Local prior pytest 11 passed noted; CI aligned to Python 3.11/pytest -q. Termination conditions partially met for RESEARCH class (docs/tests present; full deep capability residual).
 
 ## Residual Findings
-GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (~6 remaining after this verification).
+GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (~5 remaining after this verification).
 GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle).
 No critical CI failures on reviewed pillars or this cycle. No critical security findings.
 Full capability inventory, dependency graph, and Phase 4-10 for all residual repositories remain open.

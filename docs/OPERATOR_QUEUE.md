@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-02T21:16 EST
+**Last Updated:** 2026-12-03T03:01 UTC
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; pillars reconfirmed ACTIVE via live Phase 3 verification; Digital_Double_virtual_workforce residual closed via CLAIM_STATUS.md; sovereign-clean-room residual closed; CFTv3.3-IQG-Unified-Framework residual closed; thrust-target-30 RESEARCH Claim 0 termination MET; Agent-Snake ARCHIVED Claim 0 termination MET; btc-trading ARCHIVED Claim 0 termination MET; AEGIS-Project-Nehemiah- ACTIVE spec sibling reconfirmed; termination MET for pillar and spec class). Remaining residuals include ADL-Governance, CFT-v3.0, Sovereign-OS, adl-function-census, fantom_trading_bot_2, os-family-constitution-map.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; pillars reconfirmed ACTIVE via live Phase 3 verification; Digital_Double_virtual_workforce residual closed via CLAIM_STATUS.md; sovereign-clean-room residual closed; CFTv3.3-IQG-Unified-Framework residual closed; thrust-target-30 RESEARCH Claim 0 termination MET; Agent-Snake ARCHIVED Claim 0 termination MET; btc-trading ARCHIVED Claim 0 termination MET; AEGIS-Project-Nehemiah- ACTIVE spec sibling reconfirmed; AtomicNexusAI RESEARCH Claim 0 reconfirmed; termination MET for pillar and spec class and recent RESEARCH). Remaining residuals include ADL-Governance, CFT-v3.0, Sovereign-OS, adl-function-census, fantom_trading_bot_2, os-family-constitution-map.
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch. Root CLAIM_STATUS.md now present.
@@ -12,6 +12,7 @@
 - test: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / ARCHIVE QUEUE documented). Termination MET. No further action required.
 - Agent-Snake: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / ARCHIVE QUEUE documented in CLAIM_STATUS.md / ARCHIVED.md / README.md). Termination MET for ARCHIVED class. No further action required.
 - btc-trading: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / ARCHIVE QUEUE documented in CLAIM_STATUS.md / ARCHIVED.md / README.md). Termination MET for ARCHIVED class. No further action required.
+- AtomicNexusAI: Termination MET for RESEARCH / Claim 0 class (runnable sketch with tests/CI/docs). Optional operator-only to set GitHub archived=true if historical archive-queue intent is preferred over current RESEARCH repair (flag currently false). No further action required.
 - Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report).
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
