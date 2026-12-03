@@ -1,0 +1,72 @@
+PASS:
+  id: PASS-2026-12-03-800
+  parent_pass: null
+
+STATE:
+  global_status: DISCOVERY_IN_PROGRESS
+  repositories_scanned: 90
+  repositories_changed: 0
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Verify residual classification for Sovereign-OS
+  reason_selected: Highest-value remaining residual in operator queue after recent sweeps; bounded audit of one RESEARCH repo.
+
+DISCOVERY:
+  findings:
+    - User beyond-repair has 90 public repositories.
+    - ADL-Governance is the governing constitution with extensive PASS records and sweep history.
+    - Sovereign-OS is RESEARCH / Claim 0: architectural constitution, schemas, and docs only. No control-plane, runtime, or kernel implementation. CI absent. Classification reconfirmed via live tree and README/RESEARCH.md.
+    - Last prior sweep today on CFT-v3.0 (ARCHIVED).
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-03-800.yaml
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Classification residual closed for Sovereign-OS (reconfirmed RESEARCH Claim 0)
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README inspection: PASS
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (docs match classification)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Sovereign-OS remains RESEARCH Claim 0; no promotion path without implementation + CI.
+  failures:
+    - None
+  decisions:
+    - Do not create new implementation; reconfirm existing classification.
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs for 90 repos
+    - Remaining residuals: ADL-Governance self, fantom_trading_bot_2, os-family-constitution-map
+  blockers:
+    - None for this slice
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Audit next residual (e.g. os-family-constitution-map or fantom_trading_bot_2)
+  reason: Continue systematic classification of remaining residuals
+  prerequisites:
+    - Access to live GitHub state
+
+PROVENANCE:
+  state_commit: (this)
+  evidence:
+    - Live get_repository_tree and get_file_contents on Sovereign-OS
+    - Prior PORTFOLIO_STATE.md and OPERATOR_QUEUE.md
