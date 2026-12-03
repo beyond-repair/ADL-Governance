@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-03T03:01 UTC (Sweep-2026-12-03-0301 — Randomized Selection: AtomicNexusAI)
+**Last Updated:** 2026-12-03T22:19 UTC (Sweep-2026-12-03-2219 — Residual Verification: adl-function-census)
 
 **Account:** beyond-repair
 
@@ -18,17 +18,17 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: AtomicNexusAI confirmed RESEARCH / Claim 0 (runnable sketch).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: adl-function-census confirmed RESEARCH / Claim ≤1 (claim-capped module-surface census tool; locked snapshot 2026-09-05).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle: btc-trading reconfirmed ARCHIVED / Claim 0.
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycles: btc-trading, Agent-Snake, AtomicNexusAI (optional archive) reconfirmed.
 
 ## Phase-3 Live Verification (this cycle)
-* **AtomicNexusAI:** Tree verified (SHA f7ec8a0d): README.md (RESEARCH / Claim-0 runnable sketch; historical archive-queue repaired), ARCHIVED.md (historical note), main.py, AtomicNexusAI/ package (config, core/agents/memory/models/workflows, execution stubs, security/audit), tests/, .github/workflows/ (ci_cd_pipeline.yml, deploy.yml, security_audit.yml), pyproject.toml. Claim-0: local demo (autonomous + collaborative agents on NetworkX DAG, hybrid stub, memory/anomaly), pytest suite. Not claimed: full IDE, real cloud/K8s, production security. Classification RESEARCH retained. Branches: main. No unsupported claims. Local prior pytest 11 passed noted; CI aligned to Python 3.11/pytest -q. Termination conditions partially met for RESEARCH class (docs/tests present; full deep capability residual).
+* **adl-function-census:** Tree verified (SHA 2dfca8aa): README.md (RESEARCH / Claim ≤1; deterministic checker for dated snapshot; no network), census/ package (engine, inventory, validate, drift), tests/test_census.py, .github/workflows/ci.yml, pyproject.toml, LICENSE (MIT). No CLAIM_STATUS.md (residual). Locked records 57, snapshot 2026-09-05; observes drift to 90 but does not re-lock. Classification RESEARCH retained. Branches: main. No unsupported claims (explicitly not live crawler, not full function AST). Termination conditions partially met for RESEARCH class (docs/tests/CI present; no root CLAIM_STATUS.md).
 
 ## Residual Findings
-GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (~5 remaining after this verification).
+GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (~4 remaining after this verification).
 GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle).
 No critical CI failures on reviewed pillars or this cycle. No critical security findings.
 Full capability inventory, dependency graph, and Phase 4-10 for all residual repositories remain open.
