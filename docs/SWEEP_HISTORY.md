@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T20:13 EST — Residual Classification: CFTv3.3-IQG-Unified-Framework (PASS-2026-12-02-804)
+- **Scope:** GAP-CLASSIFY-001 residual selection — CFTv3.3-IQG-Unified-Framework lacked root CLAIM_STATUS.md. DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN.
+- **Phase:** Bounded residual closure.
+- **Findings:** Live inventory 90. Tree (SHA 5e7e5ba9): ledger docs (README, RESEARCH, GOVERNANCE, CONSISTENCY, .md/.tex), tests/ (docs presence + symbol lock), .github/workflows/ci.yml (docs-ci). README/RESEARCH/GOVERNANCE consistently declare RESEARCH / claim ≤2, synthesis ledger, not product, not experimental confirmation. Explicit forbidden claims. Added CLAIM_STATUS.md locking RESEARCH / claim ≤2.
+- **Actions performed:** Live tree/README/RESEARCH/GOVERNANCE inspection. Created CLAIM_STATUS.md (commit 4f796bb). Persisted PASS-2026-12-02-804.yaml (commit 56a5220). Updated this history. No code mutations outside classification and governance docs. History preserved.
+- **Residual:** GAP-CLASSIFY-001 continues (~7 remaining). Full capability graphs residual.
+- **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Docs/CI hierarchy. Deterministic verification of classification.
+
 ## 2026-12-02T20:10 EST — Randomized Selection: quantum_A.I._optimization.py
 - **Scope:** Random selection from full portfolio (seed 42 for session), DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN for quantum_A.I._optimization.py.
 - **Phase:** Full cycle on selected repo (ARCHIVED class).
