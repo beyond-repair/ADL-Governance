@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T19:05 EST — Randomized Selection: Agent-Snake
+- **Scope:** Random selection from full portfolio (seed 20261202), DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN for Agent-Snake.
+- **Phase:** Full cycle on selected repo (ARCHIVED class).
+- **Findings:** Live inventory 90. Selected Agent-Snake: early AutoGPT-module note / historical sketch. CLAIM_STATUS.md / ARCHIVED.md / README.md: ARCHIVED (archive queue) / Claim level 0. Tree (SHA 925a09b0): preserved sketch files (autogpt_*.py, train_*.py, test_*.py, CSVs with '(1)' names), no .github/workflows, no tests that constitute a product, no runtime claims. No releases/tags. No unsupported claims (explicitly historical, not trained product, no profit/deployment). Termination conditions met for ARCHIVED class. GitHub archived flag remains false (operator-gated).
+- **Actions performed:** Live search for inventory, random select (Python random.seed), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, ARCHIVED, sample code). Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, and this history via create_or_update_file. No code mutations outside governance docs. History preserved. Idempotent documentation only. No destructive actions.
+- **Residual:** GAP-CLASSIFY-001 continues. Full Phase 4-10 for residual repos. Stop after this governed sweep. Do not enter autonomous infinite review cycle.
+- **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents). Code/docs hierarchy. Deterministic verification of classification.
+
 ## 2026-12-02T21:12 UTC — Residual Classification: sovereign-clean-room (PASS-2026-12-02-803)
 - **Scope:** GAP-CLASSIFY-001 residual selection — sovereign-clean-room lacked root CLAIM_STATUS.md. DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN.
 - **Phase:** Bounded residual closure.
