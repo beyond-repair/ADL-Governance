@@ -1,0 +1,81 @@
+PASS:
+  id: PASS-2026-12-02-804
+  parent_pass: PASS-2026-12-02-803
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual repository lacking CLAIM_STATUS.md; add classification file consistent with evidence.
+  reason_selected: Continuation of highest-value bounded residual classification gap. CFTv3.3-IQG-Unified-Framework identified as residual without root CLAIM_STATUS.md; RESEARCH synthesis ledger.
+
+DISCOVERY:
+  findings:
+    - Inventory remains 90. CLAIM_STATUS.md present in 82 repositories prior to this pass.
+    - CFTv3.3-IQG-Unified-Framework lacked root CLAIM_STATUS.md. Tree (SHA 5e7e5ba9): ledger docs (README, RESEARCH, GOVERNANCE, CONSISTENCY, .md/.tex), tests/ (docs + symbol lock), .github/workflows/ci.yml (docs-ci).
+    - README, RESEARCH.md, GOVERNANCE.md consistently declare RESEARCH / claim ≤2, synthesis ledger, not product, not experimental confirmation. Explicit forbidden claims (SPARC pass, Bullet Cluster, thruster).
+    - CI is docs-presence + frozen W(n) lock only. Green CI ≠ physics validation.
+    - Other residuals remain (ADL-Governance, AEGIS-Project-Nehemiah-, CFT-v3.0, Sovereign-OS, adl-function-census, fantom_trading_bot_2, os-family-constitution-map).
+
+CHANGES:
+  repositories:
+    - beyond-repair/CFTv3.3-IQG-Unified-Framework
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created in CFTv3.3-IQG-Unified-Framework)
+    - docs/passes/PASS-2026-12-02-804.yaml
+  commits:
+    - CFTv3.3-IQG-Unified-Framework: 4f796bb38ce6c8ffbdfdeb956b86f1e82ee4ece5
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Residual classification for CFTv3.3-IQG-Unified-Framework closed (RESEARCH / claim ≤2 synthesis ledger, claim-capped)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only addition; existing docs-ci not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE (no new secrets or surface)
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based classification matching README/RESEARCH/GOVERNANCE)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - CFTv3.3-IQG-Unified-Framework is RESEARCH synthesis / consistency ledger (claim ≤2). CLAIM_STATUS.md now present and consistent with existing docs/CI.
+    - Residual count reduced by 1. Classification gap remains for remaining residuals.
+    - ADL-Governance remains the persistent Nexus state for passes and queue.
+  failures: []
+  decisions:
+    - REUSE existing governance and classification pattern. No new repo or capability.
+    - Classification based on README, RESEARCH, GOVERNANCE, tree, and CI presence only. No fabrication.
+    - Preserve history. Operator-only for any archive flags or claim elevation.
+
+REMAINING:
+  incomplete:
+    - Systematic identification of remaining residuals without CLAIM_STATUS.md.
+    - Full capability/dependency/authority graphs.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit the next residual repository lacking CLAIM_STATUS.md; add CLAIM_STATUS.md if justified.
+  reason: Continue incremental highest-value residual closure.
+  prerequisites:
+    - Live GitHub access
+    - Residual list refresh
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live tree observation SHA 5e7e5ba91e13ddfe6bc405d2da6a4dc0d0245ace
+    - README.md, RESEARCH.md, GOVERNANCE.md inspection
+    - CLAIM_STATUS.md commit 4f796bb38ce6c8ffbdfdeb956b86f1e82ee4ece5 on CFTv3.3-IQG-Unified-Framework
+    - Prior PASS-2026-12-02-803
