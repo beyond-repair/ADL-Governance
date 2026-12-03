@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-02T21:00 EST — Randomized Selection Sweep (btc-trading)
+* **Selected repository:** beyond-repair/btc-trading (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** ARCHIVED (archive queue; GitHub flag false) / Claim 0. Historical incomplete trading sketch / CSV inventory only. Tree (SHA 492242b7): BTC-USD.csv (366 rows, 2022-06-12 to 2023-06-12), btc_inventory.py (stdlib inventory, no model), tests/test_inventory.py, kucoin btc.py (historical incomplete), requirements.txt (unpinned, unused by CI), .github/workflows/ci.yml (inventory unittest). CLAIM_STATUS.md / ARCHIVED.md / README.md consistent. No neural_network.py etc. No live execution. Credential removed from HEAD. No Dependabot alerts. Termination conditions met for ARCHIVED class.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/ARCHIVED/CI/code/tests inspection. No code mutations. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. History preserved. Idempotent documentation only. No destructive actions.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep. Do not enter autonomous infinite review cycle.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, list_dependabot_alerts). Code/docs/CI hierarchy. Deterministic verification of classification.
+
 ## 2026-12-02T20:22 EST — Continuity Confirmation: Live Inventory 90
 - **Scope:** Confirm live portfolio inventory and residual status continuity. DISCOVER → DOCUMENT → GOVERN.
 - **Phase:** Bounded continuity sweep.
