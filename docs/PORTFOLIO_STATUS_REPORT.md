@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-04T01:01 UTC (Sweep-2026-12-04-0101 — Random Selection: SEEM-Cognitive-Microservice re-audit)
+**Last Updated:** 2026-12-04T04:01 UTC (Sweep-2026-12-04-0401 — Random Selection: ADL-Mathematical-Proofs)
 
 **Account:** beyond-repair
 
@@ -18,14 +18,14 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. Prior cycle: mendthegame classified RESEARCH / Claim 0.
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ADL-Mathematical-Proofs reconfirmed RESEARCH / Claim ≤1 (formalizations/proofs framework; W=0.08 convention only).
 
-**SUPERSEDED:** Historical variants absorbed into canonical pillars. This cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room).
+**SUPERSEDED:** Historical variants absorbed into canonical pillars. Prior cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle residuals retained.
 
 ## Phase-3 Live Verification (this cycle)
-* **SEEM-Cognitive-Microservice:** Tree verified (SHA 268f7ccfd1822864dea9036858c7fd50169918f3): README.md, SUPERSEDED.md, CLAIM_STATUS.md (SUPERSEDED / Claim-0 sketch), tests/ (behavior only), no .github/workflows. Classification SUPERSEDED reconfirmed. No unsupported claims. Termination MET for class.
+* **ADL-Mathematical-Proofs:** Tree verified (pre-change SHA c8db4e69): README.md, CLAIM_STATUS.md (RESEARCH / Claim ≤1), assumptions/, docs/, proofs/ (outline), formalizations/notebooks/ empty with .gitkeep. No unsupported claims. Safe updates applied: refreshed CLAIM_STATUS Last Verified, added MIT LICENSE, added .github/workflows/docs-ci.yml for structure checks. Termination MET for RESEARCH class.
 * Prior pillar verification retained from previous cycle.
 
 All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
