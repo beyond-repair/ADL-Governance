@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-12-04-805
+  parent_pass: PASS-2026-12-02-804
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 0
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Self-audit ADL-Governance and add CLAIM_STATUS.md consistent with its role as governing constitution.
+  reason_selected: Final residual under GAP-CLASSIFY-001 listed in OPERATOR_QUEUE; highest-value bounded slice to close classification for the governing source itself.
+
+DISCOVERY:
+  findings:
+    - ADL-Governance lacked root CLAIM_STATUS.md despite being the canonical constitution.
+    - README, docs/CONSTITUTION.md, docs/CLAIM_VALIDATION.md, passes/, and SWEEP_HISTORY.md confirm ACTIVE governing role.
+    - No product, physics, or elevated claims present or implied.
+    - Scripts enforce pass structural consistency only.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - CLAIM_STATUS.md (created)
+    - docs/passes/PASS-2026-12-04-805.yaml
+  commits:
+    - CLAIM_STATUS.md: ab8c2508f52e9ae775d1b54e3af2b41f1ada286b
+    - this commit
+  capabilities_added_or_changed:
+    - Self-classification for ADL-Governance closed (ACTIVE / Claim ≤0 meta-governance)
+    - Persistent pass record updated
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only; existing check_passes.py not re-executed in this pass)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ADL-Governance is ACTIVE governing constitution (Claim ≤0). CLAIM_STATUS.md now present and consistent.
+    - GAP-CLASSIFY-001 residual for self closed. Portfolio classification essentially complete pending optional operator items.
+  failures: []
+  decisions:
+    - REUSE existing classification pattern. No new capability or elevation.
+    - Classification based on existing docs and role only.
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency/authority graphs remain residual.
+    - Optional operator items (archived flags, Dependabot, PRs) persist.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Begin incremental construction or update of capability and dependency graphs from live census and CLAIM_STATUS presence.
+  reason: Classification residual closed; next highest-value is graph completeness for ecosystem understanding.
+  prerequisites:
+    - Live GitHub access
+    - Updated OPERATOR_QUEUE
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - CLAIM_STATUS.md commit ab8c2508f52e9ae775d1b54e3af2b41f1ada286b
+    - Live tree and README/CONSTITUTION inspection
+    - Prior PASS-2026-12-02-804 and OPERATOR_QUEUE.md
