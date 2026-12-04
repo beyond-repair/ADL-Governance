@@ -1,5 +1,18 @@
 # Sweep History
 
+## 2026-12-04T00:20 UTC — Phase-3 Mandatory Live Verification: forge-aegis + sovereign-clean-room + BlockSwarm + Digital_Double_virtual_workforce
+* **Selected repositories:** beyond-repair/forge-aegis, beyond-repair/sovereign-clean-room, beyond-repair/BlockSwarm, beyond-repair/Digital_Double_virtual_workforce (Phase 3 mandatory)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
+* **Findings:** All four reconfirmed ACTIVE / RUNNABLE SKETCH (claim-capped). Live trees verified:
+  - forge-aegis (SHA e7188d52): CLAIM_STATUS.md ACTIVE, .github/ CI, python/tests/, fls/ specs, LICENSE TBD residual.
+  - sovereign-clean-room (SHA 97672b8c): CLAIM_STATUS.md, .github/, core/, tests/, requirements.
+  - BlockSwarm (SHA ec35d43f): CLAIM_STATUS.md ACTIVE (AI advises; cannot execute), foundry.yml CI, contracts/, test/.
+  - Digital_Double_virtual_workforce (SHA 1905d2f1): CLAIM_STATUS.md, .github/, src/, tests/, package.json.
+  No unsupported claims. Termination conditions ongoing for ACTIVE class. No critical CI/security findings in trees.
+* **Actions performed:** Live tree/CLAIM_STATUS inspection. No code mutations in targets. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. History preserved. Idempotent documentation only. No destructive actions.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, search_repositories). Code/docs/CI hierarchy. Deterministic verification of classification.
+
 ## 2026-12-03T21:00 UTC — Random Selection: mendthegame
 * **Selected repository:** beyond-repair/mendthegame (random from portfolio of 90; seed 42)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
