@@ -1,0 +1,74 @@
+PASS:
+  id: PASS-2026-12-04-806
+  parent_pass: PASS-2026-12-04-805
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Begin incremental construction of capability and dependency graphs via updated name observation.
+  reason_selected: NEXT from PASS-2026-12-04-805. Highest-value bounded slice: freeze current portfolio name count for drift baseline.
+
+DISCOVERY:
+  findings:
+    - Live search user:beyond-repair total_count 90, incomplete_results false.
+    - Prior frozen observation 2026-11-22 had 89 names.
+    - Full sorted name list extraction truncated by tool response size; count confirmed.
+    - aegis-repo-graph locked catalog remains 72; observation-only update.
+
+CHANGES:
+  repositories:
+    - beyond-repair/aegis-repo-graph
+  files:
+    - docs/OBSERVATION-2026-12-04.md
+  commits:
+    - a70b134d3e98d429cb8f28e3459382d091237538
+  capabilities_added_or_changed:
+    - Name-count observation for 2026-12-04: IMPLEMENTED (docs only)
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog expansion, no claim elevation)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Portfolio size observed at 90 on 2026-12-04.
+    - Tooling truncates full list extraction at ~20k chars; full name set deferred.
+  failures: []
+  decisions:
+    - EXTEND aegis-repo-graph with observation docs only. Do not mutate locked catalog.
+    - Defer full sorted tuple to next slice.
+
+REMAINING:
+  incomplete:
+    - Full sorted OBSERVED_NAMES tuple for 2026-12-04.
+    - Capability and dependency graph edges beyond name presence.
+  blockers: []
+  new_gaps:
+    - GAP-GRAPHS-002: Extract and freeze full sorted name set for 2026-12-04 observation.
+
+NEXT:
+  objective_id: GAP-GRAPHS-002
+  action: Extract full sorted repository name list (90) and add graph/observed_2026_12_04.py matching prior format, then wire observation_reconfirm into drift.py.
+  reason: Count confirmed; next bounded slice is the complete frozen name set for drift comparison.
+  prerequisites:
+    - Live GitHub access
+    - Tool response pagination or local aggregation
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/a70b134d3e98d429cb8f28e3459382d091237538
+    - PASS-2026-12-04-805 NEXT
