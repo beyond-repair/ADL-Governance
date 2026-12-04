@@ -1,5 +1,12 @@
 # Sweep History
 
+## 2026-12-04T21:09 UTC — Basilisk PASS-2026-12-04-806: GAP-GRAPHS-001 observation slice
+* **Objective:** Begin incremental graph construction via 2026-12-04 name-count observation.
+* **Findings:** Live portfolio total_count=90. Added docs/OBSERVATION-2026-12-04.md to aegis-repo-graph. No catalog mutation.
+* **Actions:** Created observation doc and this pass record.
+* **Residual:** Full sorted name tuple deferred (GAP-GRAPHS-002). Capability/dependency edges residual.
+* **Evidence:** Search total_count=90; commit a70b134d3e98d429cb8f28e3459382d091237538; PASS-2026-12-04-806.yaml.
+
 ## 2026-12-04T18:05 UTC — Random Selection: ADL_NEXUS_COMMAND_CENTER
 * **Selected repository:** beyond-repair/ADL_NEXUS_COMMAND_CENTER (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
