@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-04T14:19 UTC (Sweep-2026-12-04-1419 — Random Selection: ware-constant-phenomenology)
+**Last Updated:** 2026-12-04T18:05 UTC (Sweep-2026-12-04-1805 — Random Selection: ADL_NEXUS_COMMAND_CENTER)
 
 **Account:** beyond-repair
 
@@ -18,22 +18,22 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ware-constant-phenomenology reconfirmed RESEARCH / Claim 1–2 (runnable phenomenology sketches, SPARC scoring, constant-W action; no experimental validation).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ADL_NEXUS_COMMAND_CENTER reconfirmed RESEARCH / Claim ≤1 (Grok App Builder Vite/TanStack scaffold; experimental UI sketch).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars. Prior cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle residuals retained.
 
 ## Phase-3 Live Verification (this cycle)
-* **ware-constant-phenomenology:** Tree verified (pre-change SHA 8db3fc8c): README.md (RUNNABLE SKETCH / Claim ≤2), CLAIM_STATUS.md (RESEARCH / 1–2), GOVERNANCE.md, extensive AUDIT_*.md, Python scoring scripts (sparc_*.py, killgate, verify_constant_W_action, spectral_Wstar), tests/test_claim0.py, .github/workflows/docs-presence.yml, data/sparc_flat.csv (Lelli+2016). No unsupported claims (SPARC χ² explicitly UNSUPPORTED). Safe update: refreshed CLAIM_STATUS.md with Last Verified 2026-12-04. Termination MET for RESEARCH class.
+* **ADL_NEXUS_COMMAND_CENTER:** Tree verified (pre-change SHA 51d7f09c): README.md (RESEARCH / Claim ≤1, not production), CLAIM_STATUS.md (RESEARCH), package.json (scripts for test/typecheck/dev), .github/workflows/ci.yml (npm ci + typecheck + test), src/ (components/lib/routes), .data/ (committed PGLite despite .gitignore). CI was failing due to package-lock.json desync (ajv mismatch). Safe updates: refreshed CLAIM_STATUS.md with Last Verified 2026-12-04 and CI note; regenerated and pushed package-lock.json (npm ci now succeeds locally). Termination MET for RESEARCH class. No unsupported claims.
 * Prior pillar verification retained from previous cycle.
 
-All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
+All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees post-fix.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (ADL-Governance self remaining).
 GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle).
-No critical CI failures on reviewed pillars or this cycle. No critical security findings.
+No critical CI failures on reviewed pillars or this cycle (post lockfile fix). No critical security findings.
 Full capability inventory, dependency graph, and Phase 4-10 for all residual repositories remain open.
 
 **Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos (ADL-Governance) and full capability/dependency graphs. Classifications for pillars reconfirmed via live Phase 3, no unsupported claims. Stop after one governed sweep. Do not loop.
