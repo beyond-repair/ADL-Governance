@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-04T14:19 UTC — Random Selection: ware-constant-phenomenology
+* **Selected repository:** beyond-repair/ware-constant-phenomenology (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim 1–2. Runnable phenomenology sketches for Ware Constant / CFT line (SPARC-style scoring, kill-gates, constant-W action verification, spectral Wstar, white-light QED bounds). Tree (pre SHA 8db3fc8c): README.md (explicit RUNNABLE SKETCH / NOT COMPLETE PRODUCT / Claim ≤2), CLAIM_STATUS.md (RESEARCH, SPARC χ² UNSUPPORTED, no thrust/energy), GOVERNANCE.md (points to ADL-Governance), numerous dated AUDIT_*.md, Python modules, tests/test_claim0.py (smoke + median χ² check), data/ (Lelli+2016 SPARC), .github/workflows/docs-presence.yml. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/GOVERNANCE/tests inspection. Safe idempotent update: refreshed CLAIM_STATUS.md with Last Verified 2026-12-04 and sweep note. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, create_or_update_file). Code/docs/tests hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-04T04:01 UTC — Random Selection: ADL-Mathematical-Proofs
 * **Selected repository:** beyond-repair/ADL-Mathematical-Proofs (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
