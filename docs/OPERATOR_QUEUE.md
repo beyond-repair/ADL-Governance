@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-04T14:19 UTC
+**Last Updated:** 2026-12-04T18:05 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. **CLOSED for self:** ADL-Governance CLAIM_STATUS.md added (ACTIVE / Claim ≤0 meta-governance) via PASS-2026-12-04-805. Prior residuals closed. Portfolio classification essentially complete. Remaining: optional operator items and full graphs.
@@ -21,6 +21,7 @@
 - SEEM-Cognitive-Microservice: Termination MET for SUPERSEDED / Claim 0 class (historical sketch; successor sovereign-clean-room; tests for behavior only; no unsupported claims). Optional operator-only to set GitHub archived=true (flag currently false). No further action required.
 - ADL-Mathematical-Proofs: Termination MET for RESEARCH / Claim ≤1 class (mathematical framework; CLAIM_STATUS refreshed; MIT LICENSE added; docs-ci.yml structure checks added; no unsupported claims). Formalizations ongoing by design. No further action required.
 - ware-constant-phenomenology: Termination MET for RESEARCH / Claim 1–2 class (runnable phenomenology sketches; CLAIM_STATUS refreshed with 2026-12-04 verification; SPARC χ² explicitly UNSUPPORTED; docs-presence CI; tests present; no unsupported claims). No further action required.
+- ADL_NEXUS_COMMAND_CENTER: Termination MET for RESEARCH / Claim ≤1 class (App Builder scaffold; CLAIM_STATUS refreshed; package-lock.json regenerated and pushed to resolve CI npm ci failure; no unsupported claims). Optional operator-gated: history rewrite or git rm --cached for committed .data/ PGLite files (gitignore present). No further action required.
 - Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report). Next objective GAP-GRAPHS-001.
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
@@ -34,9 +35,9 @@
 - AEGIS-Project-Nehemiah-: Termination MET for ACTIVE spec sibling. No further action required.
 
 ## Destructive / High-Risk (none pending)
-No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
+No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle. Optional .data cleanup for ADL_NEXUS_COMMAND_CENTER remains operator-gated (history rewrite required for full removal).
 
 ## Security Escalations
-None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite). Recent form-data pin closed one CVE.
+None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite). Recent form-data pin closed one CVE. ADL_NEXUS_COMMAND_CENTER has Dependabot alerts post-lockfile (non-critical for RESEARCH class).
 
 Evidence hierarchy enforced. No unsupported claims. GAP-CLASSIFY-001 self residual closed; graphs residual recorded; stop.
