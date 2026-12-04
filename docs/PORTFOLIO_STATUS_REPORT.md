@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-04T04:01 UTC (Sweep-2026-12-04-0401 — Random Selection: ADL-Mathematical-Proofs)
+**Last Updated:** 2026-12-04T14:19 UTC (Sweep-2026-12-04-1419 — Random Selection: ware-constant-phenomenology)
 
 **Account:** beyond-repair
 
@@ -9,7 +9,7 @@
 **Governing Source:** ADL-Governance
 
 ## Inventory Summary
-* Total: 90 (confirmed via live GitHub search on 2026-12-03; stable)
+* Total: 90 (confirmed via live GitHub search on 2026-12-04; stable)
 * GitHub archived flag: only CFT-v3.0 (confirmed prior cycles)
 * All others non-archived
 
@@ -18,14 +18,14 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ADL-Mathematical-Proofs reconfirmed RESEARCH / Claim ≤1 (formalizations/proofs framework; W=0.08 convention only).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ware-constant-phenomenology reconfirmed RESEARCH / Claim 1–2 (runnable phenomenology sketches, SPARC scoring, constant-W action; no experimental validation).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars. Prior cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle residuals retained.
 
 ## Phase-3 Live Verification (this cycle)
-* **ADL-Mathematical-Proofs:** Tree verified (pre-change SHA c8db4e69): README.md, CLAIM_STATUS.md (RESEARCH / Claim ≤1), assumptions/, docs/, proofs/ (outline), formalizations/notebooks/ empty with .gitkeep. No unsupported claims. Safe updates applied: refreshed CLAIM_STATUS Last Verified, added MIT LICENSE, added .github/workflows/docs-ci.yml for structure checks. Termination MET for RESEARCH class.
+* **ware-constant-phenomenology:** Tree verified (pre-change SHA 8db3fc8c): README.md (RUNNABLE SKETCH / Claim ≤2), CLAIM_STATUS.md (RESEARCH / 1–2), GOVERNANCE.md, extensive AUDIT_*.md, Python scoring scripts (sparc_*.py, killgate, verify_constant_W_action, spectral_Wstar), tests/test_claim0.py, .github/workflows/docs-presence.yml, data/sparc_flat.csv (Lelli+2016). No unsupported claims (SPARC χ² explicitly UNSUPPORTED). Safe update: refreshed CLAIM_STATUS.md with Last Verified 2026-12-04. Termination MET for RESEARCH class.
 * Prior pillar verification retained from previous cycle.
 
 All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
