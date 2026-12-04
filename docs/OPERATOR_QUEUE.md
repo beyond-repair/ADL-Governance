@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-04T04:01 UTC
+**Last Updated:** 2026-12-04T04:07 UTC
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories (continued; pillars reconfirmed ACTIVE via live Phase 3 verification; SEEM-Cognitive-Microservice SUPERSEDED Claim 0 reconfirmed; ADL-Mathematical-Proofs RESEARCH Claim ≤1 reconfirmed with safe CI/LICENSE/CLAIM_STATUS updates; Digital_Double_virtual_workforce residual closed via CLAIM_STATUS.md; sovereign-clean-room residual closed; CFTv3.3-IQG-Unified-Framework residual closed; thrust-target-30 RESEARCH Claim 0 termination MET; Agent-Snake ARCHIVED Claim 0 termination MET; btc-trading ARCHIVED Claim 0 termination MET; AEGIS-Project-Nehemiah- ACTIVE spec sibling reconfirmed; AtomicNexusAI RESEARCH Claim 0 reconfirmed; adl-function-census RESEARCH Claim ≤1 reconfirmed; CFT-v3.0 SUPERSEDED/ARCHIVED Claim 0 reconfirmed; Sovereign-OS RESEARCH Claim 0 reconfirmed via PASS-2026-12-03-800; fantom_trading_bot_2 ARCHIVED Claim 0 reconfirmed; os-family-constitution-map RESEARCH Claim ≤1 reconfirmed; mendthegame RESEARCH Claim 0 classified; termination MET for pillar and spec class and recent RESEARCH/ARCHIVED/SUPERSEDED). Remaining residual: ADL-Governance self.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. **CLOSED for self:** ADL-Governance CLAIM_STATUS.md added (ACTIVE / Claim ≤0 meta-governance) via PASS-2026-12-04-805. Prior residuals closed. Portfolio classification essentially complete. Remaining: optional operator items and full graphs.
 - GAP-CI-003: Diagnose and remediate nexuscommand2 test:nexus failure so CI can reach green (residual from prior cycle).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch. Root CLAIM_STATUS.md now present.
@@ -20,7 +20,7 @@
 - mendthegame: Termination MET for RESEARCH / Claim 0 class (private browser RPG workspace; CI/tests present; claims locked; not shipped product). No further action required.
 - SEEM-Cognitive-Microservice: Termination MET for SUPERSEDED / Claim 0 class (historical sketch; successor sovereign-clean-room; tests for behavior only; no unsupported claims). Optional operator-only to set GitHub archived=true (flag currently false). No further action required.
 - ADL-Mathematical-Proofs: Termination MET for RESEARCH / Claim ≤1 class (mathematical framework; CLAIM_STATUS refreshed; MIT LICENSE added; docs-ci.yml structure checks added; no unsupported claims). Formalizations ongoing by design. No further action required.
-- Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report).
+- Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report). Next objective GAP-GRAPHS-001.
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
 - stress-tensor-modification: Optional operator note on GitHub description if stale (current CLAIM_STATUS and README authoritative; no thrust claims). Stage-2 continuum nulls on branch stage2-numerical-closure (not default).
@@ -38,4 +38,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite). Recent form-data pin closed one CVE.
 
-Evidence hierarchy enforced. No unsupported claims. One governed residual classification pass complete; residuals recorded; stop.
+Evidence hierarchy enforced. No unsupported claims. GAP-CLASSIFY-001 self residual closed; graphs residual recorded; stop.
