@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-04T04:01 UTC — Random Selection: ADL-Mathematical-Proofs
+* **Selected repository:** beyond-repair/ADL-Mathematical-Proofs (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Mathematical source reconciliation and formalizations framework (Ware Constant as research convention W=0.08 only, Coherence Drive theoretical). Tree (pre SHA c8db4e69): README.md, CLAIM_STATUS.md, assumptions/ (canonical-symbol-registry.md, ware-constant-registry.md), docs/ (M1-source-reconciliation.md), proofs/ (ware-constant-phenomenology-outline.md), empty formalizations/notebooks with .gitkeep. No tests/CI previously. No unsupported claims. Explicit ADL-SEEM methodology, no symbol drift, no assumption laundering.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/M1/symbol-registry inspection. Safe idempotent updates: refreshed CLAIM_STATUS.md Last Verified to 2026-12-04 and lifecycle note; added MIT LICENSE; added .github/workflows/docs-ci.yml (structure + key file checks). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. History preserved. No destructive actions.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Formalizations ongoing by design. Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, create_or_update_file). Code/docs hierarchy. Deterministic verification of classification and structure.
+
 ## 2026-12-04T01:01 UTC — Random Selection: SEEM-Cognitive-Microservice
 * **Selected repository:** beyond-repair/SEEM-Cognitive-Microservice (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
