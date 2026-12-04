@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-04T00:20 UTC (Sweep-2026-12-04-0020 — Phase-3 Mandatory Live Verification: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
+**Last Updated:** 2026-12-04T01:01 UTC (Sweep-2026-12-04-0101 — Random Selection: SEEM-Cognitive-Microservice re-audit)
 
 **Account:** beyond-repair
 
@@ -20,17 +20,15 @@
 
 **RESEARCH:** Residual experimental and incomplete repositories under claim discipline. Prior cycle: mendthegame classified RESEARCH / Claim 0.
 
-**SUPERSEDED:** Historical variants absorbed into canonical pillars.
+**SUPERSEDED:** Historical variants absorbed into canonical pillars. This cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room).
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle residuals retained.
 
 ## Phase-3 Live Verification (this cycle)
-* **forge-aegis:** Tree verified (SHA e7188d52): README.md, CLAIM_STATUS.md (ACTIVE / RUNNABLE SKETCH), .github/, python/tests/, pyproject.toml, fls/ specs, SECURITY.md, LICENSE (TBD residual). CI workflows present. Classification ACTIVE reconfirmed. No unsupported claims.
-* **sovereign-clean-room:** Tree verified (SHA 97672b8c): README.md, CLAIM_STATUS.md, .github/, core/, tests/, requirements.txt, SECURITY.md. CI present. Classification ACTIVE reconfirmed.
-* **BlockSwarm:** Tree verified (SHA ec35d43f): README.md, CLAIM_STATUS.md (ACTIVE / RUNNABLE SKETCH, AI advises cannot execute), .github/workflows/foundry.yml, contracts/, test/, foundry.toml, GOVERNANCE.md, SECURITY.md, LICENSE. Classification ACTIVE reconfirmed. Prior CI green noted.
-* **Digital_Double_virtual_workforce:** Tree verified (SHA 1905d2f1): README.md, CLAIM_STATUS.md, CANONICAL.md, .github/, src/, tests/, package.json, pyproject.toml, SECURITY.md. Classification ACTIVE reconfirmed.
+* **SEEM-Cognitive-Microservice:** Tree verified (SHA 268f7ccfd1822864dea9036858c7fd50169918f3): README.md, SUPERSEDED.md, CLAIM_STATUS.md (SUPERSEDED / Claim-0 sketch), tests/ (behavior only), no .github/workflows. Classification SUPERSEDED reconfirmed. No unsupported claims. Termination MET for class.
+* Prior pillar verification retained from previous cycle.
 
-All four mandatory pillars exhibit code + tests/CI structure + claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
+All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (ADL-Governance self remaining).
