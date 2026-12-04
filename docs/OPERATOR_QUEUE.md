@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-04T04:07 UTC
+**Last Updated:** 2026-12-04T14:19 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. **CLOSED for self:** ADL-Governance CLAIM_STATUS.md added (ACTIVE / Claim ≤0 meta-governance) via PASS-2026-12-04-805. Prior residuals closed. Portfolio classification essentially complete. Remaining: optional operator items and full graphs.
@@ -20,6 +20,7 @@
 - mendthegame: Termination MET for RESEARCH / Claim 0 class (private browser RPG workspace; CI/tests present; claims locked; not shipped product). No further action required.
 - SEEM-Cognitive-Microservice: Termination MET for SUPERSEDED / Claim 0 class (historical sketch; successor sovereign-clean-room; tests for behavior only; no unsupported claims). Optional operator-only to set GitHub archived=true (flag currently false). No further action required.
 - ADL-Mathematical-Proofs: Termination MET for RESEARCH / Claim ≤1 class (mathematical framework; CLAIM_STATUS refreshed; MIT LICENSE added; docs-ci.yml structure checks added; no unsupported claims). Formalizations ongoing by design. No further action required.
+- ware-constant-phenomenology: Termination MET for RESEARCH / Claim 1–2 class (runnable phenomenology sketches; CLAIM_STATUS refreshed with 2026-12-04 verification; SPARC χ² explicitly UNSUPPORTED; docs-presence CI; tests present; no unsupported claims). No further action required.
 - Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report). Next objective GAP-GRAPHS-001.
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
