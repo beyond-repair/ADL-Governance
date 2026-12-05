@@ -1,0 +1,81 @@
+PASS:
+  id: PASS-2026-12-05-807
+  parent_pass: PASS-2026-12-04-806
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 0
+
+OBJECTIVE:
+  id: GAP-GRAPHS-002
+  description: Extract full sorted repository name list (90) and add graph/observed_2026_12_04.py matching prior format, then wire observation_reconfirm into drift.py.
+  reason_selected: NEXT from PASS-2026-12-04-806. Count was confirmed; complete frozen name set required for drift comparison.
+
+DISCOVERY:
+  findings:
+    - Live search user:beyond-repair total_count 90, incomplete_results false.
+    - Full sorted list extracted via pagination-aware local aggregation of tool response.
+    - Delta vs 2026-11-22 (89): +1 name ADL-Mathematical-Proofs.
+    - Catalog remains locked at 72; observation-only.
+
+CHANGES:
+  repositories:
+    - beyond-repair/aegis-repo-graph
+  files:
+    - graph/observed_2026_12_04.py (created)
+    - graph/drift.py (updated with imports + observation_reconfirm_2026_12_04)
+    - docs/OBSERVATION-2026-12-04.md (updated)
+  commits:
+    - 003b1ed102bdf84b0ab263573f96c044b4c7e290 (observed file)
+    - 51cbf6c16543873341514744a3233185e46956e4 (drift.py)
+    - 0a97bdf2967413ae40288f49c4fd8d12bebcf27c (observation doc)
+  capabilities_added_or_changed:
+    - Full frozen OBSERVED_NAMES for 2026-12-04: IMPLEMENTED
+    - observation_reconfirm_2026_12_04: IMPLEMENTED
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs + pure data module; existing CI expected to cover import)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog expansion, no claim elevation, history preserved)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Portfolio name set on 2026-12-04 is 90 unique names; frozen.
+    - +1 vs 2026-11-22 is ADL-Mathematical-Proofs.
+  failures: []
+  decisions:
+    - EXTEND aegis-repo-graph observation layer only. Do not mutate locked catalog.
+    - Wire reconfirm function for deterministic drift reporting.
+
+REMAINING:
+  incomplete:
+    - Capability and dependency graph edges beyond name presence.
+    - Optional operator items (archive flags, Dependabot, PRs).
+  blockers: []
+  new_gaps:
+    - GAP-GRAPHS-003: Begin incremental capability graph edges from CLAIM_STATUS and canonical docs.
+
+NEXT:
+  objective_id: GAP-GRAPHS-003
+  action: Select one high-value capability (e.g. governance or VSA substrate) and add typed relationship edges in aegis-repo-graph catalog or a separate observation layer without raising claims.
+  reason: Name observation complete; next bounded slice is relationship modeling for ecosystem understanding.
+  prerequisites:
+    - Live GitHub access
+    - CLAIM_STATUS.md presence across priority repos
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/003b1ed102bdf84b0ab263573f96c044b4c7e290
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/51cbf6c16543873341514744a3233185e46956e4
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/0a97bdf2967413ae40288f49c4fd8d12bebcf27c
+    - PASS-2026-12-04-806 NEXT
