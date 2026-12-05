@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-05T14:00 UTC — Random Selection: ADL-Mathematical-Proofs
+* **Selected repository:** beyond-repair/ADL-Mathematical-Proofs (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Mathematical source reconciliation and formalizations repository. W = 0.08 locked as research convention/reference only (not fundamental constant). Tree (SHA 72b97c1b): README.md (explicit RESEARCH / ADL-SEEM principles / claim discipline), CLAIM_STATUS.md (refreshed), assumptions/ registries, docs/M1 + methodology, proofs/ outline, docs-ci.yml structure checks, MIT LICENSE. Empty formalizations/notebooks/proofs dirs with .gitkeep. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/CI inspection. Safe idempotent update: refreshed CLAIM_STATUS.md Last Verified to 2026-12-05 with sweep note. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes required (termination MET). No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Optional operator-only items residual. Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, create_or_update_file). Code/docs/tests/CI hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-05T04:00 UTC — Random Selection: ADL-Portfolio-Census
 * **Selected repository:** beyond-repair/ADL-Portfolio-Census (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
