@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-04T18:05 UTC
+**Last Updated:** 2026-12-05T01:00 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. **CLOSED for self:** ADL-Governance CLAIM_STATUS.md added (ACTIVE / Claim ≤0 meta-governance) via PASS-2026-12-04-805. Prior residuals closed. Portfolio classification essentially complete. Remaining: optional operator items and full graphs.
@@ -27,7 +27,7 @@
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
 - stress-tensor-modification: Optional operator note on GitHub description if stale (current CLAIM_STATUS and README authoritative; no thrust claims). Stage-2 continuum nulls on branch stage2-numerical-closure (not default).
 - CFTv3.3-IQG-Unified-Framework: Optional operator note on GitHub description if stale (current README/GOVERNANCE/CLAIM_STATUS authoritative; synthesis ledger only, claim ≤2). Residual closed. No further action required.
-- quantum_A.I._optimization.py: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / archive_queue documented). Termination MET. No further action required.
+- quantum_A.I._optimization.py: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / archive_queue documented in CLASSIFICATION.md / CLAIM_STATUS.md / README.md). Reconfirmed 2026-12-05. Termination MET for ARCHIVED class. No further action required.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired (CLAIM_STATUS notes candidate; no further action required for classification).
 - scale-functional-I: Optional registry note update ("no workflow" outdated; CI.yml present). Termination MET for RESEARCH. No further action required.
 - thrust-target-30: Termination MET for RESEARCH / Claim 0. No further action required.
