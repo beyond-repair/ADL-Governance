@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-05T04:00 UTC (Sweep-2026-12-05-0400 — Random Selection: ADL-Portfolio-Census)
+**Last Updated:** 2026-12-05T14:00 UTC (Sweep-2026-12-05-1400 — Random Selection: ADL-Mathematical-Proofs)
 
 **Account:** beyond-repair
 
@@ -18,14 +18,14 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ADL-Portfolio-Census reconfirmed RESEARCH / Claim ≤1 (locked 2026-09-04 snapshot of 42 rows; not live completeness).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: ADL-Mathematical-Proofs reconfirmed RESEARCH / Claim ≤1 (mathematical source reconciliation / formalizations; W=0.08 as research convention only).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars. Prior cycle: SEEM-Cognitive-Microservice reconfirmed SUPERSEDED / Claim 0.
 
 **ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Prior cycle: quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0.
 
 ## Phase-3 Live Verification (this cycle)
-* **ADL-Portfolio-Census:** Tree verified (SHA 48511878): README.md (RESEARCH / Claim ≤1 / locked snapshot / not live completeness), CLAIM_STATUS.md (refreshed Last Verified 2026-12-05), census/engine.py + inventory.py (deterministic SCAN/FORK/ANCHOR validator over 42-row locked inventory), tests/test_census.py, .github/workflows/ci.yml (Python 3.12, pytest + engine), pyproject.toml (v0.1.2), docs/SWEEP.md + SWEEP-227.md. Claim-capped structural tool. No live crawler. No unsupported claims. History preserved. Termination MET for RESEARCH class. Optional operator-only GitHub archive flag remains.
+* **ADL-Mathematical-Proofs:** Tree verified (SHA 72b97c1b): README.md (RESEARCH / mathematical frameworks / claim discipline), CLAIM_STATUS.md (refreshed Last Verified 2026-12-05), assumptions/canonical-symbol-registry.md + ware-constant-registry.md, docs/M1-source-reconciliation.md + methodology.md, proofs/ware-constant-phenomenology-outline.md, .github/workflows/docs-ci.yml (structure checks), LICENSE (MIT), empty formalizations/notebooks/proofs with .gitkeep. No executable product. No unsupported claims. History preserved. Termination MET for RESEARCH class. Formalizations ongoing by design.
 * Prior pillar verification retained from previous cycle.
 
 All reviewed exhibit claim-capped docs. Termination conditions ongoing for ACTIVE class. No critical issues observed in trees.
