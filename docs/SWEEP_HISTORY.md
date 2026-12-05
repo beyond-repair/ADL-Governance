@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-05T01:00 UTC — Random Selection: quantum_A.I._optimization.py
+* **Selected repository:** beyond-repair/quantum_A.I._optimization.py (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** ARCHIVED / Claim 0. Historical Qiskit educational sketch (binary QuadraticProgram + SamplingVQE/NumPyMinimumEigensolver + EstimatorQNN classifier). Tree (SHA 6e5e1070): README.md (explicit ARCHIVED / Claim 0 / not quantum advantage), docs/CLASSIFICATION.md, docs/CLAIM_STATUS.md, quantum_ai_optimization.py (modernized demo logic), tests/, .github/workflows/python-package.yml (3.10/3.11), requirements.txt. Original infeasible constraint repaired; deprecated APIs replaced. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLASSIFICATION/CLAIM_STATUS/code/CI inspection. No code changes required (already termination MET). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Optional operator-only GitHub archived=true flag. Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, create_or_update_file). Code/docs/tests/CI hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-04T21:09 UTC — Basilisk PASS-2026-12-04-806: GAP-GRAPHS-001 observation slice
 * **Objective:** Begin incremental graph construction via 2026-12-04 name-count observation.
 * **Findings:** Live portfolio total_count=90. Added docs/OBSERVATION-2026-12-04.md to aegis-repo-graph. No catalog mutation.
