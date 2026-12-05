@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-05T01:00 UTC
+**Last Updated:** 2026-12-05T04:00 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. **CLOSED for self:** ADL-Governance CLAIM_STATUS.md added (ACTIVE / Claim ≤0 meta-governance) via PASS-2026-12-04-805. Prior residuals closed. Portfolio classification essentially complete. Remaining: optional operator items and full graphs.
@@ -22,12 +22,13 @@
 - ADL-Mathematical-Proofs: Termination MET for RESEARCH / Claim ≤1 class (mathematical framework; CLAIM_STATUS refreshed; MIT LICENSE added; docs-ci.yml structure checks added; no unsupported claims). Formalizations ongoing by design. No further action required.
 - ware-constant-phenomenology: Termination MET for RESEARCH / Claim 1–2 class (runnable phenomenology sketches; CLAIM_STATUS refreshed with 2026-12-04 verification; SPARC χ² explicitly UNSUPPORTED; docs-presence CI; tests present; no unsupported claims). No further action required.
 - ADL_NEXUS_COMMAND_CENTER: Termination MET for RESEARCH / Claim ≤1 class (App Builder scaffold; CLAIM_STATUS refreshed; package-lock.json regenerated and pushed to resolve CI npm ci failure; no unsupported claims). Optional operator-gated: history rewrite or git rm --cached for committed .data/ PGLite files (gitignore present). No further action required.
+- quantum_A.I._optimization.py: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / archive_queue documented in CLASSIFICATION.md / CLAIM_STATUS.md / README.md). Reconfirmed 2026-12-05. Termination MET for ARCHIVED class. No further action required.
+- ADL-Portfolio-Census: Termination MET for RESEARCH / Claim ≤1 class (locked 2026-09-04 snapshot census tool; CLAIM_STATUS refreshed 2026-12-05; CI/tests/docs present; no live completeness claim). Optional operator-only to set GitHub archived=true (flag currently false). No further action required.
 - Full capability inventory and dependency graph for all 90 remains residual (high-level notes in status report). Next objective GAP-GRAPHS-001.
 - Other RESEARCH termination conditions MET for class; no further operator action required unless escalated.
 - coherence-drive: Optional cleanup of stale GitHub repository description (currently claims physics-closed engine; CLAIM_STATUS notes it as stale provenance). PR branch discoveries/2026-10-02-corpus-slice has failed CI (non-blocking for main).
 - stress-tensor-modification: Optional operator note on GitHub description if stale (current CLAIM_STATUS and README authoritative; no thrust claims). Stage-2 continuum nulls on branch stage2-numerical-closure (not default).
 - CFTv3.3-IQG-Unified-Framework: Optional operator note on GitHub description if stale (current README/GOVERNANCE/CLAIM_STATUS authoritative; synthesis ledger only, claim ≤2). Residual closed. No further action required.
-- quantum_A.I._optimization.py: Optional operator-only to set GitHub archived=true (flag currently false; local ARCHIVED / archive_queue documented in CLASSIFICATION.md / CLAIM_STATUS.md / README.md). Reconfirmed 2026-12-05. Termination MET for ARCHIVED class. No further action required.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired (CLAIM_STATUS notes candidate; no further action required for classification).
 - scale-functional-I: Optional registry note update ("no workflow" outdated; CI.yml present). Termination MET for RESEARCH. No further action required.
 - thrust-target-30: Termination MET for RESEARCH / Claim 0. No further action required.
