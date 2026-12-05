@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-05T04:00 UTC — Random Selection: ADL-Portfolio-Census
+* **Selected repository:** beyond-repair/ADL-Portfolio-Census (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Deterministic SCAN/FORK/ANCHOR census tool over locked 2026-09-04 snapshot (42 rows). Not a live crawler or completeness proof. Tree (SHA 48511878): README.md (explicit RESEARCH / Claim ≤1 / locked snapshot), CLAIM_STATUS.md (refreshed), census/engine.py + inventory.py, tests/test_census.py, .github/workflows/ci.yml (3.12 + pytest), pyproject.toml (0.1.2), docs/SWEEP*.md. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/CI inspection. Safe idempotent update: refreshed CLAIM_STATUS.md Last Verified to 2026-12-05 with sweep note. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes required (termination MET). No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues (ADL-Governance self remaining). Optional operator-only GitHub archived=true flag. Full capability/dependency graphs residual. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, create_or_update_file). Code/docs/tests/CI hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-05T01:00 UTC — Random Selection: quantum_A.I._optimization.py
 * **Selected repository:** beyond-repair/quantum_A.I._optimization.py (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
