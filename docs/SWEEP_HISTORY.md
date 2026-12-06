@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T16:17 UTC — Residual Selection: informational-flux-identity
+* **Selected repository:** beyond-repair/informational-flux-identity (residual from RESEARCH class)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Mathematical identity on frozen Coherence Drive residual. Tree contains README.md (explicit LIFECYCLE RESEARCH, Claim ≤1, NOT CLAIMED thrust · continuum · selected W), large CLAIM_STATUS.md, GASKET.md, tests/, scripts/, .github/, pyproject.toml, witness.json. Consistent with parent coherence-drive. No thrust or continuum claims. Termination conditions for RESEARCH ongoing. No CI critical failure observed in structure. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README inspection via GitHub tools. Classification confirmed RESEARCH / Claim ≤1. No code changes required in target repo (docs already claim-capped). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal for classification). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents). Code/docs hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T16:00 UTC — Random Selection: test
 * **Selected repository:** beyond-repair/test (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
@@ -30,7 +38,7 @@
 * **Findings:** All four pillars reconfirmed ACTIVE with locked claim caps. 
   - forge-aegis: CI success run 37258127100 on main e7188d5 (2026-10-05); structure and CLAIM_STATUS.md verified.
   - sovereign-clean-room: CLAIM_STATUS.md added 2026-12-02 (97672b8); CI success run 46971817268 on that head; VSA completeness UNVERIFIED residual retained.
-  - BlockSwarm: CLAIM_STATUS.md added 2026-12-02 (ec35d43); prior CI green retained.
+  - BlockSwarm: CLAIM_STATUS.md added 2026-12-02 (ec35d43); prior CI green retained; this cycle reconfirmed CI success run 46801025793 on CLAIM_STATUS head.
   - Digital_Double_virtual_workforce: CLAIM_STATUS.md added 2026-12-02 (1905d2f); form-data security pin prior; medium Dependabot residuals optional.
 * **Actions performed:** Live commits, CI runs, and structure inspection via GitHub tools. Classifications and claim caps confirmed. Updated PORTFOLIO_STATUS_REPORT.md. No code changes in target repos. No destructive actions. No claim elevation.
 * **Residual:** GAP-CLASSIFY-001 continues for non-pillar residuals. GAP-GRAPHS-001 (full capability/dependency graphs) remains next priority. Exit criteria partially unmet. Stop after this governed sweep.
