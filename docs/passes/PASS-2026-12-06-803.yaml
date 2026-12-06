@@ -1,0 +1,75 @@
+PASS:
+  id: PASS-2026-12-06-803
+  parent_pass: PASS-2026-12-06-802
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 8
+  capabilities_verified: 3
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Continue small capability inventory slice on 3 residual RESEARCH repos (seem-sunder-bridge, seem-identity-unifier, adl-capability-matrix) without mutating locked catalogs.
+  reason_selected: Highest-value residual per prior PASS-802 NEXT; small, evidence-based, non-destructive discovery slice on explicitly named candidates.
+
+DISCOVERY:
+  findings:
+    - Portfolio total_count remains 90 (stable).
+    - seem-sunder-bridge: RESEARCH / Claim ≤1 (MODULE_SURFACE). Interop contract checker v0.1.1 among sunder, sovereign-clean-room, SEEM-2.0, and sunder-cleanroom-vsa-adapter. Modules: bridge/{contract,engine,check,witness}.py + frozen symbol witnesses. Closes Q-003 as contract only; no runtime import or mind. CI present.
+    - seem-identity-unifier: RESEARCH / Claim ≤1 (MODULE_SURFACE). Identity map v0.1.1 for three distinct SEEM repos (SEEM-2.0, SEEM-Cognitive-Microservice hyphen, SEEM-Cognitive_Microservice underscore). Modules: unifier/{engine,identities}.py. Closes Q-FUNC-003; no SUPERSEDES, no isomorphism, no mind. CI present. Snapshot lock 2026-09-05.
+    - adl-capability-matrix: RESEARCH / Claim ≤1. Deterministic cluster + claim-cap checker for dated 67-row snapshot (2026-09-04). Modules: matrix/{engine,load}.py + capability_matrix.json + census_gap_*.json + function_audit_*.json. Validates locked inventory and name gaps; does not expand rows or invent caps. CI present. Live total_count=90 is observational drift only.
+    - All three have CLAIM_STATUS.md / README claim-capped. No unsupported elevation. Runnable offline deterministic checkers.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-803.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Observed surface for seem-sunder-bridge: contract checker (shared_op_coverage, symbol witnesses, dims 4096/8192/16384).
+    - Observed surface for seem-identity-unifier: identity map (three distinct layouts, surfaces seem/banel/dream/vsa, dim 16384, substrate mismatch).
+    - Observed surface for adl-capability-matrix: matrix validator (67-row lock, claim caps NAME_ONLY to TREE_PRESENT_FUNCTIONS_UNAUDITED, compatible_build_queue, census gaps).
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README/CLAIM_STATUS inspection. No local pytest executed this environment.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - seem-sunder-bridge is terminal RESEARCH Claim ≤1 interop contract checker (Q-003 closed as contract).
+    - seem-identity-unifier is terminal RESEARCH Claim ≤1 identity map (Q-FUNC-003 closed; no collapse).
+    - adl-capability-matrix remains locked dated matrix; drift is observational only; function audits are non-elevating.
+  failures: []
+  decisions:
+    - REUSE existing claim-capped docs. No new modules or catalog rewrite. Slice limited to 3 repos.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Additional residual RESEARCH slices.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue small capability inventory slice on 3–5 additional residual RESEARCH repos (e.g., scale-functional-I, m2-renormalization-law, ware-constant-phenomenology) or further observation edges; persist without catalog mutation.
+  reason: Progressive closure of residual graphs after this verified slice.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree / get_file_contents on seem-sunder-bridge, seem-identity-unifier, adl-capability-matrix
+    - Prior PASS-802 and OPERATOR_QUEUE
