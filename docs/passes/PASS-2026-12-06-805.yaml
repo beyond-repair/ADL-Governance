@@ -1,0 +1,72 @@
+PASS:
+  id: PASS-2026-12-06-805
+  parent_pass: PASS-2026-12-06-804
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 12
+  capabilities_verified: 4
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Formalize verification of topological-pinch as claim-capped RESEARCH runnable sketch (gasket-graph residual proxy); observe informational-flux-identity surface without mutation.
+  reason_selected: Next residual named in PASS-804 NEXT and confirmed in same-day SWEEP_HISTORY local pytest (10 passed). Highest-value small non-destructive slice.
+
+DISCOVERY:
+  findings:
+    - topological-pinch: RESEARCH / Claim 0-1 hypothesis. Runnable sketch only. localization.py gasket graph proxy; report.py; tests (test_docs, test_localization, test_report); CI pytest Python 3.12. Historical 92% not reproduced (eta 0.5/0.4/0.1). experimental_validation=false. Tree complete. No unsupported claims.
+    - informational-flux-identity: RESEARCH / Claim ceiling 1. Algebraic finite-rectangle identity VERIFIED (Theorem A, tests). Explicit 16x16 witness. Many gasket fractional scripts and theorems (AQ limit settled for ||F(n,0.45)||). No thrust, continuum, or energy extraction claimed. Large docs (README ~310kB, CLAIM_STATUS ~238kB).
+    - Portfolio total remains 90. Classifications stable. No claim elevation.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-805.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Confirmed topological-pinch: gasket-graph Voronoi residual partition proxy, explicit non-reproduction of 0.92, scale 0.6 observation.
+    - Observed informational-flux-identity: closed-surface flux=divergence identity + extensive gasket fractional audit norms and limit theorems.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README/CLAIM_STATUS inspection. Prior same-day local pytest on topological-pinch reported 10 passed in SWEEP_HISTORY.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - topological-pinch is terminal RESEARCH Claim ≤1 runnable sketch; proxy does not reproduce historical 92%; tests green per prior local verification.
+    - informational-flux-identity holds verified algebraic flux identity and settled fractional limit theorems under claim ceiling 1; no net force claims.
+  failures: []
+  decisions:
+    - REUSE existing claim-capped surfaces. No new modules. Slice limited to formalization of already-verified topological-pinch plus observation of flux-identity.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Deeper audit of informational-flux-identity scripts/theorems if prioritized.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue small capability inventory slice on next residual RESEARCH repos (e.g., coherence-drive or further observation edges from portfolio); persist without catalog mutation.
+  reason: Progressive closure of residual graphs after this verified formalization.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree / get_file_contents on topological-pinch and informational-flux-identity
+    - SWEEP_HISTORY 2026-12-06T20:00 local pytest 10 passed on topological-pinch
+    - Prior PASS-804
