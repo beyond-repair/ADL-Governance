@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T19:07 UTC — Capability Inventory Slice: scale-functional-I, m2-renormalization-law, ware-constant-phenomenology
+* **Selected repositories:** beyond-repair/scale-functional-I, m2-renormalization-law, ware-constant-phenomenology (from prior PASS-803 NEXT)
+* **Phase:** DISCOVER → AUDIT → MODEL → FIND GAP → SELECT SMALL SLICE → BUILD (docs) → VERIFY → PERSIST
+* **Findings:** All three RESEARCH / Claim ≤1 or ≤0/≤2. scale-functional-I: I(ell)/beta_I sketch, no stationary, proxy rejected. m2: provisional W(n) ansatz, locked parameter-free ratios, no F_n. ware-phenomenology: SPARC scoring with honest χ²~9, kill-gates, no elevation. No catalog mutation. Termination for slice MET.
+* **Actions performed:** Live tree/README inspection via GitHub tools. Created PASS-2026-12-06-804.yaml. Updated HEADINGS.md. No code changes in target repos. No claim elevation.
+* **Residual:** GAP-GRAPHS-001 continues. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Prior PASS records. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T19:00 UTC — Random Selection: os-family-constitution-map
 * **Selected repository:** beyond-repair/os-family-constitution-map (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → TEST → DOCUMENT → GOVERN → RE-AUDIT
