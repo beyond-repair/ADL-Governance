@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-05T23:05 UTC (Sweep-2026-12-05-2305 — Random Selection: -Py2APK-main)
+**Last Updated:** 2026-12-06T14:02 UTC (Sweep-2026-12-06-1402 — Random Selection: new-program-1.01)
 
 **Account:** beyond-repair
 
@@ -9,7 +9,7 @@
 **Governing Source:** ADL-Governance
 
 ## Inventory Summary
-* Total: 90 (confirmed via live GitHub search on 2026-12-05; stable)
+* Total: 90 (confirmed via live GitHub search on 2026-12-06; stable)
 * GitHub archived flag: only CFT-v3.0 (confirmed prior cycles)
 * All others non-archived
 
@@ -18,16 +18,16 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: -Py2APK-main confirmed RESEARCH / Claim 0 (Claim-0 Python→Android packaging sketch; Chaquopy/ONNX-era experiment; nested package; SDK-free CLI + pytest CI; no production APK claims).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. Prior cycle: -Py2APK-main confirmed RESEARCH / Claim 0.
 
-**SUPERSEDED:** Historical variants absorbed into canonical pillars.
+**SUPERSEDED:** Historical variants absorbed into canonical pillars. This cycle: new-program-1.01 confirmed SUPERSEDED / Claim 0 (early My Mind agent sketch; successor sovereign-clean-room; termination MET).
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Note: -Py2APK-main has ARCHIVED.md from prior classification but repaired to runnable sketch.
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **-Py2APK-main:** Tree verified (SHA ebe488f3). README.md (RUNNABLE SKETCH / Claim-0; explicit non-claims for production APK). CLAIM_STATUS.md (Claim 0; allowed/forbidden statements). ARCHIVED.md (prior archive note; history preserved). Nested -Py2APK-main/ package with py2apk/ (analyzer, builder, cli, etc.), android_project template, tests/. .github/workflows/pytest.yml (SDK-free pytest). No releases/tags. No unsupported claims. History preserved. Nested layout residual (historical).
+* **new-program-1.01:** Tree verified (SHA a281ab208312a002e4e7b7df3ace044f7631eaf3). README.md (SUPERSEDED / Claim 0; successor sovereign-clean-room; no feature work). CLAIM_STATUS.md (Claim 0; historical sketch; termination MET). Preserved early Python agent files only. No CI, no product claims. Consistent with prior passes.
 
-Prior pillar verifications retained. No critical issues observed. Termination for RESEARCH class advancing.
+Prior pillar and RESEARCH verifications retained. No critical issues observed. Termination for this SUPERSEDED class met.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -35,7 +35,7 @@ GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remain
 No critical CI failures on reviewed. No critical security findings.
 Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. Classifications advancing via live verification, no unsupported claims. Stop after one governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This repo terminal. Classifications advancing via live verification, no unsupported claims. Stop after one governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new).
