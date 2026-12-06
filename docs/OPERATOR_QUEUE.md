@@ -1,10 +1,10 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-06T19:00 UTC (Random Selection: os-family-constitution-map termination MET)
+**Last Updated:** 2026-12-06T19:07 UTC (Capability Inventory Slice PASS-804: scale-functional-I, m2-renormalization-law, ware-constant-phenomenology)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. This cycle: os-family-constitution-map confirmed RESEARCH / Claim ≤1, termination MET. Optional for remaining residuals.
-- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Selected as next priority.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Prior cycle: os-family-constitution-map confirmed RESEARCH / Claim ≤1, termination MET. Optional for remaining residuals.
+- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. This cycle: small slice on 3 RESEARCH repos completed (surfaces observed, no mutation). Selected as next priority.
 - GAP-GRAPHS-003: Closed via observation layer (VSA edges).
 - GAP-GRAPHS-004: Closed prior via name freeze + evidence-based edge.
 - GAP-CI-003: nexuscommand2 test:nexus residual (CI workflow present; monitor for green).
@@ -23,4 +23,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review. No critical findings on live verification.
 
-Evidence hierarchy enforced. No unsupported claims. Pillars verified; residual RESEARCH/ARCHIVED slices observed (os-family-constitution-map terminal); graphs residual recorded; stop after one governed sweep.
+Evidence hierarchy enforced. No unsupported claims. Pillars verified; residual RESEARCH slices observed (3 capability surfaces terminal for this pass); graphs residual recorded; stop after one governed sweep.
