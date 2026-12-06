@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-06T15:30 UTC (post Sweep-2026-12-06-1530 pillar verification)
+**Last Updated:** 2026-12-06T15:01 UTC (post Sweep-2026-12-06-1501 random selection automate_passive_income)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Pillars reconfirmed ACTIVE with locked claim caps and recent CLAIM_STATUS.md (Dec 2 for three pillars). Optional for remaining residuals.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Pillars reconfirmed ACTIVE with locked claim caps and recent CLAIM_STATUS.md (Dec 2 for three pillars). Optional for remaining residuals. This cycle: automate_passive_income confirmed ARCHIVED / Claim 0 terminal.
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Next objective.
 - GAP-GRAPHS-003: Closed this cycle via observation layer (VSA edges).
 - GAP-GRAPHS-004: Extend observation with additional high-value edges or capability inventory slice. Selected as next per prior PASS-800.
@@ -14,12 +14,12 @@
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch. Root CLAIM_STATUS.md now present (2026-12-02).
 - forge-aegis: Optional: resolve License TBD residual.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired (CLAIM_STATUS notes candidate; no further action required for classification).
-- All prior optional archive flag and termination items remain operator-gated only. new-program-1.01 archive flag remains operator-only. No new escalations this cycle.
+- All prior optional archive flag and termination items remain operator-gated only. new-program-1.01 and automate_passive_income archive flags remain operator-only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite; nexuscommand2 better-auth family non-critical). No critical findings on live pillar verification.
+None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite; nexuscommand2 better-auth family non-critical). No critical findings on live verification.
 
 Evidence hierarchy enforced. No unsupported claims. Pillars verified; graphs residual recorded; observation layer ready for extension; stop.

@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T15:01 UTC — Random Selection: automate_passive_income
+* **Selected repository:** beyond-repair/automate_passive_income (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** ARCHIVED (archive-queue) / Claim 0. Empty historical stub. Tree contains only README.md, ARCHIVED.md, CLAIM_STATUS.md. Explicitly states empty repository, no income system present, Do not use for live trading/deployment/product. Consistent with LIFECYCLE and CLAIM_VALIDATION. Listed in archive_queue.md and repository_registry.md. No code, no tests, no CI, no dependencies. Termination MET for ARCHIVED class. GitHub archive flag operator-only. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/ARCHIVED/CLAIM_STATUS inspection via GitHub tools. Classification confirmed ARCHIVED / Claim 0. No code changes required in target repo (docs already claim-capped; termination met). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation. Archive remains operator-gated.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents, search_code). Code/docs hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T15:30 UTC — Phase-3 Pillar Live Verification
 * **Scope:** Mandatory live verification of core pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (plus governing ADL-Governance).
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN
