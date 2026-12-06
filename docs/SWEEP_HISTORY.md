@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T21:00 UTC — Capability Inventory Slice: topological-pinch formalization + informational-flux-identity observation
+* **Selected repositories:** beyond-repair/topological-pinch, informational-flux-identity (from prior PASS-804 NEXT)
+* **Phase:** DISCOVER → AUDIT → MODEL → FIND GAP → SELECT SMALL SLICE → BUILD (docs) → VERIFY → PERSIST
+* **Findings:** topological-pinch RESEARCH / Claim ≤1 runnable sketch confirmed (gasket proxy, non-reproduction of 0.92, prior local pytest 10 passed). informational-flux-identity RESEARCH / Claim ≤1 with verified algebraic identity and settled fractional limits. No catalog mutation. No claim elevation.
+* **Actions performed:** Live tree/README/CLAIM_STATUS inspection via GitHub tools. Created PASS-2026-12-06-805.yaml. Updated HEADINGS.md and SWEEP_HISTORY.md. No code changes in target repos.
+* **Residual:** GAP-GRAPHS-001 continues. Exit criteria partially unmet. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools. Prior SWEEP_HISTORY local pytest. Prior PASS records. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T20:00 UTC — Randomized Portfolio Completion Sweep: topological-pinch
 * **Selected repository:** beyond-repair/topological-pinch (random selection from 90-repo pool)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST → CI → DOCUMENT → GOVERN → RE-AUDIT
