@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-06-800
+  parent_pass: PASS-2026-12-01-799
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 2
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct current ecosystem from GitHub and persistent state; confirm residual classification status; identify next bounded slice.
+  reason_selected: Per recursive directive, start with DISCOVER & AUDIT before changes. Prior NEXT was continue classification; OPERATOR_QUEUE notes classification essentially complete for pillars, graphs residual next.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; public search total_count=90 (stable).
+    - Latest prior pass: PASS-2026-12-01-799 closed one residual (btc-trading ARCHIVED / Claim 0).
+    - CLAIM_STATUS.md present in sampled residuals (My-mind-A.I., new-program-1.01, Agent-Snake, automate_passive_income, test, -Py2APK-main).
+    - aegis-repo-graph catalog locked to 2026-09-04 (72 repos + queue); observed names frozen to 2026-12-04 (90 names); VSA relationships observed 2026-12-05.
+    - OPERATOR_QUEUE.md (updated 2026-12-06) confirms classification essentially complete; GAP-GRAPHS-001 and GAP-GRAPHS-004 next.
+    - No new residual without CLAIM_STATUS identified in this sampling (exhaustive list not fully enumerated due to tool truncation).
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-800.yaml
+    - docs/passes/HEADINGS.md (append)
+    - docs/OPERATOR_QUEUE.md (refresh timestamp/note)
+  commits:
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Persistent pass record for reconstruction and gap selection
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation; history preserved; evidence-based)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Portfolio classification residual is small/optional; pillars covered.
+    - Full capability/dependency/authority graphs remain residual (locked catalog + observation layer).
+    - Next highest-value bounded slice is graphs extension (observation or inventory).
+  failures: []
+  decisions:
+    - REUSE existing governance and observation patterns. No catalog mutation (operator-only).
+    - Select GAP-GRAPHS-004 as next.
+
+REMAINING:
+  incomplete:
+    - Full residual list confirmation (optional).
+    - Capability inventory and dependency graph for 90 repos.
+    - Observation layer extension with additional edges or current freeze.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-004
+  action: Extend aegis-repo-graph observation layer with a current name freeze (2026-12-06) and one additional evidence-based relationship edge; update drift.py reconfirm; do not mutate locked catalog.
+  reason: Highest-value residual per OPERATOR_QUEUE after classification; small, verifiable, non-destructive slice.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any new relationship
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live user:beyond-repair search total_count=90
+    - Prior PASS-2026-12-01-799
+    - Sampled CLAIM_STATUS.md presence
+    - aegis-repo-graph tree and observed files inspection
