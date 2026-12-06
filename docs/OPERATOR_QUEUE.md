@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-05T19:10 UTC
+**Last Updated:** 2026-12-05T23:05 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. Portfolio classification essentially complete for pillars. Remaining: optional operator items and full graphs.
@@ -10,6 +10,7 @@
 - GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle; CI workflow present and executes npm test — monitor for green).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - Optional: nexuscommand2 large committed .data/nexus-pglite directory cleanup (operator-only; non-destructive preferred via .gitignore + removal if desired).
+- Optional: -Py2APK-main nested historical package layout under -Py2APK-main/ (preserved; operator may consider flat restructure if desired, non-destructive preferred).
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Recent CI mixed on PR branch. Root CLAIM_STATUS.md now present.
 - forge-aegis: Optional: resolve License TBD residual.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired (CLAIM_STATUS notes candidate; no further action required for classification).

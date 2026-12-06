@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-05T18:02 UTC (Sweep-2026-12-05-1300 — Random Selection: nexuscommand2)
+**Last Updated:** 2026-12-05T23:05 UTC (Sweep-2026-12-05-2305 — Random Selection: -Py2APK-main)
 
 **Account:** beyond-repair
 
@@ -18,21 +18,20 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only ontology/architecture; consumes forge-aegis contract; no executable code)
 
-**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: nexuscommand2 confirmed RESEARCH / Claim ≤1 (experimental JS/TS app builder workspace with PGlite; CI present; large .data residual).
+**RESEARCH:** Residual experimental and incomplete repositories under claim discipline. This cycle: -Py2APK-main confirmed RESEARCH / Claim 0 (Claim-0 Python→Android packaging sketch; Chaquopy/ONNX-era experiment; nested package; SDK-free CLI + pytest CI; no production APK claims).
 
 **SUPERSEDED:** Historical variants absorbed into canonical pillars.
 
-**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0).
+**ARCHIVED:** Operator-gated candidates (GitHub flag false except CFT-v3.0). Note: -Py2APK-main has ARCHIVED.md from prior classification but repaired to runnable sketch.
 
 ## Phase-3 Live Verification (this cycle)
-* **nexuscommand2:** Tree verified (SHA ff1f9411). CLAIM_STATUS.md refreshed (RESEARCH / ≤1, Last Verified 2026-12-05). CI `ci.yml` present (npm ci + typecheck + test). Tests present (npm test, test:nexus, test:app). package.json scripts confirmed. Large committed .data/nexus-pglite residual (operator cleanup optional). Open Dependabot non-critical. No unsupported claims. History preserved.
+* **-Py2APK-main:** Tree verified (SHA ebe488f3). README.md (RUNNABLE SKETCH / Claim-0; explicit non-claims for production APK). CLAIM_STATUS.md (Claim 0; allowed/forbidden statements). ARCHIVED.md (prior archive note; history preserved). Nested -Py2APK-main/ package with py2apk/ (analyzer, builder, cli, etc.), android_project template, tests/. .github/workflows/pytest.yml (SDK-free pytest). No releases/tags. No unsupported claims. History preserved. Nested layout residual (historical).
 
 Prior pillar verifications retained. No critical issues observed. Termination for RESEARCH class advancing.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual.
-GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle; CI workflow now present and runs npm test).
 No critical CI failures on reviewed. No critical security findings.
 Full Phase 4-10 for residual repositories remain open.
 
