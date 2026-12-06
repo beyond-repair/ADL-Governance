@@ -1,10 +1,12 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-05T18:02 UTC
+**Last Updated:** 2026-12-05T19:10 UTC
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED/ACTIVE repositories. Portfolio classification essentially complete for pillars. Remaining: optional operator items and full graphs.
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Next objective.
+- GAP-GRAPHS-003: Closed this cycle via observation layer (VSA edges).
+- GAP-GRAPHS-004: Extend observation with additional high-value edges or capability inventory slice. Next.
 - GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle; CI workflow present and executes npm test — monitor for green).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - Optional: nexuscommand2 large committed .data/nexus-pglite directory cleanup (operator-only; non-destructive preferred via .gitignore + removal if desired).
@@ -19,4 +21,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite; nexuscommand2 better-auth family non-critical). No critical findings on live verification.
 
-Evidence hierarchy enforced. No unsupported claims. nexuscommand2 re-verified live. Graphs residual recorded; stop.
+Evidence hierarchy enforced. No unsupported claims. Graphs residual recorded; observation layer extended for VSA; stop.
