@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T21:30 UTC — Residual Sweep: coherence-drive research index audit
+* **Selected repository:** beyond-repair/coherence-drive (residual RESEARCH index)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classification:** RESEARCH (confirmed; Claim-0 runnable sketch; research index + discovery ledger)
+* **Findings:** Tree complete with README.md, CLAIM_STATUS.md (experimental_validation=false, thrust_validated=false, energy_extraction_validated=false), GOVERNANCE.md, discoveries/ (DISC-0001..0017 ledger), docs/MATH_THEORY_CLOSURE.md and related, .github/workflows/ci.yml (pytest Python 3.11), installable CLI. No propulsion engine or product physics. Stale GitHub description noted but file-level claims govern. No unsupported claims. CI present. No critical issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/CI inspection via GitHub tools. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes in coherence-drive. No claim elevation. Residuals recorded.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. Exit criteria partially unmet. Stop after this governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/CI/docs hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T21:00 UTC — Capability Inventory Slice: topological-pinch formalization + informational-flux-identity observation
 * **Selected repositories:** beyond-repair/topological-pinch, informational-flux-identity (from prior PASS-804 NEXT)
 * **Phase:** DISCOVER → AUDIT → MODEL → FIND GAP → SELECT SMALL SLICE → BUILD (docs) → VERIFY → PERSIST
