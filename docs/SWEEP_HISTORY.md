@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T18:00 UTC — Random Selection: quantum_A.I._optimization.py
+* **Selected repository:** beyond-repair/quantum_A.I._optimization.py (seeded random from portfolio of 90; seed=42)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** ARCHIVED (governance class) / Claim 0. Historical Qiskit sketch (feasible binary QuadraticProgram, SamplingVQE + NumPyMinimumEigensolver, EstimatorQNN in-sample). Tree contains quantum_ai_optimization.py, quantum_A.I._optimization.py (shim), tests/, .github/workflows/python-package.yml (3.10/3.11 success), docs/CLAIM_STATUS.md, docs/CLASSIFICATION.md, README.md (explicit ARCHIVED, Claim 0, no quantum advantage). Latest CI green. No unsupported claims. History preserved. No critical CI/security issues. GitHub archive flag remains false (operator-only).
+* **Actions performed:** Live tree/README/CLASSIFICATION/CLAIM_STATUS/requirements/CI inspection via GitHub tools. Classification confirmed ARCHIVED / Claim 0. No code changes required in target repo (docs already claim-capped). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal for classification). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents, actions_list). Code/docs/tests/CI hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T17:30 UTC — Master Directive Portfolio Governance Sweep
 * **Scope:** Full Master Directive v3.0 execution cycle for user:beyond-repair (one governed sweep).
 * **Phase:** DISCOVER → CLASSIFY → VERIFY → DOCUMENT → GOVERN → STOP
