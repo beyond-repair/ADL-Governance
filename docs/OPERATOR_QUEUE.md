@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-06T18:15 UTC (Master Directive Sweep: inventory 90 confirmed, pillars CI green re-verified)
+**Last Updated:** 2026-12-06T19:00 UTC (Random Selection: os-family-constitution-map termination MET)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Pillars reconfirmed ACTIVE with locked claim caps. This cycle: live inventory 90 confirmed, pillars CI/releases/tags re-verified green. Optional for remaining residuals.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. This cycle: os-family-constitution-map confirmed RESEARCH / Claim ≤1, termination MET. Optional for remaining residuals.
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Selected as next priority.
 - GAP-GRAPHS-003: Closed via observation layer (VSA edges).
 - GAP-GRAPHS-004: Closed prior via name freeze + evidence-based edge.
@@ -23,4 +23,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review. No critical findings on live verification.
 
-Evidence hierarchy enforced. No unsupported claims. Pillars verified; residual RESEARCH/ARCHIVED slices observed; graphs residual recorded; stop after one governed sweep.
+Evidence hierarchy enforced. No unsupported claims. Pillars verified; residual RESEARCH/ARCHIVED slices observed (os-family-constitution-map terminal); graphs residual recorded; stop after one governed sweep.
