@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-06T21:45 UTC (Randomized Residual Re-Audit: topological-pinch)
+**Last Updated:** 2026-12-06T22:30 UTC (Pillar Live Re-Verification)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Next priority.
-- High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn CVE-2026-137198, high). Operator review recommended; non-critical for CI green status.
+- High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn CVE-2026-137198, high) and vite family (e.g. #180/#179). Operator review recommended; non-critical for CI green status.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
 - Optional: nexuscommand2 large committed .data/nexus-pglite directory cleanup (operator-only; non-destructive preferred).
 - Optional: -Py2APK-main nested historical package layout (preserved; operator may consider flat restructure, non-destructive preferred).
@@ -21,6 +21,6 @@
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-High Dependabot #188 (cross-spawn) on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
+High Dependabot #188 (cross-spawn) and vite family on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. topological-pinch re-audited (RESEARCH Claim 0-1 compliant, CI present, no product claims or 92% reproduction); residual RESEARCH slices observed; graphs residual recorded; high Dependabot residual escalated; stop after one governed sweep.
+Evidence hierarchy enforced. No unsupported claims. Pillars re-verified live (CI green, claim caps locked, empty releases/tags); residual RESEARCH slices observed; graphs residual recorded; high Dependabot residual escalated; stop after one governed sweep.
