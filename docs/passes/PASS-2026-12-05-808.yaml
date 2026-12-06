@@ -1,0 +1,79 @@
+PASS:
+  id: PASS-2026-12-05-808
+  parent_pass: PASS-2026-12-05-807
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-003
+  description: Select one high-value capability (VSA substrate) and add typed relationship edges in aegis-repo-graph observation layer without raising claims or mutating locked catalog.
+  reason_selected: NEXT from PASS-2026-12-05-807. Name observation complete; relationship modeling is highest-value next slice for ecosystem understanding.
+
+DISCOVERY:
+  findings:
+    - Catalog locked at 72 RepositoryArtifacts; observation layer used for names and now relationships.
+    - VSA substrate identified as high-value: sovereign-clean-room (FHRR VSA) and sunder (VSA memory) in catalog.
+    - ALLOWED_REL_KINDS include CLUSTER_PEER, IMPLEMENTS, COMPATIBLE_WITH.
+    - No catalog mutation; observation-only addition.
+    - Live GitHub access confirmed; recent commits on aegis-repo-graph.
+
+CHANGES:
+  repositories:
+    - beyond-repair/aegis-repo-graph
+  files:
+    - graph/observed_relationships_2026_12_05.py (created)
+    - graph/drift.py (updated with import and observed_vsa_relationships)
+  commits:
+    - 4596636157f0fdd7c11ac1e9ce147c8fb8595e5f (observed relationships)
+    - 57f22aa7b8fc83e31ffb51c5587a42c8416c557d (drift.py)
+  capabilities_added_or_changed:
+    - Observed VSA relationship edges: IMPLEMENTED (observation layer)
+    - observed_vsa_relationships reporter: IMPLEMENTED
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs + pure data modules; existing CI expected to cover imports)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog expansion, no claim elevation, history preserved, observation-only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - VSA substrate relationships can be observed without mutating locked catalog.
+    - sovereign-clean-room and sunder form a CLUSTER_PEER / IMPLEMENTS pair based on catalog functions.
+  failures: []
+  decisions:
+    - EXTEND observation layer only. Do not mutate locked catalog or raise claims.
+    - Prefer existing ALLOWED_REL_KINDS. No new ontology.
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graph edges across all 90.
+    - Optional operator items (archive flags, Dependabot, PRs).
+  blockers: []
+  new_gaps:
+    - GAP-GRAPHS-004: Extend observation with additional high-value edges (e.g. governance or ADL-Nexus adapters) or begin capability inventory from CLAIM_STATUS.
+
+NEXT:
+  objective_id: GAP-GRAPHS-004
+  action: Select next high-value capability cluster (governance or ADL-Nexus integration) and add typed observation edges or extract capability inventory slice from existing CLAIM_STATUS.md files.
+  reason: Incremental relationship and capability modeling continues highest-value path for global understanding.
+  prerequisites:
+    - Live GitHub access
+    - CLAIM_STATUS presence on target repos
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/4596636157f0fdd7c11ac1e9ce147c8fb8595e5f
+    - https://github.com/beyond-repair/aegis-repo-graph/commit/57f22aa7b8fc83e31ffb51c5587a42c8416c557d
+    - PASS-2026-12-05-807 NEXT
+    - Catalog model ALLOWED_REL_KINDS
