@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T23:15 UTC — Residual RESEARCH Capability Inventory Slice: scale-functional-I, m2-renormalization-law, ware-constant-phenomenology
+* **Selected repositories:** beyond-repair/scale-functional-I, m2-renormalization-law, ware-constant-phenomenology (next slice per PASS-803 NEXT)
+* **Phase:** DISCOVER → AUDIT → MODEL → DOCUMENT → GOVERN
+* **Classification:** All RESEARCH / Claim ≤1–2 claim-capped (confirmed)
+* **Findings:** Live trees, README, CLAIM_STATUS inspected. scale-functional-I: I(ell)/beta_I lattice, no stationary point, rejected proxy. m2-renormalization-law: provisional W(n) ansatz, locked parameter-free ratios, rejected hybrid. ware-constant-phenomenology: SPARC scoring with honest χ²_red=9.098 (not pass), kill-gates, action freezes. All runnable offline, CI structure present, no unsupported claims or elevations.
+* **Actions performed:** Live GitHub get_repository_tree / get_file_contents. Persisted PASS-2026-12-06-804.yaml. Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No code changes in target repos. No claim elevation. Residuals recorded.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains (progressive inventory).
+* **Evidence:** Live GitHub tools. Code/CI/docs hierarchy. No unsupported claims.
+
 ## 2026-12-06T23:01 UTC — Randomized Residual Re-Audit: quantum_A.I._optimization.py
 * **Selected repository:** beyond-repair/quantum_A.I._optimization.py (random selection from 90-repo pool via deterministic seed 42)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST (structure confirmed) → CI → DOCUMENT → GOVERN → RE-AUDIT
