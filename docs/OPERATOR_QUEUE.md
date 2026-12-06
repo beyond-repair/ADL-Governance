@@ -1,12 +1,12 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-06T15:01 UTC (post Sweep-2026-12-06-1501 random selection automate_passive_income)
+**Last Updated:** 2026-12-06T15:13 UTC (post PASS-2026-12-06-801 observation layer extension)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Pillars reconfirmed ACTIVE with locked claim caps and recent CLAIM_STATUS.md (Dec 2 for three pillars). Optional for remaining residuals. This cycle: automate_passive_income confirmed ARCHIVED / Claim 0 terminal.
-- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Next objective.
-- GAP-GRAPHS-003: Closed this cycle via observation layer (VSA edges).
-- GAP-GRAPHS-004: Extend observation with additional high-value edges or capability inventory slice. Selected as next per prior PASS-800.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Pillars reconfirmed ACTIVE with locked claim caps and recent CLAIM_STATUS.md (Dec 2 for three pillars). Optional for remaining residuals. Prior cycle: automate_passive_income confirmed ARCHIVED / Claim 0 terminal.
+- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Selected as next.
+- GAP-GRAPHS-003: Closed via observation layer (VSA edges).
+- GAP-GRAPHS-004: Closed this cycle via 2026-12-06 name freeze (equal to 12-04) + one additional evidence-based COMPATIBLE_WITH edge (sunder-cleanroom-vsa-adapter → sovereign-clean-room).
 - GAP-CI-003: nexuscommand2 test:nexus residual (prior cycle; CI workflow present and executes npm test — monitor for green).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family; recent security pin committed).
 - Optional: nexuscommand2 large committed .data/nexus-pglite directory cleanup (operator-only; non-destructive preferred via .gitignore + removal if desired).
@@ -22,4 +22,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 None critical. Medium Dependabot residuals noted for operator review (Digital_Double_virtual_workforce vite; nexuscommand2 better-auth family non-critical). No critical findings on live verification.
 
-Evidence hierarchy enforced. No unsupported claims. Pillars verified; graphs residual recorded; observation layer ready for extension; stop.
+Evidence hierarchy enforced. No unsupported claims. Pillars verified; observation layer extended; graphs residual recorded; stop.
