@@ -1,0 +1,84 @@
+PASS:
+  id: PASS-2026-12-06-801
+  parent_pass: PASS-2026-12-06-800
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 2
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-004
+  description: Extend aegis-repo-graph observation layer with a current name freeze (2026-12-06) and one additional evidence-based relationship edge; update drift.py reconfirm; do not mutate locked catalog.
+  reason_selected: Highest-value residual per prior PASS-800 NEXT and OPERATOR_QUEUE after classification; small, verifiable, non-destructive slice.
+
+DISCOVERY:
+  findings:
+    - Live user:beyond-repair search total_count=90 (stable from 2026-12-04 freeze).
+    - Name set identical to observed_2026_12_04.py (no delta).
+    - sunder-cleanroom-vsa-adapter README and CLAIM_STATUS explicitly document name-only surface contract between sunder VSAMemory (dim 4096) and sovereign-clean-room CleanRoomVSAEngine (dim 8192); closes Q-FUNC-002; RESEARCH / Claim ≤1.
+    - Locked catalog remains 72+queue (operator-only expansion).
+
+CHANGES:
+  repositories:
+    - aegis-repo-graph
+    - ADL-Governance
+  files:
+    - aegis-repo-graph: graph/observed_2026_12_06.py (new)
+    - aegis-repo-graph: graph/observed_relationships_2026_12_06.py (new)
+    - aegis-repo-graph: graph/drift.py (updated imports + observation_reconfirm_2026_12_06 + relationships source)
+    - ADL-Governance: docs/passes/PASS-2026-12-06-801.yaml (this)
+    - ADL-Governance: docs/passes/HEADINGS.md (prepend)
+    - ADL-Governance: docs/OPERATOR_QUEUE.md (refresh)
+  commits:
+    - aegis-repo-graph: b59ce16, 2970953, 6ae500c
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Observation layer extended with current name freeze and one additional COMPATIBLE_WITH edge for VSA adapter (evidence-based).
+
+VERIFICATION:
+  tests_run:
+    - Local PYTHONPATH verification: observation_reconfirm_2026_12_06 reports name_set_equal=True, total_count=90; observed_vsa_relationships reports 4 edges including new COMPATIBLE_WITH adapter	o sovereign-clean-room.
+    - Syntax parse OK on changed modules.
+    - Full pytest not executed in this environment (Python 3.10 vs package >=3.11; no venv ensurepip); prior locked graph tests unchanged.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Portfolio name set stable at 90 as of 2026-12-06.
+    - Additional evidence-based VSA relationship edge recorded without mutating locked catalog.
+    - Observation layer supports incremental drift reconfirm.
+  failures: []
+  decisions:
+    - REUSE existing observation pattern and ALLOWED_REL_KINDS. No catalog rewrite (operator-only).
+    - One edge only (COMPATIBLE_WITH adapter to sovereign-clean-room); further edges remain residual.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Additional high-value observation edges or capability slices.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Select a small capability inventory slice (e.g., sample 5 residual RESEARCH repos for function/dependency surface) or further observation edge; persist without catalog mutation.
+  reason: Highest remaining residual after this observation extension; progressive closure of graphs.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=90 matching prior freeze
+    - sunder-cleanroom-vsa-adapter README/CLAIM_STATUS inspection
+    - Local verification of reconfirm and relationships report
+    - Commits b59ce16, 2970953, 6ae500c in aegis-repo-graph
