@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T17:01 UTC — Random Selection: topological-pinch
+* **Selected repository:** beyond-repair/topological-pinch (seeded random from portfolio of 90; seed=20261206)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Runnable sketch (gasket-graph residual proxy). Tree contains localization.py, report.py, README.md (explicit RESEARCH, Claim 0–1, experimental_validation=false, 92% not reproduced), CLAIM_STATUS.md, GOVERNANCE.md, FALSIFICATION_2026-10-01_PINCH.md, tests/ (locks partition 0.500000/0.400000/0.100000 and historical_92_reproduced=false), .github/workflows/ci.yml, pyproject.toml. No mesh/BEM/Maxwell-stress/thrust. Termination conditions for RESEARCH ongoing. No CI critical failure in structure. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/tests/CI inspection via GitHub tools. Classification confirmed RESEARCH / Claim ≤1. No code changes required in target repo (docs already claim-capped). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal for classification). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents). Code/docs/tests hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T16:17 UTC — Residual Selection: informational-flux-identity
 * **Selected repository:** beyond-repair/informational-flux-identity (residual from RESEARCH class)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
