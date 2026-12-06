@@ -1,0 +1,75 @@
+PASS:
+  id: PASS-2026-12-06-804
+  parent_pass: PASS-2026-12-06-803
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 11
+  capabilities_verified: 3
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Continue small capability inventory slice on 3 residual RESEARCH repos (scale-functional-I, m2-renormalization-law, ware-constant-phenomenology) without mutating locked catalogs.
+  reason_selected: Highest-value residual per prior PASS-803 NEXT; small, evidence-based, non-destructive discovery slice on explicitly named candidates.
+
+DISCOVERY:
+  findings:
+    - Portfolio total_count remains 90 (stable from observed_2026_12_06).
+    - scale-functional-I: RESEARCH / Claim ≤1. Runnable sketch for scale functional I(ell) = Perimeter/sqrt(Area), beta_I derivative. Modules: scale_functional.py (table, proxy, default run). Tests present. No stationary point on tested families; experimental_validation=false. Parent lock from -ware-constant-derivation.
+    - m2-renormalization-law: RESEARCH / Claim ≤0 (runnable sketch). Provisional ansatz W(n)=0.08*exp(0.23*(n-3)). Modules: m2/ package, scripts/parameter_free_sweep.py. Parameter-free ratios locked (Sweep-137); hybrid rejected. No Stage-2 F_n derivation. experimental_validation=false.
+    - ware-constant-phenomenology: RESEARCH / Claim ≤2 (default). Runnable phenomenology for SPARC-style scoring, kill-gates, constant-W action. Modules: sparc_run.py, killgate_verification.py, white_light_qed_bounds.py, verify_constant_W_action.py, spectral_Wstar.py + data/. Median chi2 ~9 on real SPARC (not a pass). No thrust claims; constants not refit.
+    - All three have CLAIM_STATUS.md / README claim-capped. No unsupported elevation. Runnable offline deterministic checkers or scripts. CI structure present in trees.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-804.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Observed surface for scale-functional-I: scale functional I and beta_I on dumbbell families; rejected Seeley proxy.
+    - Observed surface for m2-renormalization-law: Stage-1 W(n) pins, parameter-free ratio models A/B, gasket spectrum locks.
+    - Observed surface for ware-constant-phenomenology: SPARC scoring pipeline, kill-gates, constant-W action verify, spectral_Wstar.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README inspection. No local pytest executed this environment.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - scale-functional-I is terminal RESEARCH Claim ≤1 for I(ell)/beta_I sketch; no zero found; proxy rejected.
+    - m2-renormalization-law is terminal RESEARCH Claim ≤0 provisional ansatz with locked ratios; no F_n derivation.
+    - ware-constant-phenomenology is terminal RESEARCH Claim ≤2 phenomenology with honest chi2 reporting; no elevation.
+  failures: []
+  decisions:
+    - REUSE existing claim-capped docs. No new modules or catalog rewrite. Slice limited to 3 repos.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Additional residual RESEARCH slices.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue small capability inventory slice on 3–5 additional residual RESEARCH repos (e.g., topological-pinch, informational-flux-identity, coherence-drive) or further observation edges; persist without catalog mutation.
+  reason: Progressive closure of residual graphs after this verified slice.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree / get_file_contents on scale-functional-I, m2-renormalization-law, ware-constant-phenomenology
+    - Prior PASS-803 and OPERATOR_QUEUE
