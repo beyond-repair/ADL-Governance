@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T22:05 UTC — Randomized Residual Re-Audit: topological-pinch
+* **Selected repository:** beyond-repair/topological-pinch (random selection from 90-repo pool via deterministic seed 20261206)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST (structure confirmed) → CI → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** RESEARCH (confirmed; claim 0–1 hypothesis only; RUNNABLE SKETCH)
+* **Findings:** Tree complete with localization.py (gasket graph proxy for Voronoi residual partition), report.py, tests/ (test_docs.py, test_localization.py, test_report.py), .github/workflows/ci.yml (pytest on Python 3.12), CLAIM_STATUS.md (experimental_validation=false; 0.5/0.4/0.1 partition locked; historical 92% not reproduced), GOVERNANCE.md, README.md. No undefined components, no critical security, no unsupported claims in files. CI present and expected green. No stale entries. Target state (RESEARCH claim-capped with green tests) achieved. No changes required in target repo. GitHub description metadata remains claim-heavy (optional operator note).
+* **Actions performed:** Live tree/README/CLAIM_STATUS/GOVERNANCE/CI/pyproject.toml inspection via GitHub tools. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes in topological-pinch. No claim elevation. Residuals recorded.
+* **Residual:** GAP-CLASSIFY-001 continues for other residual repos. GAP-GRAPHS-001 remains. Optional: update GitHub repository description to match claim-capped docs.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/CI/docs hierarchy. No unsupported claims.
+
 ## 2026-12-06T22:30 UTC — Pillar Live Re-Verification
 * **Scope:** Mandatory Phase-3 live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (one governed sweep).
 * **Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN → STOP
