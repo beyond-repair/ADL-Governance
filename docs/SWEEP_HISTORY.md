@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T19:00 UTC — Random Selection: os-family-constitution-map
+* **Selected repository:** beyond-repair/os-family-constitution-map (random from portfolio of 90)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → TEST → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** RESEARCH / Claim ≤1. Deterministic identity map for Sovereign/Legion/Reality OS family. Tree contains map/engine.py, map/identities.py, map/validate.py, tests/test_map.py (10 tests), .github/workflows/ci.yml, README.md (explicit RESEARCH, claim ≤1, not claimed kernels or merges), pyproject.toml, LICENSE MIT. Local verification: python -m map.engine reports PASS, pytest 10 passed. No undefined/undocumented components, no critical CI/security issues, no unsupported claims. Termination conditions MET. History preserved.
+* **Actions performed:** Live tree/README/source/CI/tests inspection via GitHub tools + local clone and deterministic execution. Classification confirmed RESEARCH / Claim ≤1, termination MET. No code changes required in target repo (docs already claim-capped). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues (this residual closed for classification). GAP-GRAPHS-001 remains. Exit criteria partially unmet for portfolio. Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents) + local clone/test run. Code/tests/CI/docs hierarchy. Deterministic verification of classification and claim caps. No unsupported claims.
+
 ## 2026-12-06T18:15 UTC — Master Directive Portfolio Governance Sweep
 * **Scope:** Full Master Directive v3.0 execution cycle for user:beyond-repair (one governed sweep).
 * **Phase:** DISCOVER → CLASSIFY → VERIFY → DOCUMENT → GOVERN → STOP
