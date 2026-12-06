@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-06T19:00 UTC (Random Selection Sweep — os-family-constitution-map re-verified)
+**Last Updated:** 2026-12-06T19:15 UTC (Master Directive Pillars Live Verification Sweep)
 
 **Account:** beyond-repair
 
@@ -19,23 +19,26 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Full deep classification residual. os-family-constitution-map confirmed RESEARCH / Claim ≤1, termination MET this cycle.
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Full deep classification residual.
 
 **SUPERSEDED:** Historical variants (clear successors retained).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Prior terminals retained (including quantum_A.I._optimization.py Claim 0).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Prior terminals retained.
 
 ## Phase-3 Live Verification (this cycle)
-* **os-family-constitution-map:** Tree verified (map/, tests/, CI). Local tests: 10 passed, engine PASS. Classification RESEARCH / Claim ≤1 locked. Termination conditions MET. No claim elevation.
-* Pillars structure reconfirmed live (prior). No new critical CI failures. No critical security findings. Claim caps locked. No claim elevation.
+* **forge-aegis:** Latest CI success (run 37258127100, 2026-10-05, main). Releases empty. Tags empty. CLAIM_STATUS.md present (ACTIVE / software / RUNNABLE SKETCH). No critical security findings.
+* **sovereign-clean-room:** Latest CI success (run 46971817268, 2026-12-02, main). Releases empty. CLAIM_STATUS.md present.
+* **BlockSwarm:** Latest CI success (run 46801025793, 2026-12-02, main). Releases empty. CLAIM_STATUS.md present.
+* **Digital_Double_virtual_workforce:** Latest CI success (run 46934297024, 2026-12-02, main). Releases empty. Open high Dependabot alert #188 (cross-spawn CVE-2026-137198). CLAIM_STATUS.md present.
+* No new critical CI failures. Claim caps locked. No claim elevation.
 
 ## Residual Findings
-GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues (os-family-constitution-map closed this cycle). Optional for pillars.
+GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Next priority.
-No critical CI failures on reviewed. No critical security findings.
-Full Phase 4-10 for residual repositories remain open.
+High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn) noted for operator.
+No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: live inventory 90 confirmed, os-family-constitution-map termination verified, pillars stable. Classifications advancing via live verification, no unsupported claims. Stop after one governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: live inventory 90 confirmed, four pillars CI green / releases empty / claim caps verified. Classifications stable, no unsupported claims. Stop after one governed sweep. Do not loop.
 
 ---
-Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new).
+Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
