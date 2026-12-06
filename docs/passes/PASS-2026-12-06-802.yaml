@@ -1,0 +1,72 @@
+PASS:
+  id: PASS-2026-12-06-802
+  parent_pass: PASS-2026-12-06-801
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 5
+  capabilities_verified: 2
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Select and document a small capability inventory slice on 2 residual repos (seem-block-system SUPERSEDED Claim 0; adl-function-census RESEARCH Claim ≤1) without mutating locked catalogs.
+  reason_selected: Highest-value residual per prior PASS-801 NEXT; small, evidence-based, non-destructive discovery slice.
+
+DISCOVERY:
+  findings:
+    - Portfolio total_count remains 90 (stable).
+    - seem-block-system: SUPERSEDED / Claim 0; successor sovereign-clean-room. Ships Claim-0 NumPy monitors for Block-System Isolation Theorem (C=0, I1–I4 surfaces). Modules: seem_block_system/{cli,monitors,dynamics,geometry}.py + tests. Runnable offline sketch; not a mind/AGI.
+    - adl-function-census: RESEARCH / Claim ≤1. Deterministic dated snapshot checker (SNAPSHOT_DATE=2026-09-05, locked=57). Modules: census.engine, census.inventory, census.validate. Prints drift note for later total_count=90 without re-lock. Contract enforces MODULE_SURFACE only on priority cluster.
+    - Both have CLAIM_STATUS.md / README claim-capped. No unsupported elevation.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-802.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Observed surface for seem-block-system: geometry (normalize, geodesic_distance), dynamics (isolated C=0), monitors (I1–I4), CLI demo.
+    - Observed surface for adl-function-census: census.engine report + contract validation on locked inventory.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README/code-search inspection. No local pytest executed this environment.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - seem-block-system is terminal SUPERSEDED Claim 0 with documented successor and Claim-0 monitors.
+    - adl-function-census remains locked dated census; drift is observational only.
+  failures: []
+  decisions:
+    - REUSE existing claim-capped docs. No new modules or catalog rewrite. Slice limited to 2 repos.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Additional residual RESEARCH slices.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue small capability inventory slice on 3–5 additional residual RESEARCH repos (e.g., seem-sunder-bridge, seem-identity-unifier, adl-capability-matrix) or further observation edges; persist without catalog mutation.
+  reason: Progressive closure of residual graphs after this verified slice.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree / get_file_contents / search_code on seem-block-system and adl-function-census
+    - Prior PASS-801 and OPERATOR_QUEUE
