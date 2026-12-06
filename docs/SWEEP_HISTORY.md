@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T14:02 UTC — Random Selection: new-program-1.01
+* **Selected repository:** beyond-repair/new-program-1.01 (random from portfolio of 90; seed 20261206)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** SUPERSEDED / Claim 0. Early My Mind agent files (historical sketch). Successor: sovereign-clean-room. README and CLAIM_STATUS.md explicitly state SUPERSEDED, Claim 0, no feature work, historical only. Tree contains preserved early Python sketch files (main.py, delegate_*.py, task_*.py, test stubs). No CI, no product surface, no unique capability. Consistent with LIFECYCLE and CLAIM_VALIDATION. Termination MET for SUPERSEDED class. GitHub archive flag operator-only. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS inspection via GitHub tools. Classification confirmed SUPERSEDED / Claim 0. No code changes required in target repo (docs already claim-capped; termination met). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation. Archive remains operator-gated.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents). Code/docs hierarchy. Deterministic verification of classification and claim caps. Prior passes (e.g. PASS-2026-11-28-800) consistent.
+
 ## 2026-12-05T23:05 UTC — Random Selection: -Py2APK-main
 * **Selected repository:** beyond-repair/-Py2APK-main (random from portfolio of 90; seed 20261205)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
