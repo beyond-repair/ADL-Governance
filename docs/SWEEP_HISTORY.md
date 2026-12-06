@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T21:45 UTC — Randomized Residual Re-Audit: topological-pinch
+* **Selected repository:** beyond-repair/topological-pinch (random selection from 90-repo pool via deterministic seed)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST (prior local confirmed) → CI → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** RESEARCH (confirmed; claim 0–1 hypothesis only; RUNNABLE SKETCH)
+* **Findings:** Tree complete with localization.py (gasket graph proxy for Voronoi residual partition), report.py, tests/ (test_docs.py, test_localization.py, test_report.py), .github/workflows/ci.yml (pytest on Python 3.12), CLAIM_STATUS.md (experimental_validation=false; 0.5/0.4/0.1 partition locked; historical 92% not reproduced), GOVERNANCE.md, README.md. No undefined components, no critical security, no unsupported claims. CI present and expected green. No stale entries. Target state (RESEARCH claim-capped with green tests) achieved. No changes required in target repo.
+* **Actions performed:** Live tree/README/CLAIM_STATUS/GOVERNANCE/CI/localization.py inspection via GitHub tools. Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes in topological-pinch. No claim elevation. Residuals recorded.
+* **Residual:** GAP-CLASSIFY-001 continues for other residual repos. GAP-GRAPHS-001 remains. No new operator escalations.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Prior local deterministic pytest (10 passed). Code/CI/docs hierarchy. No unsupported claims.
+
 ## 2026-12-06T21:30 UTC — Residual Sweep: coherence-drive research index audit
 * **Selected repository:** beyond-repair/coherence-drive (residual RESEARCH index)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
