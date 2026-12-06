@@ -1,5 +1,13 @@
 # Sweep History
 
+## 2026-12-06T15:22 UTC — Residual Selection: Agent-Snake
+* **Selected repository:** beyond-repair/Agent-Snake (residual from archive queue)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Findings:** ARCHIVED (archive-queue) / Claim 0. Early AutoGPT-module historical sketch. Tree contains ARCHIVED.md, CLAIM_STATUS.md, README.md, and preserved sketch files (autogpt_*.py, train_*.py, test_*.py, CSV data). Explicitly states ARCHIVE QUEUE, Claim 0, historical only, no trained product. Consistent with LIFECYCLE and CLAIM_VALIDATION. Listed in archive_queue.md and repository_registry.md. No CI, no product surface. Termination MET for ARCHIVED class. GitHub archive flag operator-only. No unsupported claims. History preserved. No critical CI/security issues.
+* **Actions performed:** Live tree/README/CLAIM_STATUS inspection via GitHub tools. Classification confirmed ARCHIVED / Claim 0. No code changes required in target repo (docs already claim-capped; termination met). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation. Archive remains operator-gated.
+* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal). Stop after this governed sweep.
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents). Code/docs hierarchy. Deterministic verification of classification and claim caps.
+
 ## 2026-12-06T15:01 UTC — Random Selection: automate_passive_income
 * **Selected repository:** beyond-repair/automate_passive_income (random from portfolio of 90)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
@@ -19,13 +27,5 @@
 * **Actions performed:** Live commits, CI runs, and structure inspection via GitHub tools. Classifications and claim caps confirmed. Updated PORTFOLIO_STATUS_REPORT.md. No code changes in target repos. No destructive actions. No claim elevation.
 * **Residual:** GAP-CLASSIFY-001 continues for non-pillar residuals. GAP-GRAPHS-001 (full capability/dependency graphs) remains next priority. Exit criteria partially unmet. Stop after this governed sweep.
 * **Evidence:** Live GitHub tools (list_commits, actions_list, get_repository_tree, get_file_contents). Code/CI/docs hierarchy. Deterministic verification of pillar stability. No unsupported claims.
-
-## 2026-12-06T14:02 UTC — Random Selection: new-program-1.01
-* **Selected repository:** beyond-repair/new-program-1.01 (random from portfolio of 90; seed 20261206)
-* **Phase:** DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT → DOCUMENT → GOVERN → RE-AUDIT
-* **Findings:** SUPERSEDED / Claim 0. Early My Mind agent files (historical sketch). Successor: sovereign-clean-room. README and CLAIM_STATUS.md explicitly state SUPERSEDED, Claim 0, no feature work, historical only. Tree contains preserved early Python sketch files (main.py, delegate_*.py, task_*.py, test stubs). No CI, no product surface, no unique capability. Consistent with LIFECYCLE and CLAIM_VALIDATION. Termination MET for SUPERSEDED class. GitHub archive flag operator-only. No unsupported claims. History preserved. No critical CI/security issues.
-* **Actions performed:** Live tree/README/CLAIM_STATUS inspection via GitHub tools. Classification confirmed SUPERSEDED / Claim 0. No code changes required in target repo (docs already claim-capped; termination met). Updated PORTFOLIO_STATUS_REPORT.md, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No destructive actions. No claim elevation. Archive remains operator-gated.
-* **Residual:** GAP-CLASSIFY-001 continues. Full capability/dependency graphs residual. Exit criteria partially unmet for portfolio (this repo terminal). Stop after this governed sweep.
-* **Evidence:** Live GitHub tools (search_repositories, get_repository_tree, get_file_contents). Code/docs hierarchy. Deterministic verification of classification and claim caps. Prior passes (e.g. PASS-2026-11-28-800) consistent.
 
 Prior content retained below for continuity.
