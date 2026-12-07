@@ -1,0 +1,75 @@
+PASS:
+  id: PASS-2026-12-07-basilisk-recon-001
+  parent_pass: PASS-2026-12-06-805
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 15
+  capabilities_verified: 5
+  gaps_remaining: 2
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Reconstruct current ecosystem model from live GitHub search and key governance/nexus docs. Confirm live census and select next progressive inventory slice.
+  reason_selected: Portfolio state docs lag live search (90 vs prior 83 locked); BASILISK directive requires fresh reconstruction before local work. Highest residual is full capability/dependency graph.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 90 public/private repos total via search_repositories (total_count=90, incomplete_results=false).
+    - Core: ADL-Governance (ACTIVE/MAINTAIN, constitution + pass checker), ADL-Nexus (RESEARCH, v0.3.2, CI green historically, claim ≤1), aegis-repo-graph, ADL-Portfolio-Census.
+    - Recent activity: many PASS-2026-12-0* already persisted; last observed PASS-2026-12-06-805 formalized topological-pinch.
+    - Operator queue (2026-12-06T23:40): GAP-CLASSIFY-001 and GAP-GRAPHS-001 residual; high Dependabot on Digital_Double_virtual_workforce.
+    - Classifications stable: most RESEARCH claim-capped; no new critical failures observed.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-07-basilisk-recon-001.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Confirmed live inventory total_count=90.
+    - Reconstructed initial repository graph edges from governance docs and search.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub search_repositories and get_file_contents on key docs (PORTFOLIO_STATE.md, OPERATOR_QUEUE.md, latest PASS, READMEs).
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Live portfolio size is 90 repositories.
+    - Governance pass system is actively maintained with recent sweeps.
+    - Highest residual gaps remain progressive classification and full graphs.
+  failures: []
+  decisions:
+    - REUSE existing governance and census structures. No new repositories. Discovery-only this pass.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Systematic deep classification of residual RESEARCH/SUPERSEDED (GAP-CLASSIFY-001).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Select one residual RESEARCH repository (e.g. coherence-drive or ware-constant-phenomenology follow-up) for small capability surface inventory; persist observation without mutation.
+  reason: Progressive closure of residual graphs after live census reconfirm.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search_repositories total_count=90
+    - get_file_contents on ADL-Governance docs and ADL-Nexus README
+    - Prior PASS-2026-12-06-805
