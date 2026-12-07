@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T22:00 EST / ~03:00 UTC — Randomized Portfolio Completion Sweep: ADL-Nexus
+* **Selected repository:** beyond-repair/ADL-Nexus (random selection from portfolio pool of 90)
+* **Phase:** SELECT → DISCOVER → AUDIT (initial) → CLASSIFY → DOCUMENT
+* **Classification:** RESEARCH (reconfirmed; Lifecycle RESEARCH per README and CLAIM_STATUS; Claim ≤1 published, local ceiling refuses above 2; not ACTIVE product)
+* **Findings:** Tree present: core/, adapters/ (sunder, cleanroom bridges), analysis/, benchmarks/, client/ (godot_nexus_party, web_pixel_chat), dashboard/, docs/ (ARCHITECTURE, CLAIM_STATUS, GOVERNANCE, PRODUCT, ROADMAP, SUBSYSTEM_MAP, passes/), layers. README v0.3.2, RESEARCH lock (Sweep-086/196). CI: .github/workflows/ci.yml (docs-presence + pytest tests/ on Python 3.11). Tests present (test_security, test_pathways, test_adapters, test_cli_entry, test_workforce, etc.). Zero external runtime deps (stdlib). Live adapters UNSUPPORTED. No critical issues identified in initial scan. Prior CI success noted in README (run 36847729267 on bfe24fa).
+* **Actions performed:** Live get_repository_tree (recursive), get_file_contents (README, ci.yml), search_code for tests. No code changes in target. Updated this history and PORTFOLIO_STATUS_REPORT.md. No claim elevation. Residuals recorded.
+* **Residual:** Full AUDIT/PLAN/IMPLEMENT/TEST/CI cycle pending for this RESEARCH repo. GAP-CLASSIFY-001 and GAP-GRAPHS-001 continue. Termination conditions not yet fully verified (pending full test/CI re-run confirmation).
+* **Evidence:** Live GitHub tools (get_repository_tree, get_file_contents, search_code). Code/docs hierarchy. No unsupported claims.
+
 ## 2026-12-06T21:14 EST / ~02:14 UTC — Master Directive v3.0 Confirmation Sweep
 * **Scope:** One governed confirmation cycle under Master Directive v3.0. Live inventory reconfirmed (total_count=90, incomplete_results=false). Mandatory Phase-3 live verification of pillars forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
 * **Phase:** DISCOVER → VERIFY (inventory + pillars CI) → DOCUMENT → GOVERN → STOP
