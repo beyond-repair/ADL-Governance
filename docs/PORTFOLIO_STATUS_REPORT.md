@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-07T22:15 UTC (Sweep-2026-12-07-2215 — Progressive: ware-constant-phenomenology)
+**Last Updated:** 2026-12-07T23:00 UTC (Sweep-2026-12-07-2300 — Randomized: coherence-drive)
 
 **Account:** beyond-repair
 
@@ -19,16 +19,16 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). This cycle: ware-constant-phenomenology confirmed RESEARCH / Claim 1–2 (phenomenological; no experimental validation).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). This cycle: coherence-drive confirmed RESEARCH / Claim-0 runnable research index (discovery ledger; experimental_validation/thrust/energy false).
 
 **SUPERSEDED:** Historical variants (clear successors retained).
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **ware-constant-phenomenology:** CI green (latest docs-presence run 47719722561 success on 1b24d7b). CLAIM_STATUS present (last verified 2026-12-06; RESEARCH reconfirmed; basic pytest added). Explicit non-claims (experimental_validation false, energy/thrust false, SPARC χ² unsupported as pass, no numerical W=0.08 from action, no pinch selection of 0.08). Tree extensive with derivation notes, scripts, data. Prior verification consistent. Pillars remain prior-verified green (sovereign-clean-room 46971817268 success 2026-12-02; BlockSwarm 46801025793 success 2026-12-02; Digital_Double_virtual_workforce 46934297024 success 2026-12-02; forge-aegis 37258127100 success 2026-10-05).
+* **coherence-drive:** CI green on main (latest run 46326567346 success on a2c7df5). CLAIM_STATUS.md and GOVERNANCE.md present (RESEARCH, Claim ≤2 / Claim-0). Explicit non-claims (experimental_validation false, thrust_validated false, energy_extraction_validated false; not a thruster). Tree: package with CLI, discoveries/ ledger (DISC-0001..0017 + failed), extensive docs/ freeze notes, tests/ for docs/ledger/claims, pyproject.toml. PR branch has CI failures (discoveries slice); main clean. Prior verification consistent. Pillars remain prior-verified green.
 
-No critical CI failures on reviewed. Claim caps preserved. Inventory 90 stable.
+No critical CI failures on reviewed (main). Claim caps preserved. Inventory 90 stable.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -38,7 +38,7 @@ forge-aegis: License TBD residual.
 sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
 No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: ware-constant-phenomenology re-audited live (CI green, claim-capped). Docs updated. Residuals recorded. Stop after this governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: coherence-drive re-audited live (CI green on main, claim-capped). Docs updated. Residuals recorded. Stop after this governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
