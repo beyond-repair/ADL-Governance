@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T15:10 UTC — Randomized Portfolio Completion Sweep: os-family-constitution-map
+* **Selected:** os-family-constitution-map (random from full portfolio via shuf)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; terminal for class)
+* **Classification:** RESEARCH / Claim ≤1 (locked identity map for Sovereign/Legion/Reality OS family; deterministic JSON + validator, not a live crawler or OS)
+* **Findings:** Complete tree: map/ (engine.py, identities.py, validate.py, __main__.py), tests/test_map.py (coverage for uniqueness, no kernel claims, census locks, mutation rejection), .github/workflows/ci.yml (pytest + engine on 3.12), pyproject.toml (v0.1.1, editable install, console script), README.md with explicit claim badges and non-claims. CI green (last runs 37727153357 success on main 7a169e35, 2026-10-08). Snapshot locked 2026-09-05, recheck 2026-10-06. No undefined components, no critical CI failures, no unsupported claims, no duplicate canonicals. Termination conditions met for RESEARCH class.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, ci.yml, pyproject, engine, identities, validate, tests), actions_list (CI success). No code changes in target. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, this history. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Portfolio inventory stable at 90.
+* **Evidence:** Live GitHub tools. Code/CI/docs hierarchy. Claim tokens preserved. Pillars prior-verified.
+
 ## 2026-12-07T14:36 UTC — Master Directive v3.0 Progressive Residual Slice: coherence-drive
 * **Selected:** coherence-drive (RESEARCH residual, progressive GAP-CLASSIFY-001 / GAP-GRAPHS-001)
 * **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
