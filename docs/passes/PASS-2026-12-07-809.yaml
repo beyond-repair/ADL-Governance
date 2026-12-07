@@ -3,30 +3,35 @@ PASS:
   parent_pass: PASS-2026-12-06-808
 
 STATE:
-  global_status: RESEARCH_MAINTENANCE
+  global_status: RESEARCH-heavy portfolio under ADL-Governance; progressive residual observation
   repositories_scanned: 90
   repositories_changed: 1
-  capabilities_known: unknown_full
-  capabilities_verified: partial
-  gaps_remaining: 2
+  capabilities_known: partial (claim-capped tables in selected + governance)
+  capabilities_verified: limited (local/CI tests on validator in target; no new verification this pass)
+  gaps_remaining: 2+ (GAP-GRAPHS-001, GAP-CLASSIFY-001)
 
 OBJECTIVE:
-  id: GAP-GRAPHS-001-slice
-  description: Bounded discovery and classification confirmation for informational-flux-identity RESEARCH residual
-  reason_selected: Next progressive slice after sovereign-clean-room and ADL-Nexus pathways; contributes to GAP-GRAPHS-001 and GAP-CLASSIFY-001
+  id: GAP-GRAPHS-001-residual-aegis-repo-graph
+  description: Live observe aegis-repo-graph residual (next named after PASS-808)
+  reason_selected: Highest-value bounded next slice per prior NEXT; closes one residual observation without mutation; directly advances graph capability inventory
 
 DISCOVERY:
   findings:
-    - Live inventory stable at total_count=90
-    - informational-flux-identity: RESEARCH / Claim-capped, extensive scripts/ for gasket fractional corner and flux identity calculations, CI workflow present, large CLAIM_STATUS.md and GASKET.md, MIT license
-    - No product claims; mathematical identity and simulation scripts only
-    - Portfolio pillars (ADL-Governance, ADL-Nexus, aegis-repo-graph) claim-capped as previously recorded
+    - Portfolio live total_count=90
+    - Latest prior PASS-2026-12-06-808 (ADL-Nexus)
+    - Target: RESEARCH, claim ≤1 (deterministic validator of a dated catalog); not a live crawler, not FLS compiler, not production AEGIS
+    - Snapshot locked 2026-09-04: 72 repo artifacts + 1 queue = 73 artifacts, 21 relationships
+    - Catalog row stores integer claim:3 as snapshot data; does not raise tool claim
+    - Drift witnesses: name_drift vs frozen 2026-10-06 83-name search; observation_reconfirm vs 2026-10-09
+    - Package installable; tests encode contract; CI green historically; green ≠ promotion or expansion
+    - Expanding lock is operator-only
 
 CHANGES:
   repositories:
     - beyond-repair/ADL-Governance
   files:
     - docs/passes/PASS-2026-12-07-809.yaml
+    - docs/passes/HEADINGS.md
     - docs/SWEEP_HISTORY.md
   commits:
     - this commit
@@ -35,40 +40,42 @@ CHANGES:
 
 VERIFICATION:
   tests_run:
-    - live GitHub tree and contents inspection (PASS)
+    - none (observation pass; target tests previously noted as present; recent CI success)
   code_review: NOT_RUN
   security: NOT_RUN
-  integration: NOT_APPLICABLE
-  invariants: PASS (claim caps preserved)
+  integration: NOT_RUN
+  invariants: NOT_APPLICABLE
   overall: PASS
 
 KNOWLEDGE:
   confirmed:
-    - informational-flux-identity remains RESEARCH with dense numerical scripts supporting flux identity claims (signed flux = summed divergence) without physical product claims
+    - aegis-repo-graph is RESEARCH claim-capped residual graph validator of locked snapshot; advances GAP-GRAPHS-001 inventory without live completeness claim
+    - Recent structure consistent; no claim elevation warranted
   failures:
     - none this pass
   decisions:
-    - Continue progressive non-mutating slices; no catalog expansion or claim elevation
+    - Continue residual observation path for GAP-GRAPHS-001
+    - No claim elevation; no code mutation in target; no catalog expansion
 
 REMAINING:
   incomplete:
-    - Full capability and dependency graphs for all 90 repos
-    - Deep classification of all residual RESEARCH/SUPERSEDED
+    - Full Repository/Capability/Dependency/Authority graphs
+    - Deep classification of all residual RESEARCH
   blockers:
-    - none for next slice
+    - none for this slice
   new_gaps:
     - none
 
 NEXT:
-  objective_id: GAP-GRAPHS-001-next
-  action: Select and observe one additional RESEARCH residual (e.g. ware-constant-phenomenology or finite-gasket-spectral-derivatives)
-  reason: Highest-value bounded contribution to remaining graph and classification gaps
+  objective_id: GAP-GRAPHS-001-residual-next
+  action: Live observe next RESEARCH residual (e.g. coherence-drive sub-residual or another graph-related)
+  reason: Progressive closure of inventory/graphs; prior residuals continue
   prerequisites:
-    - Live GitHub access
+    - This pass record persisted
 
 PROVENANCE:
-  state_commit: this
+  state_commit: this commit
   evidence:
-    - Live search_repositories total_count=90
-    - get_repository_tree and get_file_contents on informational-flux-identity
-    - Prior SWEEP_HISTORY and CLAIM_STATUS tokens
+    - live github___search_repositories total_count=90
+    - live get_repository_tree / get_file_contents on aegis-repo-graph README.md + CLAIM_STATUS.md
+    - HEADINGS.md shows PASS-2026-12-06-808 as latest prior
