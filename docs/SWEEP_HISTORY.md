@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T16:10 UTC — ADL-BASILISK GAP-GRAPHS-001: ware-constant-phenomenology residual observation
+* **Selected:** ware-constant-phenomenology (progressive RESEARCH residual slice)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
+* **Classification:** RESEARCH / Claim-capped (reconfirmed; RUNNABLE SKETCH; experimental_validation=false; thrust/energy=false)
+* **Findings:** Dense tree of AUDIT_*.md proof notes, TeX files, Python phenomenological scripts (sparc_run.py, killgate_verification.py, verify_constant_W_action.py, white_light_qed_bounds.py, spectral_Wstar.py), data/sparc_flat.csv (Lelli+2016). Docs-presence CI only. README/CLAIM_STATUS explicitly claim-capped; SPARC χ² median ≈9.098 NOT a pass; W=0.08 not derived. No product or physical claims. Portfolio inventory stable at 90.
+* **Actions:** Live get_repository_tree (recursive) + get_file_contents (README, CLAIM_STATUS). Persisted PASS-2026-12-07-basilisk-slice-ware-002. Updated this history. No code or catalog changes in target. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Next slice ready.
+* **Evidence:** Live GitHub tools. Prior PASS-2026-12-07-basilisk-recon-001 and SWEEP_HISTORY. Claim tokens preserved.
+
 ## 2026-12-07T16:00 UTC — Randomized Portfolio Completion Sweep: smart_home_BCI
 * **Selected:** smart_home_BCI (random from full portfolio via shuf)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; terminal for class)
