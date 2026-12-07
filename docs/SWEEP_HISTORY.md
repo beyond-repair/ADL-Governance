@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T16:00 UTC — Randomized Portfolio Completion Sweep: smart_home_BCI
+* **Selected:** smart_home_BCI (random from full portfolio via shuf)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; terminal for class)
+* **Classification:** ARCHIVED / Claim 0 (reconfirmed; historical 2023 sketch; Sweep-087 lock; Sweep-107 re-audit)
+* **Findings:** Tree: .gitignore, ARCHIVED.md, CLAIM_STATUS.md, LICENSE, README.md, smart_home_bci.py. Single-file sketch with undefined imports (bci, SmartHome), hard-coded LAN 192.168.0.1, untrained Keras health stub, no tests, no GitHub Actions workflows. Explicit non-claims (not medical device, not verified BCI, not production). GitHub archived flag remains false (operator-gated). No undefined/undocumented components beyond documented sketch status, no critical CI failures (none present), no unsupported claims, no duplicate canonicals. Termination conditions met for ARCHIVED class.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, ARCHIVED, CLAIM_STATUS, py). No code changes in target. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, this history. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Operator action for archive flag remains optional.
+* **Evidence:** Live GitHub tools. Code/docs hierarchy. Claim tokens preserved. Pillars prior-verified.
+
 ## 2026-12-07T15:35 UTC — Progressive Residual Slice: ADL-Portfolio-Census
 * **Selected:** ADL-Portfolio-Census (RESEARCH residual, progressive GAP-CLASSIFY-001 / GAP-GRAPHS-001)
 * **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
