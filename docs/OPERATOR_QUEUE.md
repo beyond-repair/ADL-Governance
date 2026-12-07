@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T17:20 UTC (Pillar Re-Verification Sweep)
+**Last Updated:** 2026-12-07T18:00 UTC (Randomized Sweep: ADL_Nexas2.0)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -20,12 +20,13 @@
 - os-family-constitution-map: Confirmed RESEARCH / Claim ≤1 locked identity map this cycle; CI green, tests present, termination conditions met. No action required.
 - ADL-Portfolio-Census: Confirmed RESEARCH / Claim ≤1 locked 2026-09-04 snapshot (42 rows) this cycle; CI green, tests present, termination conditions met. Optional: address medium Dependabot on pytest (alert #1, GHSA-6w46-j5rx-g56g). No action required for classification.
 - acoustic-token-modem: Confirmed RESEARCH / Claim 1 (FSK simulation; CI green; placeholders documented) this cycle; termination conditions met for class. No action required. Optional: implement M6-M9 stubs if desired (non-destructive).
+- ADL_Nexas2.0: Confirmed RESEARCH / Claim ≤1 (experimental Grok App Builder workspace) this cycle. CI residual (npm ci install failure). Medium/low Dependabot residual (minimatch, seroval, better-auth). Optional: diagnose/fix npm ci for green CI; upgrade deps for Dependabot. No action required for classification. CLAIM_STATUS governs.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census).
+High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census; minimatch/seroval on ADL_Nexas2.0).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + pillar re-verification (all CI green); graphs residual progressive; stop. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + ADL_Nexas2.0 RESEARCH residual documented; graphs residual progressive; stop. Do not loop.
