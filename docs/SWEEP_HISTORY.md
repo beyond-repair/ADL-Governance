@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T15:35 UTC — Progressive Residual Slice: ADL-Portfolio-Census
+* **Selected:** ADL-Portfolio-Census (RESEARCH residual, progressive GAP-CLASSIFY-001 / GAP-GRAPHS-001)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
+* **Classification:** RESEARCH / Claim ≤1 (reconfirmed; locked 2026-09-04 snapshot of 42 classified rows; deterministic SCAN/FORK/ANCHOR structural validator; not a live GitHub crawler or current completeness proof)
+* **Findings:** Complete tree: census/ (engine.py, inventory.py, __init__.py, __main__.py), tests/test_census.py, .github/workflows/ci.yml, CLAIM_STATUS.md (explicit RESEARCH / Claim ≤1 / RUNNABLE SKETCH), README.md with claim badges and non-claims (not live 83/90-row completeness), SECURITY.md, docs/SWEEP-227.md. CI green (last success run 47476457309 on main 3b157eb0bb24c7ea91e61d67bb5f48ae1059d33c, 2026-12-05). Medium Dependabot alert #1 open (pytest GHSA-6w46-j5rx-g56g / CVE-2025-71176; prior PR to 9.0.3 succeeded). No physical or product claims. Portfolio inventory stable at 90.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS), actions_list (CI success), list_dependabot_alerts. No code changes in target. Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, this history. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Medium pytest residual on this repo noted. Next slice ready.
+* **Evidence:** Live GitHub tools. Code/CI/docs hierarchy. Claim tokens preserved. Pillars prior-verified.
+
 ## 2026-12-07T15:10 UTC — Randomized Portfolio Completion Sweep: os-family-constitution-map
 * **Selected:** os-family-constitution-map (random from full portfolio via shuf)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; terminal for class)
