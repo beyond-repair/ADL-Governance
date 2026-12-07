@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-06T21:08 EST / ~02:08 UTC — ADL-BASILISK GAP-GRAPHS-001: coherence-drive observation
+* **Selected:** coherence-drive residual (named in PASS-805 NEXT)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation)
+* **Classification:** RESEARCH / Claim ≤2 (Stage-1 freeze index); Claim-0 runnable sketch
+* **Findings:** Official research index + discovery ledger (DISC-0001..0017). CLI prints summary + locked false flags (experimental_validation=false, thrust_validated=false, energy_extraction_validated=false). pytest docs-presence. Satellites point to prior residuals (topological-pinch, informational-flux-identity, etc.). Stale GitHub description; CLAIM_STATUS governs. Stage-1 freeze untouched. Portfolio stable at 90.
+* **Actions:** Live tree/README/CLAIM_STATUS inspection. Persisted PASS-2026-12-06-806 + HEADINGS prepend. No code/catalog changes. No claim elevation.
+* **Residual:** GAP-GRAPHS-001 continues (full inventory/graphs). Next: finite-gasket-spectral-derivatives or similar residual.
+* **Evidence:** Live GitHub get_repository_tree / get_file_contents. Prior PASS-805. CLAIM_STATUS tokens.
+
 ## 2026-12-06T21:00 EST / ~02:00 UTC — Randomized Portfolio Completion Sweep: quantum_A.I._optimization.py (re-confirmation)
 * **Selected repository:** beyond-repair/quantum_A.I._optimization.py (random selection from portfolio pool of 90; seed 42)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST/CI verify → DOCUMENT → GOVERN → RE-AUDIT
