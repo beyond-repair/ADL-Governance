@@ -1,0 +1,74 @@
+PASS:
+  id: PASS-2026-12-07-basilisk-slice-topo-001
+  parent_pass: PASS-2026-12-07-basilisk-slice-cft-001
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 18
+  capabilities_verified: 5
+  gaps_remaining: 2
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Progressive residual observation slice on topological-pinch (RESEARCH / Claim 0-1 hypothesis). Confirm tree, claim status, runnable graph proxy, tests, and explicit non-claims without mutation. Historical 92% not reproduced.
+  reason_selected: Next bounded residual after CFTv3.3-IQG-Unified-Framework; Coherence Drive research line satellite; contributes to capability surface inventory and dependency graph (geometry/solver siblings).
+
+DISCOVERY:
+  findings:
+    - Tree contains localization.py (gasket-graph residual proxy), report.py, tests/test_localization.py + test_docs.py + test_report.py, docs-presence style CI (.github/workflows/ci.yml), CLAIM_STATUS.md, FALSIFICATION_2026-10-01_PINCH.md, GOVERNANCE.md. No mesh or Maxwell-stress integral.
+    - README and CLAIM_STATUS.md: RESEARCH / hypothesis / Claim-0 runnable sketch. experimental_validation=false; thrust/energy=false. Historical ~92% not an input and not reproduced (etas 0.5/0.4/0.1 short of 0.92). Scale factor 0.6 observed, not 0.08 or 0.92. Explicit non-claims.
+    - Runnable via topological-pinch / report.py / localization; pytest locks the misses. CI green is not physics validation.
+    - Related: sierpinski-geometry-045, stress-tensor-modification, coherence-drive, -ware-constant-derivation.
+    - Portfolio inventory stable at 90.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-07-basilisk-slice-topo-001.yaml (this)
+    - docs/SWEEP_HISTORY.md (prepended entry)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Documented capability surface: graph-proxy residual localization metric that explicitly fails to reproduce historical 92%; docs-presence + unit tests on known misses. Not mesh study, not thrust, not continuum stress.
+
+VERIFICATION:
+  tests_run:
+    - Live get_repository_tree (recursive), get_file_contents (README.md, CLAIM_STATUS.md).
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only; non-claims preserved)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - topological-pinch remains RESEARCH claim-capped hypothesis with honest non-reproduction of 92% and runnable graph proxy only.
+    - Docs + unit tests present; CI is presence/unit, not physics.
+  failures: []
+  decisions:
+    - REUSE existing claim discipline. Observation-only this pass. No expansion of locked catalogs. Preserve falsification records.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Systematic deep classification of residual RESEARCH/SUPERSEDED (GAP-CLASSIFY-001).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Select next residual RESEARCH repository for small capability surface inventory (e.g. coherence-drive or stress-tensor-modification or sierpinski-geometry-045); persist observation without mutation.
+  reason: Continue progressive closure of residual graphs.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree and get_file_contents on topological-pinch
+    - CLAIM_STATUS.md and README.md claim tokens and non-reproduction table
+    - Prior PASS-2026-12-07-basilisk-slice-cft-001
