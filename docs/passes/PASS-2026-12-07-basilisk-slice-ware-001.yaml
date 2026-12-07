@@ -1,0 +1,74 @@
+PASS:
+  id: PASS-2026-12-07-basilisk-slice-ware-001
+  parent_pass: PASS-2026-12-07-basilisk-recon-001
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 5
+  gaps_remaining: 2
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001-slice-ware
+  description: Bounded discovery and classification confirmation for ware-constant-phenomenology RESEARCH residual; inventory capability surface (scripts, tests, claim status)
+  reason_selected: Next progressive slice after recon and informational-flux-identity; foundational phenomenology repo contributes to residual graphs and classification
+
+DISCOVERY:
+  findings:
+    - Live inventory stable at total_count=90
+    - ware-constant-phenomenology: RESEARCH / Claim ≤2, extensive phenomenological scripts (sparc_run.py, killgate_verification.py, verify_constant_W_action.py, spectral_Wstar.py, white_light_qed_bounds.py, etc.), tests/ present (test_claim0.py, test_verify_constant_W_action.py), docs-presence CI, CLAIM_STATUS.md locks no experimental validation / no thrust / SPARC χ² median 9.098 UNSUPPORTED as pass
+    - Constant-W action principle DERIVED; numerical 0.08 NOT DERIVED from action or pinch; local W(x) OPEN
+    - No product claims; runnable sketches only; conjunction to coherence-drive for theory freeze
+    - Last verified note in CLAIM_STATUS: 2026-12-06 Sweep reconfirmed RESEARCH, basic pytest added
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-07-basilisk-slice-ware-001.yaml (this)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Confirmed capability surface: SPARC scoring pipeline, kill-gates, constant-W verify, spectral mesh, white-light bounds (all claim-capped)
+
+VERIFICATION:
+  tests_run:
+    - Live get_repository_tree (truncated but sufficient for surface), get_file_contents on README.md and CLAIM_STATUS.md (PASS)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ware-constant-phenomenology remains RESEARCH with dense numerical phenomenology scripts supporting Ware Constant studies without physical product or experimental validation claims
+    - Tests and docs-presence CI present; claim levels locked ≤2
+  failures: []
+  decisions:
+    - REUSE existing structures. Observation-only this pass. Continue progressive non-mutating slices.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001)
+    - Systematic deep classification of residual RESEARCH/SUPERSEDED (GAP-CLASSIFY-001)
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001-next
+  action: Select and observe one additional RESEARCH residual (e.g. coherence-drive or finite-gasket-spectral-derivatives)
+  reason: Highest-value bounded contribution to remaining graph and classification gaps after this slice
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search_repositories total_count=90 (prior)
+    - get_repository_tree and get_file_contents on ware-constant-phenomenology
+    - CLAIM_STATUS.md and README.md contents
+    - Prior PASS-2026-12-07-basilisk-recon-001
