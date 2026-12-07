@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T15:35 UTC (Progressive Residual Slice confirmation)
+**Last Updated:** 2026-12-07T16:00 UTC (Randomized Sweep confirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -13,6 +13,7 @@
 - forge-aegis: Optional: resolve License TBD residual.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired. CI green confirmed.
 - quantum_A.I._optimization.py: Optional operator action to set GitHub archived flag (governance class already ARCHIVED; flag remains false). CI green (run 36943905023); tests present; termination conditions met. No action required beyond optional flag.
+- smart_home_BCI: Optional operator action to set GitHub archived flag (governance class already ARCHIVED / Claim 0; flag remains false). Historical sketch only; termination conditions met. No action required beyond optional flag.
 - coherence-drive: Confirmed RESEARCH / Claim-0 index this cycle; optional note on stale GitHub repository description (file-level CLAIM_STATUS.md governs; no action required).
 - topological-pinch: Confirmed RESEARCH / Claim 0-1 compliant; no action required. Optional: update GitHub repository description (currently claim-heavy on 92% localization) to match file-level hypothesis docs.
 - scale-functional-I, m2-renormalization-law, ware-constant-phenomenology: Confirmed RESEARCH claim-capped (prior cycle for ware-constant-phenomenology: basic pytest added); no action required.
@@ -26,4 +27,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + progressive residual slice on ADL-Portfolio-Census (RESEARCH / Claim ≤1 confirmed); graphs residual progressive; stop. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + randomized sweep on smart_home_BCI (ARCHIVED / Claim 0 confirmed); graphs residual progressive; stop. Do not loop.
