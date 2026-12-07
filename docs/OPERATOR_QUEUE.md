@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T16:00 UTC (Randomized Sweep confirmation)
+**Last Updated:** 2026-12-07T17:00 UTC (Randomized Sweep confirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -19,6 +19,7 @@
 - scale-functional-I, m2-renormalization-law, ware-constant-phenomenology: Confirmed RESEARCH claim-capped (prior cycle for ware-constant-phenomenology: basic pytest added); no action required.
 - os-family-constitution-map: Confirmed RESEARCH / Claim ≤1 locked identity map this cycle; CI green, tests present, termination conditions met. No action required.
 - ADL-Portfolio-Census: Confirmed RESEARCH / Claim ≤1 locked 2026-09-04 snapshot (42 rows) this cycle; CI green, tests present, termination conditions met. Optional: address medium Dependabot on pytest (alert #1, GHSA-6w46-j5rx-g56g). No action required for classification.
+- acoustic-token-modem: Confirmed RESEARCH / Claim 1 (FSK simulation; CI green; placeholders documented) this cycle; termination conditions met for class. No action required. Optional: implement M6-M9 stubs if desired (non-destructive).
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -27,4 +28,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + randomized sweep on smart_home_BCI (ARCHIVED / Claim 0 confirmed); graphs residual progressive; stop. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + randomized sweep on acoustic-token-modem (RESEARCH / Claim 1 confirmed); graphs residual progressive; stop. Do not loop.
