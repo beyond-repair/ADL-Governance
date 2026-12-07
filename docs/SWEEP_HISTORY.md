@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T03:06 UTC — ADL-BASILISK GAP-GRAPHS-001: finite-gasket-spectral-derivatives observation
+* **Selected:** finite-gasket-spectral-derivatives residual (named next after PASS-806)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
+* **Classification:** RESEARCH / Claim ≤1 (finite discrete kernel)
+* **Findings:** Explicit scope: no continuum, no selected W, no force/thrust. Implemented+tested: gamma_loop/dgamma_dw/v_second + gasket-spectral CLI on build_gasket or eigenvalue lists (positive-definiteness guard). CLAIMED (prose + supporting scripts): free mult(6)=(3^n-3)/2, residue conditions S_k≠0 up to k=54, exact h_n formulas to n=56, etc. Parent: coherence-drive; geometry dep: sierpinski-geometry-045. Portfolio stable at 90.
+* **Actions:** Live tree/README/CLAIM_STATUS inspection. Persisted PASS-2026-12-06-807 + HEADINGS prepend. No code/catalog changes in target. No claim elevation.
+* **Residual:** GAP-GRAPHS-001 continues (full inventory/graphs). Next: another coherence-drive satellite or ADL-Nexus full audit.
+* **Evidence:** Live GitHub get_repository_tree / get_file_contents. Prior PASS-806. CLAIM_STATUS tokens.
+
 ## 2026-12-06T22:00 EST / ~03:00 UTC — Randomized Portfolio Completion Sweep: ADL-Nexus
 * **Selected repository:** beyond-repair/ADL-Nexus (random selection from portfolio pool of 90)
 * **Phase:** SELECT → DISCOVER → AUDIT (initial) → CLASSIFY → DOCUMENT
