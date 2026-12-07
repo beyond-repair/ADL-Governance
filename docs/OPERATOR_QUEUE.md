@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T15:10 UTC (Randomized Portfolio Completion Sweep confirmation)
+**Last Updated:** 2026-12-07T15:35 UTC (Progressive Residual Slice confirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -17,12 +17,13 @@
 - topological-pinch: Confirmed RESEARCH / Claim 0-1 compliant; no action required. Optional: update GitHub repository description (currently claim-heavy on 92% localization) to match file-level hypothesis docs.
 - scale-functional-I, m2-renormalization-law, ware-constant-phenomenology: Confirmed RESEARCH claim-capped (prior cycle for ware-constant-phenomenology: basic pytest added); no action required.
 - os-family-constitution-map: Confirmed RESEARCH / Claim ≤1 locked identity map this cycle; CI green, tests present, termination conditions met. No action required.
+- ADL-Portfolio-Census: Confirmed RESEARCH / Claim ≤1 locked 2026-09-04 snapshot (42 rows) this cycle; CI green, tests present, termination conditions met. Optional: address medium Dependabot on pytest (alert #1, GHSA-6w46-j5rx-g56g). No action required for classification.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
+High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + progressive residual slice on os-family-constitution-map (RESEARCH / Claim ≤1 confirmed); graphs residual progressive; stop. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + progressive residual slice on ADL-Portfolio-Census (RESEARCH / Claim ≤1 confirmed); graphs residual progressive; stop. Do not loop.
