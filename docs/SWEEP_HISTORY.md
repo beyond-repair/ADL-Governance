@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T14:18 UTC — ADL-BASILISK GAP-GRAPHS-001: informational-flux-identity residual observation
+* **Selected:** informational-flux-identity (progressive RESEARCH residual slice)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
+* **Classification:** RESEARCH / Claim-capped (reconfirmed)
+* **Findings:** Dense scripts/ directory with dozens of gasket_fractional_corner_* and flux identity numerical witnesses. CI workflow present. Large CLAIM_STATUS.md and GASKET.md. MIT license. No product or physical thrust claims. Portfolio inventory stable at 90.
+* **Actions:** Live get_repository_tree (recursive) + get_file_contents (README/CLAIM_STATUS structure). Persisted PASS-2026-12-07-809. Updated this history. No code or catalog changes in target. No claim elevation.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Next slice ready.
+* **Evidence:** Live GitHub tools. Prior PASS-808 and SWEEP_HISTORY. Claim tokens preserved.
+
 ## 2026-12-07T14:00 UTC — Randomized Portfolio Completion Sweep: sovereign-clean-room
 * **Selected repository:** beyond-repair/sovereign-clean-room (random.choice from active portfolio sample)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; already terminal)
