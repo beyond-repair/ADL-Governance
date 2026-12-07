@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-07T20:00 UTC (Sweep-2026-12-07-2000 — Random Selection: Code_Generation_AI_Program)
+**Last Updated:** 2026-12-07T20:15 UTC (Sweep-2026-12-07-Master — Pillar Live Verification)
 
 **Account:** beyond-repair
 
@@ -19,26 +19,29 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained, including topological-pinch Claim 0-1; scale-functional-I, m2-renormalization-law, ware-constant-phenomenology Claim ≤1–2; ADL-Nexus RESEARCH / Claim ≤1; finite-gasket-spectral-derivatives RESEARCH / Claim ≤1; informational-flux-identity RESEARCH; coherence-drive RESEARCH / Claim-0 index; os-family-constitution-map RESEARCH / Claim ≤1 locked identity map; ADL-Portfolio-Census RESEARCH / Claim ≤1 locked 2026-09-04 snapshot of 42 rows; acoustic-token-modem RESEARCH / Claim 1 simulation; ADL_Nexas2.0 RESEARCH / Claim ≤1 experimental Grok App Builder workspace — CI install residual).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained).
 
-**SUPERSEDED:** Historical variants (clear successors retained). Prior: Digital_Double_Virtual_Workforce_4.2 SUPERSEDED / Claim 0.
+**SUPERSEDED:** Historical variants (clear successors retained).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). This cycle: Code_Generation_AI_Program confirmed ARCHIVED / Claim 0 (empty archive-queue; no generator module; inventory tests + CI present; termination conditions met for class). Prior terminals retained (quantum_A.I._optimization.py, smart_home_BCI).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **Code_Generation_AI_Program:** Tree verified (SHA d1061bfd5498cef455537f899a27569b2fa6f0cc). README.md (ARCHIVE QUEUE / Claim 0; explicit non-claims; no generator). CLAIM_STATUS.md (Claim 0; Sweep-277 and Sweep-2026-11-15 notes). tests/test_inventory.py (asserts no generator modules, claim tokens). .github/workflows/inventory.yml (pytest inventory gate). docs/SWEEP-*.md present. No generator, model, or product code. Termination conditions MET for ARCHIVED class. No unsupported claims.
+* **forge-aegis:** Tree verified (SHA e7188d529739652a2dd6264bd3d328c1f72e60e5). Runnable Python vertical slice (aegis_pipeline.py, tests present: test_pipeline.py / test_validator.py). CI workflow present. Claim: software / RUNNABLE SKETCH. Not a complete host product. License residual noted.
+* **sovereign-clean-room:** Tree verified (SHA 97672b8c38c0ca891562fd90de980888795c7f15). Offline VSA substrate with CLI, tests, governance gates (optional SHACL/Z3). CI workflow present. Claim-capped; VSA completeness UNVERIFIED residual. Open PRs noted.
+* **BlockSwarm:** README verified. Solidity/Foundry SAGF substrate. Invariant: AI advises, cannot execute. Tag lineage v0.5.0-sagf. CI prior-green. No mainnet deployment claim.
+* **Digital_Double_virtual_workforce:** README verified. Canonical Python orchestrator + optional React/Vite UI. Tests present. High Dependabot residual (cross-spawn and vite family) escalated. Canonical for Digital Double lineage.
 
-No critical CI failures on reviewed. Claim caps preserved. Structures and trees confirmed live. Inventory 90 stable.
+No critical CI failures on reviewed pillars. Claim caps preserved. Structures and trees confirmed live. Inventory 90 stable.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue.
-ADL_Nexas2.0: CI install (npm ci) residual; medium/low Dependabot residual.
 High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198; vite family and others).
-Medium Dependabot residual on ADL-Portfolio-Census (pytest) noted; non-critical.
+forge-aegis: License TBD residual.
+sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: Random selection Code_Generation_AI_Program ARCHIVED/Claim 0 reconfirmed; docs updated. Residuals recorded. Stop after this governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: Pillars re-verified live (trees + READMEs + structure). Docs updated. Residuals recorded. Stop after this governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
