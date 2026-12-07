@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T18:00 UTC (Randomized Sweep: ADL_Nexas2.0)
+**Last Updated:** 2026-12-07T18:30 UTC (Master Directive v3.0 Sweep)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -29,4 +29,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained (including pytest on ADL-Portfolio-Census; minimatch/seroval on ADL_Nexas2.0).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + ADL_Nexas2.0 RESEARCH residual documented; graphs residual progressive; stop. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: Live inventory + mandatory pillar re-verification documented; graphs residual progressive; stop. Do not loop.
