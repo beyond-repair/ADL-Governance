@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-07T15:35 UTC (Progressive Residual Slice: ADL-Portfolio-Census)
+**Last Updated:** 2026-12-07T16:00 UTC (Randomized Sweep: smart_home_BCI)
 
 **Account:** beyond-repair
 
@@ -23,7 +23,7 @@
 
 **SUPERSEDED:** Historical variants (clear successors retained).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Prior terminals retained. quantum_A.I._optimization.py ARCHIVED / Claim 0; CI green (run 36943905023); tests present; termination conditions met for class.
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Prior terminals retained. quantum_A.I._optimization.py ARCHIVED / Claim 0; CI green (run 36943905023); tests present; termination conditions met for class. smart_home_BCI ARCHIVED / Claim 0 (historical sketch; no tests/CI; termination met; flag false operator-gated).
 
 ## Phase-3 Live Verification (this cycle)
 Pillars re-verified (prior cycle):
@@ -32,7 +32,7 @@ Pillars re-verified (prior cycle):
 * BlockSwarm: Foundry CI success (run 46801025793 on main ec35d43, 2026-12-02); no releases/tags; README claim-capped (AI advises, cannot execute); no open Dependabot alerts.
 * Digital_Double_virtual_workforce: CI success (run 46934297024 on main 1905d2f, 2026-12-02); no releases/tags; README claim-capped software; **open high Dependabot alerts** (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198; vite family and others).
 
-Residual slice: ADL-Portfolio-Census confirmed RESEARCH / Claim ≤1 (locked SNAPSHOT_DATE 2026-09-04, 42 rows; deterministic SCAN/FORK/ANCHOR engine + structural validator; CI green run 47476457309 success on main 3b157eb, 2026-12-05; tests present; medium Dependabot on pytest residual). Not a live crawler or current 90-row completeness proof.
+Residual slice: smart_home_BCI confirmed ARCHIVED / Claim 0 (single-file 2023 sketch with undefined imports; explicit ARCHIVED.md / CLAIM_STATUS.md / README non-claims; no tests, no workflows; GitHub flag false). Termination conditions met for class.
 
 No critical CI failures on pillars. Claim caps preserved.
 
@@ -43,7 +43,7 @@ High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn #188 a
 Medium Dependabot residual on ADL-Portfolio-Census (pytest) noted; non-critical.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: Progressive residual slice on ADL-Portfolio-Census (RESEARCH / Claim ≤1 confirmed, termination met). Residuals recorded. Stop after this governed sweep. Do not loop.
+**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: Randomized sweep on smart_home_BCI (ARCHIVED / Claim 0 confirmed, termination met). Residuals recorded. Stop after this governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
