@@ -1,5 +1,14 @@
 # Sweep History
 
+## 2026-12-07T04:07 UTC — ADL-BASILISK GAP-GRAPHS-001: ADL-Nexus pathways observation
+* **Selected:** ADL-Nexus residual (named next after PASS-807)
+* **Phase:** DISCOVER → OBSERVE → FORMALIZE → PERSIST (no mutation of target)
+* **Classification:** RESEARCH / Claim ≤1 (local ceiling 2; not product)
+* **Findings:** Version 0.3.2, stdlib-only. 18 pathways in PATHWAY_SPEC (governance through analysis + adapters). Live adapters UNSUPPORTED. Recent CI green (run 47708301980 success). Integrity anchors + supervised workforce unit-verified; full autonomy/payments/live RealityOS UNSUPPORTED. Portfolio stable at 90.
+* **Actions:** Live tree/README/CLAIM_STATUS/pathways.py inspection + recent actions_list. Persisted PASS-2026-12-06-808 + HEADINGS prepend. No code/catalog changes in target. No claim elevation.
+* **Residual:** GAP-GRAPHS-001 continues (full inventory/graphs). Next: another coherence-drive satellite or other RESEARCH residual.
+* **Evidence:** Live GitHub get_repository_tree / get_file_contents / actions_list. Prior PASS-807. CLAIM_STATUS tokens.
+
 ## 2026-12-06T23:00 EST / ~04:00 UTC — Randomized Portfolio Completion Sweep: quantum_A.I._optimization.py
 * **Selected repository:** beyond-repair/quantum_A.I._optimization.py (random.choice from 90-repo pool, seed 42 for session reproducibility)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; already terminal)
