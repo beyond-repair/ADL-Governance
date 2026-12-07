@@ -1,0 +1,70 @@
+PASS:
+  id: PASS-2026-12-06-806
+  parent_pass: PASS-2026-12-06-805
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 13
+  capabilities_verified: 5
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Formalize observation of coherence-drive as claim-capped RESEARCH index / runnable sketch (Stage-1 freeze, discovery ledger DISC-0001..0017); no mutation of catalogs or claims.
+  reason_selected: Next residual explicitly named in PASS-805 NEXT; highest-value small non-destructive slice continuing capability inventory after topological-pinch and flux-identity.
+
+DISCOVERY:
+  findings:
+    - coherence-drive: RESEARCH / Claim ≤2 (symbolic Stage-1 freeze index); stranger path Claim-0. Runnable sketch only. CLI (coherence-drive / python -m coherence_drive) prints research-index summary + ledger status + locked false claim flags. pytest covers docs-presence, ledger consistency, flags remain false. experimental_validation=false, thrust_validated=false, energy_extraction_validated=false. Discovery ledger indexes satellite findings (failed hypotheses and math locks); does not reopen Stage-1 freeze or raise claims. GitHub description is stale provenance; file-level CLAIM_STATUS governs. Satellites include topological-pinch, informational-flux-identity, ware-constant-phenomenology, m2-renormalization-law, finite-gasket-spectral-derivatives, etc. Tree complete with coherence_drive package, discoveries/, docs/ math closures, CI workflow.
+    - Portfolio total remains 90. Classifications stable. No claim elevation. No new modules.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-06-806.yaml (this)
+    - docs/passes/HEADINGS.md (prepended heading)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Confirmed coherence-drive: Stage-1 frozen research index + discovery ledger of satellite residuals; Claim-0 runnable CLI/tests; explicit non-claims on thrust/energy/experimental validation.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tree/README/CLAIM_STATUS inspection. No local pytest this environment; prior structure confirms docs-presence tests exist.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no catalog mutation; no claim elevation; history preserved; evidence-based only; Stage-1 freeze untouched)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - coherence-drive is terminal RESEARCH Claim ≤2 index for Stage-1 freeze and DISC ledger; runnable sketch only; satellites point to already-observed residuals; no product physics.
+  failures: []
+  decisions:
+    - REUSE existing claim-capped surfaces. No new modules or catalog rewrite. Slice limited to formalization of coherence-drive index.
+
+REMAINING:
+  incomplete:
+    - Full capability inventory and dependency graph for all 90 (GAP-GRAPHS-001).
+    - Deeper audit of remaining residual RESEARCH satellites if prioritized (e.g., finite-gasket-spectral-derivatives, stress-tensor-modification).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue small capability inventory slice on next residual RESEARCH repos (e.g., finite-gasket-spectral-derivatives or stress-tensor-modification) or further observation edges from portfolio; persist without catalog mutation.
+  reason: Progressive closure of residual graphs after this verified formalization of the master index.
+  prerequisites:
+    - Live GitHub access
+    - Evidence for any claimed functions or edges
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live get_repository_tree / get_file_contents on coherence-drive (README, CLAIM_STATUS, tree)
+    - Prior PASS-805 NEXT naming coherence-drive
+    - CLAIM_STATUS.md explicit tokens and feature matrix
