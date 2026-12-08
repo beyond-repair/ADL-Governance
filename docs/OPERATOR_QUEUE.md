@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-07T21:15 EST (Sweep-2026-12-07-coherence-drive — random selection)
+**Last Updated:** 2026-12-07T21:20 EST (Sweep-2026-12-07-ADL-Nexus — progressive residual slice)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -12,6 +12,7 @@
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired. CI green confirmed.
 - finite-gasket-spectral-derivatives: Optional: sync CLAIM_STATUS.md LICENSE note (file present in tree); residue conjecture beyond k=54 remains open (not blocking).
 - coherence-drive: Optional: resolve CI failures on discoveries/2026-10-02-corpus-slice PR branch (indexing more DISC entries) before merge; main remains green and Claim-0 intact.
+- ADL-Nexus: Optional: further adapter live-interop tests when siblings available; current stub mode sufficient under Claim ≤1. CI green confirmed.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -20,4 +21,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: coherence-drive verified live (CI green on main, inventory 90 stable, claim caps preserved, RESEARCH / Claim-0). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: ADL-Nexus verified live (CI green on main, inventory 90 stable, claim caps preserved, RESEARCH / Claim ≤1). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
