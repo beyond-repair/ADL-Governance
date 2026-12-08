@@ -1,3 +1,12 @@
+## 2026-12-07T20:17 EST — Pillars Live Re-Verification Sweep
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (mandatory Phase-3)
+* **Phase:** DISCOVER → VERIFY → CLASSIFY → DOCUMENT → GOVERN (no IMPLEMENT; pillars meet per-repo conditions under claim caps)
+* **Classification:** ACTIVE (pillars retained; claim-capped)
+* **Findings:** Live inventory search total_count=90 stable. CI: forge-aegis recent success (37258127100), sovereign-clean-room main success (46971817268), BlockSwarm success (46801025793), Digital_Double success (46934297024). Releases/tags empty on forge-aegis (consistent). Trees and CLAIM_STATUS.md present. No critical CI failures on main. Dependabot residuals on Digital_Double noted. License TBD on forge-aegis. VSA UNVERIFIED on sovereign. No unsupported claims.
+* **Actions:** Live search_repositories (total 90), actions_list (workflow runs green on pillars), get_file_contents (prior docs). Updated PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, this history. No code changes in targets. No claim elevation. History preserved.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. High Dependabot residual on Digital_Double_virtual_workforce escalated. Other residuals retained. Next slice ready. Stop after governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. Claim tokens preserved.
+
 ## 2026-12-08T01:10 UTC — Randomized Portfolio Completion Sweep: finite-gasket-spectral-derivatives
 * **Selected:** finite-gasket-spectral-derivatives (random from portfolio sample via Python random.choice)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT (no IMPLEMENT; already meets termination conditions under claim cap)
