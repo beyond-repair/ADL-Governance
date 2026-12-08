@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-08-552
+  parent_pass: PASS-2026-12-08-551
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 60+
+  capabilities_verified: 25+
+  gaps_remaining: 9+
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Produce a bounded capability/dependency graph slice for the Coherence Drive research cluster (coherence-drive + key satellites).
+  reason_selected: Explicit next action from PASS-2026-12-08-551; highest-value residual for global model improvement without expanding locked catalog.
+
+DISCOVERY:
+  findings:
+    - Live search confirmed coherence-related repos (total related ~14).
+    - CLAIM_STATUS.md for coherence-drive (RESEARCH ≤2 / Claim-0 path), m2-renormalization-law (Claim 1), informational-flux-identity (Claim 1) inspected.
+    - Cluster is Stage-1 frozen research under claim discipline; no thrust/energy validation.
+    - Inventory remains stable at 90.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/graphs/coherence-cluster-slice-2026-12-08.md
+    - docs/passes/PASS-2026-12-08-552.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+    - docs/PORTFOLIO_STATUS_REPORT.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Bounded Coherence cluster graph slice (observation)
+
+VERIFICATION:
+  tests_run:
+    - Structural: new PASS yaml follows nested schema; id matches filename.
+  code_review: NOT_RUN
+  security: PASS (docs-only)
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, locked graph not expanded, history preserved)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Coherence cluster satellites exist and point to Stage-1 locks under Claim ≤1/2.
+    - Graph slices can be registered in Governance without expanding aegis-repo-graph.
+  failures:
+    - None.
+  decisions:
+    - Continue progressive slices for GAP-GRAPHS-001; next could be SEEM/clean-room family or another cluster.
+
+REMAINING:
+  incomplete:
+    - Full graphs for remaining 80+ repos.
+    - Deep classification under GAP-CLASSIFY-001.
+  blockers:
+    - Operator-gated for any catalog expansion or archive flags.
+  new_gaps:
+    - None.
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Select next high-value cluster (e.g., SEEM/VSA/sovereign-clean-room family) for another bounded graph slice.
+  reason: Continue progressive closure of residual graphs from global understanding.
+  prerequisites:
+    - Live access to selected cluster CLAIM_STATUS and trees.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search_repositories (coherence)
+    - get_file_contents on CLAIM_STATUS.md for cluster members
+    - Prior PASS-551 next action
