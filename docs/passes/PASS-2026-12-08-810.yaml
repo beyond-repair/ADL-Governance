@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-08-810
+  parent_pass: PASS-2026-12-07-809
+
+STATE:
+  global_status: RESEARCH-heavy portfolio under ADL-Governance; progressive residual observation
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: partial (claim-capped tables in selected + governance)
+  capabilities_verified: limited (no new verification this pass)
+  gaps_remaining: 2+ (GAP-GRAPHS-001, GAP-CLASSIFY-001)
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001-residual-continuation
+  description: Confirm live census (90) and continue residual observation of graph-related RESEARCH slice
+  reason_selected: Highest-value bounded next slice per prior NEXT; closes one residual observation without mutation; advances graph capability inventory
+
+DISCOVERY:
+  findings:
+    - Portfolio live total_count=90 (stable from prior)
+    - Latest prior PASS-2026-12-07-809
+    - Recent graph slice exists: docs/graphs/coherence-cluster-slice-2026-12-08.md
+    - Coherence Drive family remains RESEARCH / claim-capped (Stage-1 freeze)
+    - No claim elevation or code mutation this pass
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-08-810.yaml
+    - docs/passes/HEADINGS.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - none (observation only)
+
+VERIFICATION:
+  tests_run:
+    - none (observation pass)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: NOT_APPLICABLE
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Live census stable at 90 repositories
+    - Coherence cluster graph residual observed and documented in prior slice
+    - Claim discipline maintained
+  failures:
+    - none this pass
+  decisions:
+    - Continue residual observation path for GAP-GRAPHS-001
+    - No claim elevation; no code mutation
+
+REMAINING:
+  incomplete:
+    - Full Repository/Capability/Dependency/Authority graphs
+    - Deep classification of all residual RESEARCH
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-GRAPHS-001-residual-next
+  action: Live observe next RESEARCH residual (e.g. another cluster or aegis-repo-graph update)
+  reason: Progressive closure of inventory/graphs; prior residuals continue
+  prerequisites:
+    - This pass record persisted
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - live github___search_repositories total_count=90
+    - live get_file_contents on HEADINGS.md (latest prior 809)
+    - live get_file_contents on coherence-cluster-slice-2026-12-08.md
