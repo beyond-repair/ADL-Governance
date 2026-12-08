@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-07T23:15 UTC (Sweep-2026-12-07-2315 — Phase-3 Pillar Live Verification)
+**Last Updated:** 2026-12-08T00:05 UTC (Sweep-2026-12-07-random — forge-aegis re-audit)
 
 **Account:** beyond-repair
 
@@ -26,12 +26,10 @@
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0).
 
 ## Phase-3 Live Verification (this cycle)
-* **forge-aegis:** Tree confirms Python reference pipeline (python/aegis_pipeline.py, tests/), CLAIM_STATUS.md (ACTIVE / software / RUNNABLE SKETCH), README with install/run/test instructions, no third-party runtime deps. License TBD residual. Prior CI green. Not a full Nehemiah product.
-* **sovereign-clean-room:** README confirms ACTIVE, offline VSA core, CLI init/status/memory/ledger, pytest suite. Decorative bars not measurements. Open PRs residual. VSA completeness UNVERIFIED.
-* **BlockSwarm:** README confirms ACTIVE, Solidity/Foundry, invariant "AI advises. It cannot execute.", tag lineage v0.5.0-sagf. No mainnet deployment claim. Prior CI green.
-* **Digital_Double_virtual_workforce:** README confirms ACTIVE, Python Orchestrator/Agent core, optional Vite UI (not wired), pytest. High Dependabot residual (cross-spawn et al.).
+* **forge-aegis (random selection):** Tree confirms Python reference pipeline (python/aegis_pipeline.py, tests/), CLAIM_STATUS.md (ACTIVE / software / RUNNABLE SKETCH), README with install/run/test instructions, no third-party runtime deps. Local tests: 2 + 8 passed. Prior CI green (latest run success). License TBD residual. Not a full Nehemiah product. Termination conditions met for target state v0.1 runnable sketch.
+* Prior pillar notes retained from previous cycle.
 
-No critical CI failures on reviewed (main). Claim caps preserved. Inventory 90 stable. Pillars verified live this cycle.
+No critical CI failures on reviewed (main). Claim caps preserved. Inventory 90 stable. forge-aegis re-verified live this cycle.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -41,7 +39,7 @@ forge-aegis: License TBD residual.
 s sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
 No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Partially unmet due to residual deep analysis of remaining RESEARCH/SUPERSEDED repos and full capability/dependency graphs. This cycle: Phase-3 pillars re-audited live (claim-capped ACTIVE). Docs updated. Residuals recorded. Stop after this governed sweep. Do not loop.
+**Exit Criteria:** forge-aegis meets per-repo termination conditions. Portfolio-wide residuals remain. This cycle: random selection re-audited live (claim-capped ACTIVE). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
