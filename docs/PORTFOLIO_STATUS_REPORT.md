@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-07T21:20 EST (Sweep-2026-12-07-ADL-Nexus — progressive residual slice)
+**Last Updated:** 2026-12-08T09:01 EST (Sweep-2026-12-08-quantum_A.I._optimization.py — randomized residual slice)
 
 **Account:** beyond-repair
 
@@ -9,7 +9,7 @@
 **Governing Source:** ADL-Governance
 
 ## Inventory Summary
-* Total: 90 (confirmed via live GitHub search on 2026-12-07; stable)
+* Total: 90 (confirmed via live GitHub search on 2026-12-08; stable)
 * GitHub archived flag: only CFT-v3.0
 * All others non-archived
 * Classifications from prior registry retained; no unsupported elevations
@@ -19,14 +19,14 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). This cycle: ADL-Nexus confirmed RESEARCH / Claim ≤1 local-first platform (v0.3.2; CI green; adapters stub-only; no production autonomy).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained).
 
 **SUPERSEDED:** Historical variants (clear successors retained).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). This cycle: quantum_A.I._optimization.py confirmed ARCHIVED / Claim 0 (historical Qiskit sketch; CI green on main; no quantum advantage).
 
 ## Phase-3 Live Verification (this cycle)
-* **ADL-Nexus:** Tree verified (SHA 07fa7079). README.md (RESEARCH / Claim ≤1; explicit non-claims for thrust/AGI/production). CLAIM_STATUS.md (RESEARCH, ≤1, local ceiling 2 not evidence). GOVERNANCE.md present. CI workflow + latest main run success (47968268398 on 07fa7079). Tests present (pytest). Core CLI + pathways present (stdlib only). Adapters stub. No claim elevation. Recent pushes are PASS documentation only.
+* **quantum_A.I._optimization.py:** Tree verified (SHA 6e5e1070). README.md (ARCHIVED / Claim 0; explicit non-claims for profit/quantum advantage). CLAIM_STATUS.md (Claim 0). CLASSIFICATION.md (ARCHIVED). CI workflow python-package.yml (3.10/3.11 matrix); latest main run success (36943905023 on 6e5e1070). Tests present (pytest). Modernized demo: SamplingVQE + NumPy + EstimatorQNN. No claim elevation. Target state achieved under claim discipline.
 * Inventory confirmed 90. No critical CI failures on reviewed (main).
 
 Claim caps preserved. No elevation. Prior residual notes retained.
@@ -40,7 +40,7 @@ sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
 coherence-drive: PR branch discoveries/2026-10-02-corpus-slice has failing CI (indexing more DISC); main green. Optional future merge after CI fix.
 No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** ADL-Nexus meets per-repo termination conditions under claim discipline (CI green on main, docs present, no unsupported claims, classification RESEARCH / Claim ≤1). Portfolio-wide residuals remain. This cycle: progressive residual verified live. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+**Exit Criteria:** quantum_A.I._optimization.py meets per-repo termination conditions under claim discipline (CI green on main, docs present, no unsupported claims, classification ARCHIVED / Claim 0). Portfolio-wide residuals remain. This cycle: progressive residual verified live. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
