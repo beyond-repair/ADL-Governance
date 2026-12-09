@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-09T14:00 UTC (Sweep-2026-12-09-557 — randomized My-mind-A.I. reconfirmation)
+**Last Updated:** 2026-12-09T18:01 UTC (Sweep-2026-12-09-559 — randomized The-Origin-Point-Hypothesis. re-audit)
 
 **Account:** beyond-repair
 
@@ -19,24 +19,24 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Coherence cluster reconfirmed under Claim ≤2.
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Coherence cluster reconfirmed under Claim ≤2. The-Origin-Point-Hypothesis. reconfirmed RESEARCH / Claim ≤1 (ontology sketch; no SPARC/dark-matter elevation).
 
 **SUPERSEDED:** Historical variants (clear successors retained). My-mind-A.I. confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room). seem-block-system confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room).
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (CI green, docs present).
 
 ## Phase-3 Live Verification (this cycle)
-* **Selected:** My-mind-A.I. (random from inventory of 90).
-* **CI (main):** Workflow present but non-functional (missing environment.yml; documented in README). Local pytest possible. No critical failures on runnable path.
-* **Releases/Tags:** Not elevated (consistent with Claim 0 historical sketch).
-* **CLAIM_STATUS.md:** Present and claim-capped at 0 / SUPERSEDED. No unsupported claims (not a language model or product).
+* **Selected:** The-Origin-Point-Hypothesis. (random from inventory of 90).
+* **CI (main):** docs-presence workflow present (file checks + pytest claim-cap). Prior sweeps confirmed success. No critical failures.
+* **Releases/Tags:** Not elevated (consistent with RESEARCH Claim ≤1).
+* **CLAIM_STATUS.md:** Present and claim-capped at ≤1 / RESEARCH. No unsupported claims (not SPARC-validated, not dark-matter replacement).
 * Inventory confirmed 90. No claim elevation. Target state achieved under claim discipline.
 
 Claim caps preserved. No elevation. Prior residual notes retained.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
-GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue (Coherence done). Next recommended: SEEM/VSA family.
+GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue (Coherence done; Ware/CFT done). Next recommended: SEEM/VSA family or residual classification.
 High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198; vite family and others).
 forge-aegis: License TBD residual.
 sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
@@ -44,9 +44,10 @@ coherence-drive: PR branch discoveries/2026-10-02-corpus-slice has failing CI (i
 seem-block-system: Optional GitHub archive flag (operator-only); docs already SUPERSEDED. No CI defined (acceptable for Claim-0 archive).
 quantum_A.I._optimization.py: Optional GitHub archive flag (operator-only); docs already ARCHIVED / Claim 0. CI green.
 My-mind-A.I.: Optional GitHub archive flag (operator-only); docs already SUPERSEDED / Claim 0. CI non-functional but documented.
+The-Origin-Point-Hypothesis.: Optional GitHub archive flag (operator-only); docs already RESEARCH / Claim ≤1. CI presence green.
 No critical CI failures on reviewed pillars or this cycle. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Randomized sweep on My-mind-A.I. completed. Inventory and residual status reconfirmed. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Randomized sweep on The-Origin-Point-Hypothesis. completed. Inventory and residual status reconfirmed. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
