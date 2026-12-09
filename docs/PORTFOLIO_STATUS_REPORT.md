@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-09T18:01 UTC (Sweep-2026-12-09-559 — randomized The-Origin-Point-Hypothesis. re-audit)
+**Last Updated:** 2026-12-09T21:00 UTC (Sweep-2026-12-09-560 — randomized Code_Generation_AI_Program re-audit)
 
 **Account:** beyond-repair
 
@@ -23,13 +23,13 @@
 
 **SUPERSEDED:** Historical variants (clear successors retained). My-mind-A.I. confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room). seem-block-system confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (CI green, docs present).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (CI green, docs present). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator).
 
 ## Phase-3 Live Verification (this cycle)
-* **Selected:** The-Origin-Point-Hypothesis. (random from inventory of 90).
-* **CI (main):** docs-presence workflow present (file checks + pytest claim-cap). Prior sweeps confirmed success. No critical failures.
-* **Releases/Tags:** Not elevated (consistent with RESEARCH Claim ≤1).
-* **CLAIM_STATUS.md:** Present and claim-capped at ≤1 / RESEARCH. No unsupported claims (not SPARC-validated, not dark-matter replacement).
+* **Selected:** Code_Generation_AI_Program (random from inventory of 90).
+* **CI (main):** inventory workflow present (pytest inventory gate). Prior sweeps confirmed success. No critical failures. Inventory-only, not generator proof.
+* **Releases/Tags:** Not elevated (consistent with ARCHIVED Claim 0).
+* **CLAIM_STATUS.md:** Present and claim-capped at 0 / ARCHIVED recommended. No unsupported claims (explicitly not claiming code generation, profit, product, deployment).
 * Inventory confirmed 90. No claim elevation. Target state achieved under claim discipline.
 
 Claim caps preserved. No elevation. Prior residual notes retained.
@@ -45,9 +45,10 @@ seem-block-system: Optional GitHub archive flag (operator-only); docs already SU
 quantum_A.I._optimization.py: Optional GitHub archive flag (operator-only); docs already ARCHIVED / Claim 0. CI green.
 My-mind-A.I.: Optional GitHub archive flag (operator-only); docs already SUPERSEDED / Claim 0. CI non-functional but documented.
 The-Origin-Point-Hypothesis.: Optional GitHub archive flag (operator-only); docs already RESEARCH / Claim ≤1. CI presence green.
+Code_Generation_AI_Program: Optional GitHub archive flag (operator-only); docs already ARCHIVED (recommended) / Claim 0. Inventory CI present. No generator.
 No critical CI failures on reviewed pillars or this cycle. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Randomized sweep on The-Origin-Point-Hypothesis. completed. Inventory and residual status reconfirmed. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Randomized sweep on Code_Generation_AI_Program completed. Inventory and residual status reconfirmed. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
