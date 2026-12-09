@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-09T18:01 UTC (PASS-2026-12-09-559 — randomized The-Origin-Point-Hypothesis. re-audit)
+**Last Updated:** 2026-12-09T21:00 UTC (PASS-2026-12-09-560 — randomized Code_Generation_AI_Program re-audit)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -17,6 +17,7 @@
 - seem-block-system: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify SUPERSEDED / Claim 0 with successor sovereign-clean-room. No test CI defined (acceptable for archive sketch). Tests present (geometry/isolation).
 - My-mind-A.I.: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify SUPERSEDED / Claim 0 with successor sovereign-clean-room. CI workflow non-functional but documented (missing environment.yml). Tests present (test_main.py).
 - The-Origin-Point-Hypothesis.: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify RESEARCH / Claim ≤1. CI docs-presence present and claim-capped. No physics elevation.
+- Code_Generation_AI_Program: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify ARCHIVED (recommended) / Claim 0. Inventory CI present (pytest). No generator module. Empty archive-queue.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -25,4 +26,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: randomized re-audit of The-Origin-Point-Hypothesis. completed (observation only; claim caps intact). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: randomized re-audit of Code_Generation_AI_Program completed (observation only; claim caps intact). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
