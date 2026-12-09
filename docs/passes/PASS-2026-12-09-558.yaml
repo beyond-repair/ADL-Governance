@@ -33,7 +33,7 @@ CHANGES:
     - docs/SWEEP_HISTORY.md
     - docs/OPERATOR_QUEUE.md
   commits:
-    - pending-push
+    - 50ccd97f8329cac51f91f72956560b0d4727dbdd
   capabilities_added_or_changed:
     - Graph slice registration for Ware/CFT research cluster
 
@@ -73,7 +73,7 @@ NEXT:
     - none
 
 PROVENANCE:
-  state_commit: pending
+  state_commit: 50ccd97f8329cac51f91f72956560b0d4727dbdd
   evidence:
     - Live GitHub search_repositories and get_file_contents on CLAIM_STATUS.md for cluster members
     - Created docs/graphs/ware-cft-cluster-slice-2026-12-09.md
