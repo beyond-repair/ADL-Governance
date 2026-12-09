@@ -1,0 +1,79 @@
+PASS:
+  id: PASS-2026-12-09-558
+  parent_pass: PASS-2026-12-09-556
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: progressive
+  capabilities_verified: claim_capped
+  gaps_remaining: multiple (graphs residual, classify residual)
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Bounded graph slice for Ware Constant phenomenology / CFT synthesis cluster
+  reason_selected: Highest-value next progressive slice after SEEM/VSA and Coherence clusters; observation only, preserves claim discipline and residual classification
+
+DISCOVERY:
+  findings:
+    - ware-constant-phenomenology RESEARCH claim 1-2 (phenomenological; experimental_validation false)
+    - CFTv3.3-IQG-Unified-Framework RESEARCH ≤2 (synthesis ledger; no experimental confirmation)
+    - CFT-v3.1 SUPERSEDED claim 0 with successor CFTv3.3
+    - ADL-Mathematical-Proofs RESEARCH ≤1 (formalizations only; no product)
+    - No claim elevation or physics validation verified in this slice
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/graphs/ware-cft-cluster-slice-2026-12-09.md
+    - docs/passes/PASS-2026-12-09-558.yaml
+    - docs/passes/HEADINGS.md
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+  commits:
+    - pending-push
+  capabilities_added_or_changed:
+    - Graph slice registration for Ware/CFT research cluster
+
+VERIFICATION:
+  tests_run:
+    - not applicable (docs/observation only)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (claim caps preserved; no fabrication)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ware/CFT cluster remains RESEARCH under claim ≤2 with explicit non-claims for thrust/energy
+    - CFT-v3.1 correctly SUPERSEDED by v3.3 framework
+    - Mathematical proofs repo is formalization support only
+  failures:
+    - none
+  decisions:
+    - Observation-only slice; no implementation changes
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency graph residual
+    - Systematic deep classification of residual RESEARCH/SUPERSEDED
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue progressive graph slices (e.g., next cluster such as trading/bots or residual classification)
+  reason: Graphs residual remains highest progressive value under claim discipline
+  prerequisites:
+    - none
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - Live GitHub search_repositories and get_file_contents on CLAIM_STATUS.md for cluster members
+    - Created docs/graphs/ware-cft-cluster-slice-2026-12-09.md
