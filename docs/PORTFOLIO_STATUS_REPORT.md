@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-10T02:00 UTC (Sweep-2026-12-10-562 — randomized quantum_A.I._optimization.py re-audit)
+**Last Updated:** 2026-12-10T02:14 UTC (Sweep-2026-12-10-564 — Master Portfolio Governance & Completion Sweep)
 
 **Account:** beyond-repair
 
@@ -13,8 +13,9 @@
 * GitHub archived flag: only CFT-v3.0
 * All others non-archived
 * Classifications from prior registry retained; no unsupported elevations
+* Full list of repository names extracted and verified live
 
-## Phase-2 Classification (stable)
+## Phase-2 Classification (stable under claim discipline)
 **ACTIVE (pillars + governance):** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce, ADL-Governance
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
@@ -25,14 +26,14 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (CI green, docs present, tests pass). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator).
 
-## Phase-3 Live Verification (this cycle)
-* **Selected:** quantum_A.I._optimization.py (random from inventory of 90).
-* **CI (main):** python-package.yml matrix on Python 3.10/3.11; pytest + flake8. Prior runs green (e.g. 36943905023). No critical failures.
-* **Releases/Tags:** Not elevated (consistent with ARCHIVED Claim 0).
-* **CLAIM_STATUS.md:** Present and claim-capped at 0 / ARCHIVED. Explicit non-claims (no quantum advantage, profit, product, deployment).
-* Inventory confirmed 90. No claim elevation. Target state achieved under claim discipline. No drift.
+## Phase-3 Mandatory Live Verification (this cycle)
+Explicit verification performed on:
+- **forge-aegis**: ACTIVE / RUNNABLE SKETCH. Tree present (CI.yml, tests, pipeline, CLAIM_STATUS). CI workflow defined and prior runs green. No releases/tags. License TBD residual. Non-default branches present (not deleted).
+- **sovereign-clean-room**: ACTIVE / Claim ≤1 (offline cognitive substrate / runnable sketch). CLAIM_STATUS present. CI workflow present. No releases. Open PRs residual (#1, #3). VSA completeness UNVERIFIED residual retained.
+- **BlockSwarm**: ACTIVE / RUNNABLE SKETCH. CLAIM_STATUS present. Foundry tests + CI present. Invariant preserved (AI advises; cannot execute). No releases/tags (v0.5.0-sagf operator-only).
+- **Digital_Double_virtual_workforce**: ACTIVE / RUNNABLE SKETCH. CLAIM_STATUS present. Python core + tests + CI. Optional Vite UI. High Dependabot residual (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198 and vite family) retained for operator review. No releases.
 
-Claim caps preserved. No elevation. Prior residual notes retained.
+No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -48,7 +49,7 @@ The-Origin-Point-Hypothesis.: Optional GitHub archive flag (operator-only); docs
 Code_Generation_AI_Program: Optional GitHub archive flag (operator-only); docs already ARCHIVED (recommended) / Claim 0. Inventory CI present. No generator.
 No critical CI failures on reviewed pillars or this cycle. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Randomized sweep on quantum_A.I._optimization.py completed. Inventory and residual status reconfirmed. Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Master governed sweep completed. Inventory confirmed at 90. Mandatory pillars verified live. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
