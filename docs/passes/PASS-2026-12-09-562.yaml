@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-12-09-562
+  parent_pass: PASS-2026-12-09-561
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: progressive
+  capabilities_verified: claim_capped
+  gaps_remaining: multiple (graphs residual, classify residual)
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Bounded graph slice for ADL-Nexus core / autonomous engineering platform cluster
+  reason_selected: Highest-value next progressive slice after Digital Double, Ware/CFT, SEEM/VSA, and Coherence; observation only, preserves claim discipline and residual classification
+
+DISCOVERY:
+  findings:
+    - ADL-Nexus RESEARCH claim ≤1 published (local ceiling 2); layered core with CLI, pathways, integrity anchors VERIFIED locally; live adapters, full autonomy, RealityOS, Digital Double runtime UNSUPPORTED
+    - ADL-Governance ACTIVE claim ≤0 governing constitution
+    - atomicdreamlabs1.1 RESEARCH software sketch for experimental web office (not the kernel)
+    - No claim elevation or production autonomous/economic claims verified in this slice
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/graphs/nexus-autonomous-engineering-cluster-slice-2026-12-09.md
+    - docs/passes/PASS-2026-12-09-562.yaml
+    - docs/passes/HEADINGS.md
+  commits:
+    - pending
+  capabilities_added_or_changed:
+    - Graph slice registration for ADL-Nexus / autonomous engineering core cluster
+
+VERIFICATION:
+  tests_run:
+    - not applicable (docs/observation only)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (claim caps preserved; no fabrication)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ADL-Nexus remains the public canonical RESEARCH core under published claim ≤1
+    - Live interop with sunder/clean-room and full workforce remain UNSUPPORTED
+    - Governance constitution stays separate and claim ≤0
+  failures:
+    - none
+  decisions:
+    - Observation-only slice; no implementation changes
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency graph residual
+    - Systematic deep classification of residual RESEARCH/SUPERSEDED
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Continue progressive graph slices (e.g., next cluster such as research physics residual or classification deep-dive) or residual classification
+  reason: Graphs residual remains highest progressive value under claim discipline
+  prerequisites:
+    - none
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - Live GitHub get_file_contents on ADL-Nexus CLAIM_STATUS.md and README.md
+    - Created docs/graphs/nexus-autonomous-engineering-cluster-slice-2026-12-09.md
