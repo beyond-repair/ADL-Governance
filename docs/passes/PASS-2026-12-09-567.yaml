@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-12-09-567
+  parent_pass: PASS-2026-12-09-566
+
+STATE:
+  global_status: RESEARCH-heavy with progressive residual closure under claim discipline
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: progressive (graph slices accumulating)
+  capabilities_verified: claim-capped only
+  gaps_remaining: 2
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001-slice-game-prototypes
+  description: Observation-only graph slice for game prototypes cluster (Project-Cold-Boot, blacksite, mend, mendthegame)
+  reason_selected: Next residual after OS-family slice; continues progressive closure of GAP-GRAPHS-001 under observation-only discipline without code change or claim elevation
+
+DISCOVERY:
+  findings:
+    - Live inventory stable at 90 repositories
+    - Project-Cold-Boot: RESEARCH / Claim-0 runnable Godot sketch with SCAN/SNAP/SUNDER, structural tests + smoke present
+    - mend: RESEARCH browser RPG export, local playable, not published; lineage to private mendthegame
+    - blacksite: private RESEARCH roguelite sketch
+    - No commercial shipping, multiplayer, or production game claims evidenced
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/graphs/game-prototypes-cluster-slice-2026-12-09.md
+    - docs/passes/PASS-2026-12-09-567.yaml
+  commits:
+    - 2627b77369d11b553d8475fc79c040c0284fa8d2
+  capabilities_added_or_changed:
+    - Graph slice for game prototypes cluster (observation)
+
+VERIFICATION:
+  tests_run:
+    - none (docs only)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Game prototypes remain independent RESEARCH sketches under claim ≤0-1
+    - Project-Cold-Boot has local verification surface; others primarily docs/export
+  failures:
+    - none
+  decisions:
+    - Continue progressive graph slices for residual clusters
+    - No claim elevation or promotion for game sketches
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs
+    - Residual classification of remaining RESEARCH/SUPERSEDED
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-GRAPHS-001-next-slice
+  action: Select and document next residual cluster graph slice (e.g., remaining trading bots or physics/theory satellites)
+  reason: Continue progressive closure of GAP-GRAPHS-001 under observation-only discipline
+  prerequisites:
+    - Live GitHub access
+
+PROVENANCE:
+  state_commit: 2627b77369d11b553d8475fc79c040c0284fa8d2
+  evidence:
+    - GitHub tree and README for Project-Cold-Boot and mend
+    - Search results for related game repos
+    - Commit 2627b77 for graph slice
