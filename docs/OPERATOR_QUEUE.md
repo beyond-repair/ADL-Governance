@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-10T15:00 UTC (Sweep-2026-12-10-571 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-10T15:12 UTC (PASS-2026-12-10-572 — Principal Agent Discovery)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select one residual (e.g. ware-constant-phenomenology).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue (Coherence; SEEM/VSA/clean-room; Ware/CFT; Digital Double / workforce / trading; Nexus; OS-family). Recommended next: residual classification or next graph slice.
 - High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198, high) and related vite / minimatch family. Operator review recommended; non-critical for CI green status.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
@@ -28,4 +28,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: randomly selected quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 under claim discipline. Claim caps intact. Residuals recorded. Stop after governed pass. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (PASS-2026-12-10-572): principal agent discovery confirmed 90 repositories, key governance/nexus/aegis states, and residual classification as next highest-value slice. Claim caps intact. Residuals recorded. Stop after governed pass. Do not loop.
