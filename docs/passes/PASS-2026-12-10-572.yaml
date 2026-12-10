@@ -1,0 +1,67 @@
+PASS:
+  id: PASS-2026-12-10-572
+  parent_pass: Sweep-2026-12-10-571 (inferred from OPERATOR_QUEUE)
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_GOVERNANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 15
+  capabilities_verified: 3
+  gaps_remaining: 12
+OBJECTIVE:
+  id: DISCOVER-ECOSYSTEM-572
+  description: Reconstruct current GitHub ecosystem state from authenticated user beyond-repair. Confirm repository count, key governance and nexus repositories, and select next bounded classification slice.
+  reason_selected: Initial principal agent pass per ADL-BASILISK directive. Highest-value is accurate discovery before any mutation. Queue indicated 90 repos and residual classification gaps.
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair (id 132061760). Public repos reported 85, search returned total_count 90 (incomplete_results false).
+    - Key repos: ADL-Governance (ACTIVE, claim ≤0, governing constitution), ADL-Nexus (RESEARCH, v0.3.2, layers 0-8 present, claim ≤1), aegis-repo-graph (RESEARCH, claim ≤1, catalog snapshot 2026-09-04 of 72+1 artifacts), SEEM-2.0 (SUPERSEDED to sovereign-clean-room).
+    - OPERATOR_QUEUE.md last updated 2026-12-10T15:00 UTC with Sweep-2026-12-10-571. Residual gaps: GAP-CLASSIFY-001, GAP-GRAPHS-001, Dependabot residuals, optional archive flags.
+    - No destructive actions pending. Claim discipline intact across inspected repos.
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-10-572.yaml (new)
+    - docs/OPERATOR_QUEUE.md (updated last-updated and residual note)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Persistent pass record for principal agent discovery cycle.
+VERIFICATION:
+  tests_run:
+    - None (docs-only pass). Schema follows existing PASS-*.yaml pattern.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, no product code change, history preserved)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem has ~90 public repositories under beyond-repair.
+    - ADL-Governance is the active governing source.
+    - ADL-Nexus and aegis-repo-graph are RESEARCH with claim caps ≤1.
+  failures:
+    - Full capability and dependency graphs remain incomplete (GAP-GRAPHS-001).
+  decisions:
+    - Prefer residual classification over new product features. Do not elevate claims. Do not archive without operator action.
+REMAINING:
+  incomplete:
+    - Deep classification of residual RESEARCH/SUPERSEDED repositories.
+    - Full capability inventory and dependency graph for all 90.
+  blockers:
+    - None for next classification slice.
+  new_gaps:
+    - Exact mapping of search total_count 90 vs public_repos 85 (possible private or search lag; not investigated).
+NEXT:
+  objective_id: CLASSIFY-RESIDUAL-573
+  action: Select one residual RESEARCH repository from OPERATOR_QUEUE (e.g. ware-constant-phenomenology or informational-flux-identity), audit its CLAIM_STATUS and implementation vs claim, update classification docs if drift found, persist pass.
+  reason: Highest-value bounded gap per current queue; closes uncertainty without risking product claims.
+  prerequisites:
+    - Read latest OPERATOR_QUEUE and SWEEP_HISTORY.
+PROVENANCE:
+  state_commit: (this commit SHA)
+  evidence:
+    - github___search_repositories total_count: 90
+    - OPERATOR_QUEUE.md content as of discovery
+    - Key repo READMEs and CLAIM_STATUS.md contents
