@@ -1,10 +1,10 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-10T03:00 UTC (Sweep-2026-12-10-565 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-10T03:07 UTC (Pass PASS-2026-12-09-566 — OS-family cluster graph slice)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
-- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue (Coherence cluster; SEEM/VSA/clean-room family; Ware/CFT synthesis cluster; Digital Double / workforce / trading bots cluster). Recommended next: residual classification or next graph slice.
+- GAP-GRAPHS-001: Full capability inventory and dependency graph for all 90 remains residual. Progressive slices continue (Coherence; SEEM/VSA/clean-room; Ware/CFT; Digital Double / workforce / trading; Nexus; **OS-family**). Recommended next: residual classification or next graph slice.
 - High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198, high) and related vite / minimatch family. Operator review recommended; non-critical for CI green status.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
 - forge-aegis: Optional: resolve License TBD residual. (re-confirmed prior; CI green on main, termination conditions otherwise met)
@@ -26,4 +26,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle: Randomized selection of quantum_A.I._optimization.py — reconfirmed ARCHIVED / Claim 0, termination conditions met (observation only; claim caps intact). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle: OS-family cluster graph slice (LegionOS et al.) added under observation-only. Claim caps intact. Residuals recorded. Stop after governed pass. Do not loop.
