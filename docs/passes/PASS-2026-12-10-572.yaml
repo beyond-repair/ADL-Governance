@@ -25,7 +25,8 @@ CHANGES:
     - docs/passes/PASS-2026-12-10-572.yaml (new)
     - docs/OPERATOR_QUEUE.md (updated last-updated and residual note)
   commits:
-    - (this commit)
+    - 25c97e77a72be7c543d5788c9e9ab15a4498ac48 (PASS file)
+    - b3e3e9f50c0709e8c34e53667868f69d0d4406bd (OPERATOR_QUEUE)
   capabilities_added_or_changed:
     - Persistent pass record for principal agent discovery cycle.
 VERIFICATION:
@@ -60,7 +61,7 @@ NEXT:
   prerequisites:
     - Read latest OPERATOR_QUEUE and SWEEP_HISTORY.
 PROVENANCE:
-  state_commit: (this commit SHA)
+  state_commit: b3e3e9f50c0709e8c34e53667868f69d0d4406bd
   evidence:
     - github___search_repositories total_count: 90
     - OPERATOR_QUEUE.md content as of discovery
