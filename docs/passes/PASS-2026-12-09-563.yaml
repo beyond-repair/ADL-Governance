@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-09-563
+  parent_pass: PASS-2026-12-08-551
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 90
+  repositories_changed: 1
+  capabilities_known: 65+
+  capabilities_verified: 30+
+  gaps_remaining: 8+
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Reconstruct current state from live GitHub and recent passes; confirm progressive capability/dependency graph slices for major clusters including SEEM/VSA/clean-room family; select next residual slice.
+  reason_selected: Continuation from previous reconstruction; graph residual remains highest-value for global understanding to inform local work.
+
+DISCOVERY:
+  findings:
+    - Live inventory stable at 90 repositories (user:beyond-repair).
+    - Recent passes (e.g. 551, 561) and SWEEP_HISTORY show progressive slices: coherence, digital-double/workforce, nexus, seem-vsa-cleanroom, ware-cft.
+    - docs/graphs/ contains bounded slices for those clusters.
+    - sovereign-clean-room remains ACTIVE VSA core with open PRs #1 (security pin) and #3 (governance tagging); CI green on main; claim-capped.
+    - sunder RESEARCH SCAN/SNAP/SUNDER; seem-sunder-bridge and adapter are contract-only, no runtime interop.
+    - Residuals: GAP-CLASSIFY-001, GAP-GRAPHS-001 (full graphs), high Dependabot on Digital_Double_virtual_workforce, operator-gated items.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-09-563.yaml
+    - docs/SWEEP_HISTORY.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Ecosystem reconstruction and graph residual confirmation (governance)
+
+VERIFICATION:
+  tests_run:
+    - Structural: new PASS yaml follows nested schema.
+  code_review: NOT_RUN
+  security: PASS (docs-only)
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, history preserved, claim-capped)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Progressive graph slices exist for SEEM/VSA/clean-room, Nexus, Digital Double, Ware/CFT, Coherence clusters.
+    - Inventory stable; claim discipline intact.
+  failures:
+    - None in this pass.
+  decisions:
+    - Continue progressive slices or residual classification; no expansion of locked aegis-repo-graph without operator approval.
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs for all 90.
+    - Deep classification of residual RESEARCH/SUPERSEDED.
+  blockers:
+    - Operator-gated for graph lock, archive flags, PR merges, Dependabot.
+  new_gaps:
+    - None.
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Select next un-sliced or residual cluster (e.g., mathematical proofs / Ware Constant satellites or BlockSwarm extensions) and produce bounded capability/dependency graph slice.
+  reason: Graphs residual enables better selection of local work from global model.
+  prerequisites:
+    - Live tree and CLAIM_STATUS access for selected cluster.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live github search total_count=90
+    - Existing docs/graphs/ slices
+    - SWEEP_HISTORY.md recent entries
+    - sovereign-clean-room open PRs and tree
