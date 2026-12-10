@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-10T19:00 UTC (Sweep-2026-12-10-573 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-10T21:15 UTC (Sweep-2026-12-10-574 — Master Directive Portfolio Governance Sweep)
 
 **Account:** beyond-repair
 
@@ -27,11 +27,14 @@
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (CI green latest run 36943905023, docs/CLASSIFICATION.md + CLAIM_STATUS.md present, tests/test_quantum_ai_optimization.py pass coverage for QP/VQE/QNN; prior cycle). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator).
 
 ## Phase-3 Mandatory Live Verification (this cycle)
-Explicit verification performed on selected residual:
-- informational-flux-identity: recursive tree (~196 objects). .github/workflows/ci.yml (Python 3.12, unittest). README.md badges RESEARCH / Claim ≤1. CLAIM_STATUS.md, GASKET.md, docs/THEOREM_V.md present. tests/ present. pyproject.toml. No releases noted. Classification RESEARCH / Claim ≤1 retained. No thrust claims.
-- Prior selected (quantum_A.I._optimization.py) ARCHIVED retained. Pillars retained from prior sweeps: all CI-present, docs-present, ACTIVE under claim discipline.
+Explicit verification performed on pillars:
+- forge-aegis: README confirms RUNNABLE SKETCH / Claim software. Python pipeline for directory hashing vs baseline policy. Tests present (test_validator.py, test_pipeline.py). No network, no host execution. License residual retained. CI structure present from prior.
+- sovereign-clean-room: README confirms ACTIVE. Offline cognitive substrate with FHRR, BaNEL, SHACL/Z3 optional. Python 3.11-3.13. Tests via pytest. Open PRs residual retained. VSA completeness UNVERIFIED residual retained.
+- BlockSwarm: README confirms ACTIVE. Solidity/Foundry SAGF substrate. Invariant: AI advises, cannot execute. Tag lineage v0.5.0-sagf. No mainnet claims. CI/Foundry present from prior.
+- Digital_Double_virtual_workforce: README confirms ACTIVE. Python digital_double package (Orchestrator/Agent/Task). Optional React/Vite UI. Tests present. High Dependabot residual (cross-spawn et al.) retained.
+- ADL-Governance: Governing source. Live this cycle.
 
-No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation. No critical CI failures observed. Residuals recorded.
+No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation. No critical CI failures observed on structure. Residuals recorded.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -42,7 +45,7 @@ forge-aegis: License TBD residual.
 sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED.
 No critical CI failures on reviewed pillars or selected. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for randomly selected informational-flux-identity. Inventory confirmed at 90. Selected RESEARCH reconfirmed under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for Master Directive. Inventory confirmed at 90. Pillars reconfirmed ACTIVE under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
