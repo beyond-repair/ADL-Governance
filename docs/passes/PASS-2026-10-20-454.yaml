@@ -62,7 +62,7 @@ REMAINING:
 
 NEXT:
   objective_id: GAP-DDVW-AUDIT-001
-  action: Perform bounded DISCOVER/AUDIT on beyond-repair/Digital_Double_virtual_workforce: inspect core package, tests, CI workflow, open issues, and claim status; produce findings for potential small verified improvement.
+  action: "Perform bounded DISCOVER/AUDIT on beyond-repair/Digital_Double_virtual_workforce: inspect core package, tests, CI workflow, open issues, and claim status; produce findings for potential small verified improvement."
   reason: Highest-value next slice per priority queue and progressive closure of ACTIVE capabilities.
   prerequisites:
     - None.
