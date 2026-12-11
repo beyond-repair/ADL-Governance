@@ -1,0 +1,73 @@
+PASS:
+  id: PASS-2026-12-11-593
+  parent_pass: Sweep-2026-12-11-592
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_WITH_RESIDUALS
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 15
+  capabilities_verified: 8
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-DISCOVERY-RECON-001
+  description: Reconstruct current GitHub ecosystem state from live tools and persistent pass/sweep history for Basilisk continuation.
+  reason_selected: First pass in new agent session; highest-value is accurate reconstruction before selecting next build slice.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repos.
+    - Central governance in ADL-Governance (latest sweeps to 592) and ADL-Nexus (pass YAMLs).
+    - AEGIS ecosystem: AEGIS-Project-Nehemiah-, forge-aegis (runnable v0.1 pipeline), aegis-repo-graph (FLS-aligned graph with observed catalogs).
+    - Residual gaps: GAP-CLASSIFY-001 (ongoing classification), GAP-GRAPHS-001 (graph updates), high Dependabot on some.
+    - No fabrication; all from live get_me, search_repositories, get_repository_tree, get_file_contents.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-11-593.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Discovery reconstruction recorded
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub tool calls succeeded (no errors)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no destructive)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Inventory size 91 confirmed.
+    - forge-aegis is ACTIVE software claim with tests (2+8 passed per README).
+    - aegis-repo-graph has CI, CLAIM_STATUS, observed graphs up to 2026-12-06.
+  failures:
+    - None in this pass
+  decisions:
+    - Persist this reconstruction as base for next slices. Prefer residual classification or graph update next.
+
+REMAINING:
+  incomplete:
+    - Full capability graph not yet serialized in this pass.
+  blockers:
+    - None
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select one remaining residual repository (via random or priority), live-audit tree/CI/CLAIM_STATUS, classify, update SWEEP_HISTORY and PORTFOLIO if needed.
+  reason: Highest-value ongoing residual from prior sweeps; closes classification uncertainty.
+  prerequisites:
+    - Live GitHub access
+
+PROVENANCE:
+  state_commit: this
+  evidence:
+    - Tool results from get_me, search_repositories (total 91), tree of aegis-repo-graph and forge-aegis README.
