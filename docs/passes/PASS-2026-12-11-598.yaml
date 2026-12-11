@@ -1,0 +1,81 @@
+PASS:
+  id: PASS-2026-12-11-598
+  parent_pass: PASS-2026-12-11-597
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 50+
+  capabilities_verified: 22+
+  gaps_remaining: 11+
+
+OBJECTIVE:
+  id: GAP-CI-YAML-REPAIR-001
+  description: Incremental repair of invalid YAML in historical PASS records (unquoted scalars containing ': '). Start with PASS-2026-10-20-448.yaml by quoting list-item scalars.
+  reason_selected: Highest-value next residual per prior PASS-588 and OPERATOR_QUEUE. Restores path to governance-ci green. Bounded, verifiable slice. No claim elevation.
+
+DISCOVERY:
+  findings:
+    - Live inventory 91 confirmed. ADL-Governance governing source ACTIVE / Claim ≤0.
+    - GAP-CI-YAML-001 root cause: unquoted plain scalars with ': ' in ~55 PASS-*.yaml cause yaml.safe_load ScannerError.
+    - check_passes.py correctly fails on first invalid file.
+    - PASS-2026-10-20-448.yaml identified as early example; list items under findings/CHANGES etc. contain ': '.
+    - Quoting the offending list-item strings as double-quoted scalars allows parse success (verified locally with pyyaml).
+    - No product code changes. History preserved. Claim caps intact.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-20-448.yaml
+    - docs/passes/PASS-2026-12-11-598.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/PORTFOLIO_STATUS_REPORT.md
+    - docs/OPERATOR_QUEUE.md
+    - docs/passes/HEADINGS.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Incremental YAML validity for one historical pass record (governance maintenance)
+
+VERIFICATION:
+  tests_run:
+    - Local pyyaml.safe_load on repaired PASS-2026-10-20-448.yaml → PASS
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, history preserved, no destructive rewrite)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Quoting list-item plain scalars containing ': ' resolves ScannerError for the selected file.
+    - Incremental repair is viable; full 55-file batch requires sequential validation to avoid regression.
+  failures:
+    - Prior automated quoting heuristic incomplete (tabs, nested, block issues).
+  decisions:
+    - Proceed with per-file manual quote + local parse verification. Do not bulk rewrite. Preserve original semantic content.
+
+REMAINING:
+  incomplete:
+    - Repair of remaining ~54 invalid PASS-*.yaml files.
+    - Full check_passes.py green on main after all repairs + history updates.
+  blockers:
+    - Volume requires continued incremental slices.
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CI-YAML-REPAIR-002
+  action: Identify next earliest failing PASS YAML, apply same quoting pattern to offending scalars, validate local parse, commit small batch, update history.
+  reason: Continues highest-value maintenance to restore governance CI.
+  prerequisites:
+    - None.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local pyyaml parse success on repaired file
+    - Prior PASS-588 root cause analysis
+    - Live GitHub tools for discovery

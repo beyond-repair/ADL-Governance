@@ -18,10 +18,10 @@ OBJECTIVE:
 DISCOVERY:
   findings:
     - Authenticated as beyond-repair (id 132061760), census 83 public repos stable.
-    - coherence-drive: Official Coherence Drive research index and discovery ledger. Stage 1 frozen. Claim-0 runnable sketch. Explicit non-claims: not propulsion engine, not thruster simulator, not physics-closed product. experimental_validation=false, thrust_validated=false, energy_extraction_validated=false.
-    - Surfaces: installable CLI (coherence-drive / python -m coherence_drive), pytest for docs-presence + ledger consistency + claim flags false. Package coherence_drive, discoveries ledger DISC-0001..0017.
+    - "coherence-drive: Official Coherence Drive research index and discovery ledger. Stage 1 frozen. Claim-0 runnable sketch. Explicit non-claims: not propulsion engine, not thruster simulator, not physics-closed product. experimental_validation=false, thrust_validated=false, energy_extraction_validated=false."
+    - "Surfaces: installable CLI (coherence-drive / python -m coherence_drive), pytest for docs-presence + ledger consistency + claim flags false. Package coherence_drive, discoveries ledger DISC-0001..0017."
     - No .github/workflows/ci.yml; only Dependabot graph workflow. No releases/tags. No open Dependabot alerts.
-    - Related satellites: m2-renormalization-law, topological-pinch, momentum-closure, etc. Stage-1 freeze not reopened.
+    - "Related satellites: m2-renormalization-law, topological-pinch, momentum-closure, etc. Stage-1 freeze not reopened."
 
 CHANGES:
   repositories:
@@ -34,7 +34,7 @@ CHANGES:
   commits:
     - (this commit)
   capabilities_added_or_changed:
-    - coherence-drive RESEARCH L≤2 / Claim-0 reconfirmation (governance)
+    - "coherence-drive RESEARCH L≤2 / Claim-0 reconfirmation (governance)"
 
 VERIFICATION:
   tests_run:
