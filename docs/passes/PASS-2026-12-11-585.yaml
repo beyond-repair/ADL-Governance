@@ -1,0 +1,87 @@
+PASS:
+  id: PASS-2026-12-11-585
+  parent_pass: PASS-2026-12-11-582
+
+STATE:
+  global_status: BASILISK_INITIATED
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 3
+  gaps_remaining: 11
+
+OBJECTIVE:
+  id: BASILISK-DISCOVERY-001
+  description: Reconstruct current ecosystem state from live GitHub data under ADL-BASILISK directive; establish initial persistent pass for recursive engineering loop.
+  reason_selected: Directive requires continuous reconstruction and incremental gap closure; first execution must establish verified baseline without assuming prior conversation state.
+
+DISCOVERY:
+  findings:
+    - Authenticated user: beyond-repair (86 public_repos reported, search total_count: 91).
+    - Central governance: ADL-Governance (ACTIVE, claim ≤0) with 382 PASS-*.yaml records, SWEEP_HISTORY.md, check_passes.py for schema/history consistency.
+    - ADL-Nexus (RESEARCH, claim ≤1): layered local-first platform (governance, memory, agent runtime, workforce, development, security, simulation, research, economic). Local CLI present; live adapters UNSUPPORTED.
+    - aegis-repo-graph (RESEARCH, claim ≤1): FLS Artifact Graph of locked 72-repo snapshot (73 artifacts, 21 relationships). Drift witnesses for later name sets (83). Not a live crawler.
+    - Recent residuals: finite-gasket-spectral-derivatives (RESEARCH ≤1), coherence-drive (RESEARCH ≤2), btc-adl-trader (provisional RESEARCH/0, missing gov artifacts), CFT-v3.0 (ARCHIVED).
+    - Portfolio has research clusters (CFT/Ware Constant phenomenology, SEEM, AEGIS/FLS, trading sketches, games, energy). Claims strictly capped; no thrust/AGI/energy extraction claimed.
+    - forge-aegis skill present for FLS ontology/artifact graph operations.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-11-585.yaml (new)
+    - docs/SWEEP_HISTORY.md (updated)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Persistent record of BASILISK initiation and live inventory confirmation.
+
+VERIFICATION:
+  tests_run:
+    - YAML structure matches nested schema used by check_passes.py (PASS, STATE, OBJECTIVE, VERIFICATION, NEXT present; id matches filename).
+    - Live GitHub search, get_me, get_file_contents on key repos confirmed.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, no product code changes, history append-only)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Live portfolio size is 91 public repositories under beyond-repair.
+    - Governance pass system is operational with schema checker.
+    - Claim caps and lifecycle classifications are actively maintained.
+    - ADL-Nexus provides local pathways; adapters are stub/unsupported for live interop.
+  failures:
+    - Full recursive verification of all 91 repos not completed in single pass (by design).
+  decisions:
+    - Initiate ADL-BASILISK loop with this discovery pass. Prefer residual classification and gap closure on existing claim-capped repos over new creations. Use aegis-repo-graph and Portfolio-Census for graphs.
+
+REMAINING:
+  incomplete:
+    - Complete classification and claim matrix for all 91 repos.
+    - Expansion of aegis-repo-graph lock beyond 2026-09-04 snapshot (operator-gated).
+    - Dependabot and security residuals (e.g., Digital_Double_virtual_workforce).
+    - Integration verification of Nexus pathways against governance standards.
+  blockers:
+    - None for next residual slice.
+  new_gaps:
+    - GAP-BASILISK-PERSIST: Ensure subsequent passes append to SWEEP_HISTORY and create matching YAML.
+
+NEXT:
+  objective_id: CLASSIFY-RESIDUAL-586
+  action: Select one residual or recently updated RESEARCH repository (prefer finite-gasket or similar with existing CI/tests), audit CLAIM_STATUS against tree/CI/tests, confirm or document gaps, persist pass record. Run check_passes.py if cloned.
+  reason: Highest-value bounded gap continues residual classification; reduces uncertainty while preserving claim integrity.
+  prerequisites:
+    - Live search_repositories.
+    - get_repository_tree / get_file_contents on selected repo.
+    - Ability to create_or_update_file for pass persistence.
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - github___get_me: beyond-repair, public_repos 86
+    - github___search_repositories: total_count 91
+    - ADL-Governance README, CLAIM_STATUS, passes directory, SWEEP_HISTORY.md
+    - ADL-Nexus README
+    - aegis-repo-graph README
