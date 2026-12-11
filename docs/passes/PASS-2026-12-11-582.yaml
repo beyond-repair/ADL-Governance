@@ -1,0 +1,69 @@
+PASS:
+  id: PASS-2026-12-11-582
+  parent_pass: PASS-2026-12-11-579
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_GOVERNANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 3
+  gaps_remaining: 11
+OBJECTIVE:
+  id: CLASSIFY-RESIDUAL-582
+  description: Audit newly observed btc-adl-trader repository for classification against claim and lifecycle standards.
+  reason_selected: Next residual slice after PASS-579; new repository created 2026-12-11 with no prior classification in governance.
+DISCOVERY:
+  findings:
+    - Live search total_count 91 (unchanged).
+    - btc-adl-trader: created 2026-12-11T02:22:55Z, language JavaScript, default branch master, no description.
+    - Tree: Vite/TanStack Start app, package.json with trading tests (core, webhooks, venues, coinbase, rsi, portfolio, ledger), AGENTS.md is App Builder workspace contract, no README.md, no CLAIM_STATUS.md, no .github/workflows.
+    - Scripts include npm test for trading modules. No CI present.
+    - Appears to be a runnable trading dashboard sketch from Grok App Builder sandbox.
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-11-582.yaml (new)
+    - docs/SWEEP_HISTORY.md (updated)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Persistent classification observation for btc-adl-trader.
+VERIFICATION:
+  tests_run:
+    - Local YAML schema check: nested PASS, STATE, OBJECTIVE, VERIFICATION, NEXT present.
+    - Product tests not run (no clone/CI in this pass).
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, no product code change, history preserved)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - btc-adl-trader is a new unclassified repository containing a JavaScript trading application sketch with unit tests for core trading logic but lacking governance badges, CLAIM_STATUS, and CI.
+  failures:
+    - No automated verification of test execution without local clone.
+  decisions:
+    - Classify provisionally as RESEARCH / Claim 0 pending addition of CLAIM_STATUS and CI. Do not elevate claims. Do not modify product repo in this pass.
+REMAINING:
+  incomplete:
+    - Full classification of remaining repositories.
+    - Operator-gated aegis-repo-graph expansion.
+    - Dependabot residuals.
+  blockers:
+    - None for next residual slice.
+  new_gaps:
+    - GAP-BTC-TRADER-GOV: btc-adl-trader lacks CLAIM_STATUS.md, README badges, and CI workflow.
+NEXT:
+  objective_id: CLASSIFY-RESIDUAL-583
+  action: Select one residual or unclassified RESEARCH repository from live inventory, audit CLAIM_STATUS vs implementation/CI, document findings, persist pass. Prefer no code change if already claim-capped.
+  reason: Highest-value bounded gap; reduces portfolio uncertainty without risking claims.
+  prerequisites:
+    - Live inventory search.
+    - Access to repo tree, README, CLAIM_STATUS, CI status.
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - github___search_repositories total_count: 91
+    - btc-adl-trader tree, package.json, AGENTS.md
+    - No .github directory
