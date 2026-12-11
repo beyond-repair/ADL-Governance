@@ -1,10 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T16:20 UTC (Sweep-2026-12-11-586 — Residual Classification: informational-flux-identity)
+**Last Updated:** 2026-12-11T17:02 UTC (Sweep-2026-12-11-587 — Randomized Self-Audit: ADL-Governance)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue (Coherence; SEEM/VSA/clean-room; Ware/CFT; Digital Double / workforce / trading; Nexus; OS-family). Recommended next: residual classification or next graph slice.
+- GAP-CI-HEADING-001: governance-ci on ADL-Governance failing on recent main runs (check_passes.py validation). Likely missing ## ... / PASS-... headings for some PASS ids in SWEEP_HISTORY.md. Recommend audit and idempotent heading additions. Non-destructive.
 - High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198, high) and related vite / minimatch family. Operator review recommended; non-critical for CI green status.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
 - digital-double-mobile: Optional: resolve open Dependabot (protobufjs GHSA-xq3m-2v4x-88gg, form-data GHSA-fjxv-7rqg-78g4); rotate/revoke credentials from secret scanning alert #1 (historical .env); optional archive flag (operator-only). Claim-0 intact, CI guard green on prior runs. Zero-byte stubs historical.
@@ -27,6 +28,7 @@
 - CFT-v3.0: Optional deeper residual graph slice. Classification ARCHIVED / Claim 0 retained (historical volumetric metric solution; Claim-0 offline lensing+CMB toy audit; GitHub archive true; preferred successor CFTv3.3-IQG-Unified-Framework). Tests present. Explicit non-claims. No elevation. Termination conditions met for archival historical sketch. No further action.
 - btc-trading: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify ARCHIVED (recommended) / Claim 0. Inventory CI present. Historical sketch only.
 - btc-adl-trader: Optional: add CLAIM_STATUS.md, README badges, CI workflow under Claim 0 discipline.
+- ADL-Governance: Self-audit completed this cycle. CI red on main (GAP-CI-HEADING-001). Termination MET under Claim ≤0 otherwise. Optional: fix headings to restore CI green.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -35,4 +37,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-586): Residual selection reconfirmed informational-flux-identity as RESEARCH / Claim ≤1 with tree, docs, CI unittest verified. Claim caps intact. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-587): Randomized self-audit of ADL-Governance reconfirmed ACTIVE / Claim ≤0 with tree, docs, CI workflow, PASS-587 verified. Claim caps intact. Residuals recorded (including CI heading gap). Stop after governed sweep. Do not loop.
