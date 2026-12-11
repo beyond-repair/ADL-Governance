@@ -24,8 +24,10 @@ CHANGES:
     - beyond-repair/ADL-Governance
   files:
     - docs/passes/PASS-2026-12-11-577.yaml (new)
+    - docs/SWEEP_HISTORY.md (updated)
   commits:
-    - (this commit)
+    - 4f2100cad778f395f393d5b4ecfa83fbadb1ca53 (PASS file)
+    - 0937c7654f2f29621557310bdb9edf0d4d98ecf7 (SWEEP_HISTORY)
   capabilities_added_or_changed:
     - Persistent reconstruction record for agent continuity.
 VERIFICATION:
@@ -61,9 +63,10 @@ NEXT:
     - Live inventory search.
     - Access to repo tree, README, CLAIM_STATUS if present.
 PROVENANCE:
-  state_commit: (this commit)
+  state_commit: 0937c7654f2f29621557310bdb9edf0d4d98ecf7
   evidence:
     - github___search_repositories total_count: 91
     - SWEEP_HISTORY.md latest entry Sweep-2026-12-11-576
     - aegis-repo-graph README (locked 72)
     - ADL-Nexus README (RESEARCH ≤1)
+    - Commits 4f2100cad778f395f393d5b4ecfa83fbadb1ca53 and 0937c7654f2f29621557310bdb9edf0d4d98ecf7
