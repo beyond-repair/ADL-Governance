@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T20:08 UTC (Sweep-2026-12-11-594 — Residual Classification: smart_home_BCI)
+**Last Updated:** 2026-12-11T20:15 UTC (Sweep-2026-12-11-595 — Phase-3 Pillar Live Reconfirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -14,9 +14,9 @@
 - btc-adl-trader: Classified RESEARCH / Claim 0 this cycle. Optional: add CLAIM_STATUS.md, README.md, basic CI workflow under Claim 0 discipline. No verified functionality yet.
 - os-family-constitution-map: Reconfirmed RESEARCH / Claim ≤1 this cycle. Termination MET under Claim ≤1. Optional deeper residual graph slice on OS-family identities. No product changes required.
 - smart_home_BCI: Reconfirmed ARCHIVED / Claim 0 this cycle. Optional: set GitHub archive flag (operator-only); currently false. Docs already classify ARCHIVED / Claim 0 (historical sketch). No source implementation for BCI/SmartHome, no tests/CI. Termination MET under Claim 0.
-- forge-aegis: Optional: resolve License TBD residual. (re-confirmed prior; CI present on main, tests present, termination conditions otherwise met)
-- sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Root CLAIM_STATUS.md present. Recent main CI green. Absorbs seem-block-system theorem and My-mind-A.I. sketch. Reconfirmed prior.
-- BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired. CI present confirmed prior. Releases empty.
+- forge-aegis: Optional: resolve License TBD residual. (re-confirmed this cycle; CI present on main, tests present, termination conditions otherwise met)
+- sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Root CLAIM_STATUS.md present. Recent main CI green. Absorbs seem-block-system theorem and My-mind-A.I. sketch. Reconfirmed this cycle.
+- BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired. CI present confirmed this cycle. Releases empty.
 - finite-gasket-spectral-derivatives: Reconfirmed RESEARCH / Claim ≤1 prior. Optional: sync CLAIM_STATUS.md LICENSE note (file present in tree); residue conjecture beyond k=54 remains open (not blocking). Termination MET under Claim ≤1.
 - coherence-drive: Optional: resolve CI failures on discoveries/2026-10-02-corpus-slice PR branch (indexing more DISC entries) before merge; main remains green and Claim-0 intact. Reconfirmed prior RESEARCH / Claim ≤2 + Claim-0.
 - ADL-Nexus: Optional: further adapter live-interop tests when siblings available; current stub mode sufficient under Claim ≤1. CI green confirmed prior.
@@ -32,7 +32,7 @@
 - ware-constant-phenomenology: Optional deeper residual graph slice. Classification RESEARCH / Claim ≤2 retained (offline SPARC scoring, kill-gates, constant-W verify; honest χ²_red=9.098; SPARC pass UNSUPPORTED). docs-presence CI green. Explicit non-claims. No elevation. Termination conditions met for Claim-≤2 research sketch.
 - CFT-v3.0: Optional deeper residual graph slice. Classification ARCHIVED / Claim 0 retained (historical volumetric metric solution; Claim-0 offline lensing+CMB toy audit; GitHub archive true; preferred successor CFTv3.3-IQG-Unified-Framework). Tests present. Explicit non-claims. No elevation. Termination conditions met for archival historical sketch. No further action.
 - btc-trading: Optional: set GitHub archive flag (operator-only); currently false. Docs already classify ARCHIVED (recommended) / Claim 0. Inventory CI present. Historical sketch only.
-- ADL-Governance: Phase-3 pillar verification completed prior. CI red on main (GAP-CI-YAML-001). Termination MET under Claim ≤0 otherwise. Optional: fix YAML to restore CI green.
+- ADL-Governance: Phase-3 pillar verification completed this cycle. CI red on main (GAP-CI-YAML-001). Termination MET under Claim ≤0 otherwise. Optional: fix YAML to restore CI green.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -41,4 +41,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-594): Residual classification of smart_home_BCI. Classified ARCHIVED / Claim 0 (historical sketch; no BCI/SmartHome implementation; no tests/CI). Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-595): Phase-3 mandatory live reconfirmation of four pillars. All reconfirmed ACTIVE under claim discipline. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
