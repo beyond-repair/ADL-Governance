@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T14:05 UTC (Sweep-2026-12-11-578 — Randomized Portfolio Completion Sweep: blacksite)
+**Last Updated:** 2026-12-11T14:30 UTC (Sweep-2026-12-11-580 — Residual Classification Sweep: ware-constant-phenomenology)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select one residual (e.g. ware-constant-phenomenology).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. coherence-drive or finite-gasket-spectral-derivatives).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue (Coherence; SEEM/VSA/clean-room; Ware/CFT; Digital Double / workforce / trading; Nexus; OS-family). Recommended next: residual classification or next graph slice.
 - High Dependabot residual: Digital_Double_virtual_workforce alert #188 (cross-spawn GHSA-m6qr-m48x-3xhh / CVE-2026-137198, high) and related vite / minimatch family. Operator review recommended; non-critical for CI green status.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
@@ -23,6 +23,7 @@
 - informational-flux-identity: Optional deeper residual graph slice or claim-cap audit on large GASKET.md / CLAIM_STATUS.md. Classification RESEARCH / Claim ≤1 retained. CI present (unittest). No thrust elevation. Large generated docs noted.
 - -Entanglement-and-Emergence: Optional deeper residual graph slice. Classification RESEARCH / Claim ≤1 retained (essay + Claim-0 1D ED spin-chain toy). CI green (pytest). Explicit non-claims present. No elevation. Termination conditions met for Claim-≤1 research sketch.
 - blacksite: Optional deeper residual graph slice. Classification RESEARCH / Claim 0 retained (private browser isometric 3D stealth prototype; Ninja + deterministic sim/replay). CI green (Node). Explicit not-shipped-product. No elevation. Termination conditions met for Claim-0 research prototype.
+- ware-constant-phenomenology: Optional deeper residual graph slice. Classification RESEARCH / Claim ≤2 retained (offline SPARC scoring, kill-gates, constant-W verify; honest χ²_red=9.098; SPARC pass UNSUPPORTED). docs-presence CI green. Explicit non-claims. No elevation. Termination conditions met for Claim-≤2 research sketch.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -31,4 +32,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-578): Random selection reconfirmed blacksite as RESEARCH / Claim 0 with full tree, docs, tests, and CI success verified. Claim caps intact. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-580): Residual selection reconfirmed ware-constant-phenomenology as RESEARCH / Claim ≤2 with tree, docs, CI success verified. Claim caps intact. Residuals recorded. Stop after governed sweep. Do not loop.
