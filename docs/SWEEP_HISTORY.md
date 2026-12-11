@@ -1,3 +1,14 @@
+## 2026-12-11T16:11 UTC — ADL-BASILISK Initial Discovery (PASS-2026-12-11-585)
+* **Selected:** Entire accessible GitHub ecosystem (beyond-repair)
+* **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
+* **Classification:** Meta-governance initiation under ADL-BASILISK recursive directive. No claim changes.
+* **Findings:** Live total_count 91 repositories. Authenticated as beyond-repair. Key artifacts: ADL-Governance (ACTIVE ≤0, 382+ PASS records, check_passes.py), ADL-Nexus (RESEARCH ≤1, layered pathways, local CLI), aegis-repo-graph (RESEARCH ≤1, locked 72-repo FLS snapshot + drift witnesses). Recent residuals classified (finite-gasket ≤1, coherence-drive ≤2, btc-adl-trader provisional 0, CFT-v3.0 ARCHIVED). Claims strictly capped across portfolio; no unsupported physics/AGI claims observed in sampled cores.
+* **Actions:** Live get_me, search_repositories, get_file_contents on governance/Nexus/aegis. Created docs/passes/PASS-2026-12-11-585.yaml. Updated this history. No product code changes. No claim elevation. History preserved.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. Dependabot residuals. Next residual classification slice ready. BASILISK loop initiated.
+* **Evidence:** Live GitHub tools. Commit 6f165f44791c11cfb1cb39b6e7277e886d7a5183 (PASS file).
+
+Prior content retained below for continuity.
+
 ## 2026-12-11T16:05 UTC — Residual Classification: finite-gasket-spectral-derivatives (Sweep-2026-12-11-584)
 * **Selected:** finite-gasket-spectral-derivatives (residual per OPERATOR_QUEUE recommendation)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST (documented) → CI → DOCUMENT → GOVERN → RE-AUDIT
