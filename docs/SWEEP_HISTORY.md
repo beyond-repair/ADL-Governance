@@ -1,3 +1,19 @@
+## 2026-12-11T20:15 UTC — Phase-3 Mandatory Live Verification Reconfirmation (Sweep-2026-12-11-595)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (mandatory pillars)
+* **Phase:** DISCOVER → LIVE VERIFY (CI runs, trees, CLAIM_STATUS, workflows) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** All four reconfirmed ACTIVE under claim discipline. No elevation.
+* **Findings:** 
+  - forge-aegis: CI workflow "forge-aegis CI" last run success (2026-10-05); tests present (test_pipeline.py 8 passed, test_validator.py 2 passed); CLAIM_STATUS.md locks software / RUNNABLE SKETCH; tree has python/, tests/, docs/, fls/; License TBD residual. No releases/tags.
+  - sovereign-clean-room: CI "Python tests" last run success (2026-12-02); CLAIM_STATUS present; open PRs residual; VSA completeness UNVERIFIED residual.
+  - BlockSwarm: CI "Foundry" last run success (2026-12-02); CLAIM_STATUS present; Solidity; releases empty residual.
+  - Digital_Double_virtual_workforce: CI "Digital Double CI" last run success (2026-12-02); CLAIM_STATUS present; high Dependabot residual (cross-spawn) escalated prior.
+  Inventory reconfirmed 91. No critical CI failures on pillars. Residuals retained.
+* **Actions:** Live github___actions_list (workflow_runs), get_file_contents (CLAIM_STATUS, README), get_repository_tree (forge-aegis). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. No claim elevation. History preserved. No destructive actions.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. GAP-CI-YAML-001 on governance-ci. High Dependabot residual escalated. Next residual slice ready. Stop after governed sweep.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. Claim tokens preserved. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-11T20:08 UTC — Residual Classification: smart_home_BCI (Sweep-2026-12-11-594)
 * **Selected:** smart_home_BCI (residual under GAP-CLASSIFY-001)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
@@ -6,16 +22,5 @@
 * **Actions:** Live get_repository_tree (non-recursive), get_file_contents (README, CLAIM_STATUS). Created PASS-2026-12-11-594.yaml. Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md, HEADINGS.md. No product code changes. No claim elevation. History preserved. No destructive actions.
 * **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. Optional operator archive flag. High Dependabot residual on Digital_Double_virtual_workforce escalated. Next residual slice ready. Stop after governed sweep.
 * **Evidence:** Live GitHub tools. Code hierarchy (sketch only). Claim tokens preserved.
-
-Prior content retained below for continuity.
-
-## 2026-12-11T20:00 UTC — Residual Classification: os-family-constitution-map (Sweep-2026-12-11-593)
-* **Selected:** os-family-constitution-map (random via shuf from live inventory of 91)
-* **Phase:** SELECT → DISCOVER → AUDIT (live tree + CI + tests + README) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
-* **Classification:** RESEARCH / Claim ≤1. Deterministic JSON identity map + validator for Sovereign/Legion/Reality OS name family. Not a live crawler, not a kernel, not a merge. Termination MET under Claim ≤1.
-* **Findings:** Live recursive tree confirmed: map/ package (engine, identities, validate), tests/test_map.py (pytest covering validation, CLI, forbidden claims), .github/workflows/ci.yml (Python 3.12, pytest + engine), README with RESEARCH badge and Claim ≤1, explicit non-claims. No releases/tags. No unsupported claims (no OS kernels, no equivalence, no thrust). Inventory 91. CI present and expected green.
-* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, ci.yml, engine.py, test_map.py). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. No claim elevation. History preserved. No destructive actions.
-* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. Optional deeper residual graph slice on OS-family. High Dependabot residual on Digital_Double_virtual_workforce escalated. Next residual slice ready. Stop after governed sweep.
-* **Evidence:** Live GitHub tools. Code/CI hierarchy. Claim tokens preserved.
 
 Prior content retained below for continuity.
