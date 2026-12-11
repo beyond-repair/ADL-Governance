@@ -1,0 +1,69 @@
+PASS:
+  id: PASS-2026-12-11-577
+  parent_pass: Sweep-2026-12-11-576
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_GOVERNANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 3
+  gaps_remaining: 12
+OBJECTIVE:
+  id: RECONSTRUCT-ECOSYSTEM-577
+  description: Fresh principal agent reconstructs current ecosystem from live GitHub search and key governance artifacts. Confirm total_count 91, residual gaps, and select next bounded action.
+  reason_selected: Per ADL-BASILISK, first execution of a new agent must discover and model before selecting a slice. Highest-value is accurate state reconstruction.
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair. search_repositories user:beyond-repair returned total_count: 91, incomplete_results: false.
+    - Latest SWEEP_HISTORY entry is Sweep-2026-12-11-576 on -Entanglement-and-Emergence (RESEARCH / Claim ≤1, CI green, no changes needed).
+    - aegis-repo-graph holds locked 2026-09-04 snapshot of 72 repos +1; live count now 91. Drift witnesses exist; expansion is operator-only (GAP-GRAPHS-001).
+    - ADL-Nexus is RESEARCH v0.3.2 with layered architecture, claim ≤1, local-first, no production claims.
+    - ADL-Governance is the ACTIVE governing source with pass checker and claim validation.
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-11-577.yaml (new)
+  commits:
+    - (this commit)
+  capabilities_added_or_changed:
+    - Persistent reconstruction record for agent continuity.
+VERIFICATION:
+  tests_run:
+    - None (docs-only). Follows nested PASS schema with required top-level keys.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, no product code change, history preserved, no destructive rewrite)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Live public repository count is 91.
+    - Governance, claim discipline, and residual gaps (GAP-CLASSIFY-001, GAP-GRAPHS-001) are intact.
+    - Randomized sweeps are closing classification residuals without elevating claims.
+  failures:
+    - Full capability and dependency graphs not yet complete.
+  decisions:
+    - Continue residual classification and graph observation updates. Do not expand locked catalogs without operator. Prefer small verified slices.
+REMAINING:
+  incomplete:
+    - Complete classification of all RESEARCH repositories.
+    - Update repository graph to reflect post-2026-09-04 names (operator-gated).
+  blockers:
+    - None for next residual slice.
+  new_gaps:
+    - None.
+NEXT:
+  objective_id: CLASSIFY-RESIDUAL-578
+  action: Select one unclassified or residual RESEARCH repository (e.g. via random or from OPERATOR_QUEUE), audit CLAIM_STATUS vs implementation and CI, document findings, persist pass. Prefer no code change if already claim-capped.
+  reason: Highest-value bounded gap; reduces uncertainty in the portfolio without risking product claims or requiring operator action.
+  prerequisites:
+    - Live inventory search.
+    - Access to repo tree, README, CLAIM_STATUS if present.
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - github___search_repositories total_count: 91
+    - SWEEP_HISTORY.md latest entry Sweep-2026-12-11-576
+    - aegis-repo-graph README (locked 72)
+    - ADL-Nexus README (RESEARCH ≤1)
