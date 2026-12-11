@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-11T21:15 UTC (Sweep-2026-12-11-597 — Phase-3 Pillar Reconfirmation)
+**Last Updated:** 2026-12-11T22:20 UTC (Sweep-2026-12-11-598 — Residual Classification: potential-garbanzo)
 
 **Account:** beyond-repair
 
@@ -24,12 +24,12 @@
 
 **SUPERSEDED:** Historical variants (clear successors retained). My-mind-A.I. confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room). seem-block-system confirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room). SEEM-2.0-Self-Evolving-Emergent-Mind reconfirmed SUPERSEDED / Claim 0 (successor sovereign-clean-room; CI added prior). digital-double-mobile reconfirmed SUPERSEDED / Claim 0 (successor Digital_Double_virtual_workforce; Claim-0 offline sketch, CI guard present, tests documented). Digital-Double_Mobile reconfirmed SUPERSEDED / Claim 0 (Sweep-590: empty historical stub; only governance markers ARCHIVED.md / CLAIM_STATUS.md / README.md / SUPERSEDED.md; successor Digital_Double_virtual_workforce; no source/tests/CI; termination MET under Claim 0). Gia---General-Intelligence-Assistant reconfirmed SUPERSEDED / Claim 0 (Sweep-592: nested FastAPI+Vite Claim-0 stub agents prototype; successor sovereign-clean-room; tests + CI green; explicit UNSUPPORTED AGI claims; termination MET under Claim 0).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). CFT-v3.0 reconfirmed ARCHIVED / Claim 0 (prior Sweep-581: historical volumetric metric solution for Coherence Field Theory v3.0 phenomenological framework; Claim-0 offline audit engine for Cosmic Horseshoe lensing residual + CMB peak-ratio toy; GitHub archived flag true; preferred successor CFTv3.3-IQG-Unified-Framework under RESEARCH; honest non-claims, tests present, no further action). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (prior Sweep-575). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator). btc-trading reconfirmed ARCHIVED (recommended) / Claim 0 (historical KuCoin/CSV inventory sketch; CI inventory tests; no live trading). smart_home_BCI reconfirmed ARCHIVED / Claim 0 (Sweep-594: historical 2023 single-file sketch; bci/SmartHome undefined in-repo; no tests/CI; explicit non-claims; termination MET under Claim 0; archive flag pending operator).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). CFT-v3.0 reconfirmed ARCHIVED / Claim 0 (prior Sweep-581: historical volumetric metric solution for Coherence Field Theory v3.0 phenomenological framework; Claim-0 offline audit engine for Cosmic Horseshoe lensing residual + CMB peak-ratio toy; GitHub archived flag true; preferred successor CFTv3.3-IQG-Unified-Framework under RESEARCH; honest non-claims, tests present, no further action). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (prior Sweep-575). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator). btc-trading reconfirmed ARCHIVED (recommended) / Claim 0 (historical KuCoin/CSV inventory sketch; CI inventory tests; no live trading). smart_home_BCI reconfirmed ARCHIVED / Claim 0 (Sweep-594: historical 2023 single-file sketch; bci/SmartHome undefined in-repo; no tests/CI; explicit non-claims; termination MET under Claim 0; archive flag pending operator). potential-garbanzo reconfirmed ARCHIVED / Claim 0 (Sweep-598: historical empty placeholder 2023; only .gitignore + governance markers ARCHIVED.md / CLAIM_STATUS.md / README.md; no source/tests/CI; description "ai agent"; termination MET under Claim 0; archive flag pending operator).
 
-## Phase-3 Mandatory Live Verification (this cycle)
-This cycle (Sweep-2026-12-11-597) performed explicit live reconfirmation of the four mandated pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. All reconfirmed ACTIVE under claim discipline. Trees, CLAIM_STATUS present. Prior CI success confirmed. Residuals retained (License TBD, open PRs, Dependabot, empty releases).
+## Phase-3 Mandatory Live Verification (prior cycle)
+Prior cycle (Sweep-2026-12-11-597) performed explicit live reconfirmation of the four mandated pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. All reconfirmed ACTIVE under claim discipline. Trees, CLAIM_STATUS present. Prior CI success confirmed. Residuals retained (License TBD, open PRs, Dependabot, empty releases).
 
-No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation.
+This cycle: residual classification only. No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -39,15 +39,16 @@ High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn GHSA-m
 digital-double-mobile: Open Dependabot (protobufjs GHSA-xq3m-2v4x-88gg, form-data), secret scanning alert #1 (historical .env, rotate/revoke), zero-byte stubs. Non-critical for Claim-0.
 Digital-Double_Mobile: Empty SUPERSEDED stub reconfirmed prior. Optional operator archive flag.
 Gia---General-Intelligence-Assistant: SUPERSEDED / Claim 0 reconfirmed. Optional operator archive flag. Termination MET under Claim 0.
-btc-adl-trader: New RESEARCH / Claim 0. Optional: add CLAIM_STATUS.md, README, CI under claim discipline.
+btc-adl-trader: New RESEARCH / Claim 0. Optional: add CLAIM_STATUS.md, README, CI under claim discipline. Structure present (JS/TS Vite + server).
 os-family-constitution-map: RESEARCH / Claim ≤1 reconfirmed. Termination MET under Claim ≤1. Optional deeper residual graph slice on OS-family identities.
 RealityOS: RESEARCH / Claim ≤1 reconfirmed. Termination MET under Claim ≤1. Optional deeper residual graph slice on OS-family (sibling). No product changes required.
 smart_home_BCI: ARCHIVED / Claim 0 reconfirmed. Termination MET under Claim 0. Optional operator archive flag.
+potential-garbanzo: ARCHIVED / Claim 0 reconfirmed. Termination MET under Claim 0. Optional operator archive flag.
 forge-aegis: License TBD residual.
 sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED residual.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for Phase-3 pillar reconfirmation. Inventory confirmed. Classifications ACTIVE retained under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for residual classification. Inventory confirmed. Classifications retained under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
