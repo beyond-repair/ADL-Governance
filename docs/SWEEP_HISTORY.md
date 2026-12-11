@@ -1,3 +1,14 @@
+## 2026-12-11T15:12 UTC — Residual Classification: btc-adl-trader (PASS-2026-12-11-582)
+* **Selected:** btc-adl-trader (new residual repository observed 2026-12-11)
+* **Phase:** DISCOVER → AUDIT → CLASSIFY → PERSIST
+* **Classification:** Provisionally RESEARCH / Claim 0. JavaScript/Vite trading dashboard sketch from App Builder workspace. Unit tests for trading core present. No CLAIM_STATUS.md, no README badges, no CI workflows.
+* **Findings:** Live total_count 91. Tree confirms package.json with npm test scripts for trading modules (core, webhooks, venues, coinbase, RSI, portfolio, ledger). AGENTS.md is sandbox contract. No .github. Created 2026-12-11. Unclassified prior to this pass.
+* **Actions:** Live search, get_repository_tree, get_file_contents (package.json, AGENTS.md). Created docs/passes/PASS-2026-12-11-582.yaml. Updated this history. No product code changes. No claim elevation. History preserved.
+* **Residual:** GAP-CLASSIFY-001 continues. GAP-GRAPHS-001 remains. New GAP-BTC-TRADER-GOV (missing governance artifacts). Dependabot residual on Digital_Double_virtual_workforce escalated. Next residual classification slice ready.
+* **Evidence:** Live GitHub tools. Commit d75b67c9ec08b727f7d869379292f4aa1c2887ba (PASS file).
+
+Prior content retained below for continuity.
+
 ## 2026-12-11T15:01 UTC — Randomized Portfolio Completion Sweep: CFT-v3.0 (Sweep-2026-12-11-581)
 * **Selected:** CFT-v3.0 (random via Python random.choice from live inventory of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (none required) → TEST (documented) → CI → DOCUMENT → GOVERN → RE-AUDIT
