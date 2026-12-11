@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-11T20:08 UTC (Sweep-2026-12-11-594 — Residual Classification: smart_home_BCI)
+**Last Updated:** 2026-12-11T20:15 UTC (Sweep-2026-12-11-595 — Phase-3 Pillar Live Reconfirmation)
 
 **Account:** beyond-repair
 
@@ -26,8 +26,8 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). CFT-v3.0 reconfirmed ARCHIVED / Claim 0 (prior Sweep-581: historical volumetric metric solution for Coherence Field Theory v3.0 phenomenological framework; Claim-0 offline audit engine for Cosmic Horseshoe lensing residual + CMB peak-ratio toy; GitHub archived flag true; preferred successor CFTv3.3-IQG-Unified-Framework under RESEARCH; honest non-claims, tests present, no further action). quantum_A.I._optimization.py reconfirmed ARCHIVED / Claim 0 (prior Sweep-575). Code_Generation_AI_Program reconfirmed ARCHIVED (recommended) / Claim 0 (empty, inventory CI present, no generator). btc-trading reconfirmed ARCHIVED (recommended) / Claim 0 (historical KuCoin/CSV inventory sketch; CI inventory tests; no live trading). smart_home_BCI reconfirmed ARCHIVED / Claim 0 (Sweep-594: historical 2023 single-file sketch; bci/SmartHome undefined in-repo; no tests/CI; explicit non-claims; termination MET under Claim 0; archive flag pending operator).
 
-## Phase-3 Mandatory Live Verification (prior cycle)
-Prior cycle performed explicit live verification of the four mandated pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. All reconfirmed ACTIVE under claim discipline. Trees, CI, CLAIM_STATUS present. Residuals retained.
+## Phase-3 Mandatory Live Verification (this cycle)
+This cycle (Sweep-2026-12-11-595) performed explicit live reconfirmation of the four mandated pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. All reconfirmed ACTIVE under claim discipline. Trees, CI (recent success runs), CLAIM_STATUS present. Residuals retained (License TBD, open PRs, Dependabot, empty releases).
 
 No assumptions. Evidence hierarchy: Code/CI > docs. Claim caps preserved. No elevation.
 
@@ -46,7 +46,7 @@ forge-aegis: License TBD residual.
 sovereign-clean-room: Open PRs (#1, #3); VSA completeness UNVERIFIED residual.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for residual classification of smart_home_BCI. Inventory confirmed. Classification set ARCHIVED / Claim 0. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for Phase-3 pillar live reconfirmation. Inventory confirmed. Pillars reconfirmed ACTIVE. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
