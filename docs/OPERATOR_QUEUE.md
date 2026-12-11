@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T20:00 UTC (Sweep-2026-12-11-593 — Residual Classification: os-family-constitution-map)
+**Last Updated:** 2026-12-11T20:08 UTC (Sweep-2026-12-11-594 — Residual Classification: smart_home_BCI)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -13,6 +13,7 @@
 - Gia---General-Intelligence-Assistant: Reconfirmed SUPERSEDED / Claim 0 this cycle. Optional: set GitHub archive flag (operator-only); currently false. Docs already classify SUPERSEDED / Claim 0 with successor sovereign-clean-room. Nested Claim-0 FastAPI+Vite stub prototype with tests + CI green. Termination MET under Claim 0.
 - btc-adl-trader: Classified RESEARCH / Claim 0 this cycle. Optional: add CLAIM_STATUS.md, README.md, basic CI workflow under Claim 0 discipline. No verified functionality yet.
 - os-family-constitution-map: Reconfirmed RESEARCH / Claim ≤1 this cycle. Termination MET under Claim ≤1. Optional deeper residual graph slice on OS-family identities. No product changes required.
+- smart_home_BCI: Reconfirmed ARCHIVED / Claim 0 this cycle. Optional: set GitHub archive flag (operator-only); currently false. Docs already classify ARCHIVED / Claim 0 (historical sketch). No source implementation for BCI/SmartHome, no tests/CI. Termination MET under Claim 0.
 - forge-aegis: Optional: resolve License TBD residual. (re-confirmed prior; CI present on main, tests present, termination conditions otherwise met)
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Root CLAIM_STATUS.md present. Recent main CI green. Absorbs seem-block-system theorem and My-mind-A.I. sketch. Reconfirmed prior.
 - BlockSwarm: Optional operator note on tag/release for v0.5.0-sagf if desired. CI present confirmed prior. Releases empty.
@@ -40,4 +41,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-593): Residual classification of os-family-constitution-map. Classified RESEARCH / Claim ≤1 (deterministic identity map + validator; CI + tests present; explicit non-claims). Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-594): Residual classification of smart_home_BCI. Classified ARCHIVED / Claim 0 (historical sketch; no BCI/SmartHome implementation; no tests/CI). Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
