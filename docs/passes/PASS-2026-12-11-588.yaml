@@ -1,0 +1,73 @@
+PASS:
+  id: PASS-2026-12-11-588
+  parent_pass: PASS-2026-12-11-587
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 50+
+  capabilities_verified: 22+
+  gaps_remaining: 12+
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001
+  description: Audit governance-ci failure on ADL-Governance; identify root cause of check_passes.py failure beyond claimed heading mismatch.
+  reason_selected: Highest-value next residual per OPERATOR_QUEUE (GAP-CI-HEADING-001); CI red blocks clean governance verification. Bounded discovery/audit slice.
+
+DISCOVERY:
+  findings:
+    - Live inventory confirmed 91 public repositories under beyond-repair.
+    - ADL-Governance is the governing source (ACTIVE / Claim ≤0).
+    - governance-ci runs scripts/check_passes.py which validates YAML parse of all docs/passes/PASS-*.yaml and heading presence in SWEEP_HISTORY.md + HEADINGS.md.
+    - Local clone and execution of check_passes.py fails first on YAML ScannerError in multiple files (e.g. PASS-2026-10-20-448.yaml and ~54 others): unquoted plain scalars containing ": " are interpreted as mappings.
+    - Example: long findings list items and action/reason fields with colons not quoted.
+    - HEADINGS.md exists as supplement index; SWEEP_HISTORY.md is recent-only.
+    - No product code changes; claim caps intact.
+
+CHANGES:
+  repositories: []
+  files: []
+  commits: []
+  capabilities_added_or_changed: []
+
+VERIFICATION:
+  tests_run:
+    - local python scripts/check_passes.py → FAIL (YAML parse errors in 55+ PASS files)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: NOT_RUN
+  overall: BLOCKED
+
+KNOWLEDGE:
+  confirmed:
+    - CI red is primarily invalid YAML in historical PASS records (unquoted colons), not solely missing headings.
+    - check_passes.py is correct; inputs are malformed.
+  failures:
+    - Automated quoting heuristic fixed only subset; remaining have tabs, block scalar issues, or nested cases. Not safe to force without review.
+  decisions:
+    - Do not bulk-rewrite historical PASS YAML without per-file verification. Preserve history.
+    - Document exact root cause for next bounded repair slice.
+
+REMAINING:
+  incomplete:
+    - Full repair of 55+ invalid PASS YAML files to restore CI green.
+  blockers:
+    - Volume and variety of YAML syntax issues require careful, incremental quoting or block-scalar conversion with validation.
+  new_gaps:
+    - GAP-CI-YAML-001 (root cause identified; repair pending)
+
+NEXT:
+  objective_id: GAP-CI-YAML-REPAIR-001
+  action: Select earliest failing PASS YAML, quote or block-scalar the offending plain scalars containing ": ", validate parse + check_passes.py incrementally, commit small batch.
+  reason: Restores governance CI green, highest-value maintenance for the governing repository.
+  prerequisites:
+    - None (tools available).
+
+PROVENANCE:
+  state_commit: 78fe3a2f8a9e094ee1372f8932ec1b9a7cc0fdca
+  evidence:
+    - Local clone execution of scripts/check_passes.py
+    - Python scan identifying 55 failing files
+    - Example error traces from yaml.scanner.ScannerError

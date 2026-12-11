@@ -1,3 +1,14 @@
+## 2026-12-11T17:10 UTC — Audit of governance-ci failure (Sweep-2026-12-11-588 / PASS-2026-12-11-588)
+* **Selected:** ADL-Governance (GAP-CI-HEADING-001 residual)
+* **Phase:** DISCOVER → AUDIT → MODEL → FIND GAP (root cause)
+* **Classification:** ACTIVE / Claim ≤0 retained.
+* **Findings:** check_passes.py fails on YAML parse of ~55 PASS-*.yaml due to unquoted plain scalars containing ": " (ScannerError). Not primarily missing headings. HEADINGS.md supplements. Inventory 91.
+* **Actions:** Local clone + execution of checker; Python scan of failing files; no remote changes yet. Created this PASS.
+* **Residual:** GAP-CI-YAML-001 (repair pending). GAP-CLASSIFY-001, GAP-GRAPHS-001 continue.
+* **Evidence:** Local tools. No claim elevation.
+
+Prior content retained below for continuity.
+
 ## 2026-12-11T17:02 UTC — Randomized Portfolio Completion Sweep: ADL-Governance (Sweep-2026-12-11-587 / PASS-2026-12-11-587)
 * **Selected:** ADL-Governance (random via Python random.choice from live inventory of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (docs + PASS) → TEST (schema) → CI → DOCUMENT → GOVERN → RE-AUDIT
