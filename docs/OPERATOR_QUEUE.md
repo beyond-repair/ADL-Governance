@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T18:15 UTC (Sweep-2026-12-11-591 — Residual Classification: btc-adl-trader)
+**Last Updated:** 2026-12-11T19:00 UTC (Sweep-2026-12-11-592 — Residual Classification: Gia---General-Intelligence-Assistant)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -10,6 +10,7 @@
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce (medium vite family).
 - digital-double-mobile: Optional: resolve open Dependabot (protobufjs GHSA-xq3m-2v4x-88gg, form-data GHSA-fjxv-7rqg-78g4); rotate/revoke credentials from secret scanning alert #1 (historical .env); optional archive flag (operator-only). Claim-0 intact, CI guard green on prior runs. Zero-byte stubs historical.
 - Digital-Double_Mobile: Reconfirmed SUPERSEDED / Claim 0 prior. Optional: set GitHub archive flag (operator-only); currently false. Docs already classify SUPERSEDED / Claim 0 with successor Digital_Double_virtual_workforce. No source/tests/CI (acceptable for archive sketch). Termination MET under Claim 0.
+- Gia---General-Intelligence-Assistant: Reconfirmed SUPERSEDED / Claim 0 this cycle. Optional: set GitHub archive flag (operator-only); currently false. Docs already classify SUPERSEDED / Claim 0 with successor sovereign-clean-room. Nested Claim-0 FastAPI+Vite stub prototype with tests + CI green. Termination MET under Claim 0.
 - btc-adl-trader: Classified RESEARCH / Claim 0 this cycle. Optional: add CLAIM_STATUS.md, README.md, basic CI workflow under Claim 0 discipline. No verified functionality yet.
 - forge-aegis: Optional: resolve License TBD residual. (re-confirmed prior; CI present on main, tests present, termination conditions otherwise met)
 - sovereign-clean-room: Resolve open PRs (#1, #3) and VSA completeness UNVERIFIED residual when ready. Root CLAIM_STATUS.md present. Recent main CI green. Absorbs seem-block-system theorem and My-mind-A.I. sketch. Reconfirmed prior.
@@ -38,4 +39,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-591): Residual classification of btc-adl-trader. Classified RESEARCH / Claim 0 (new experimental sketch; no verified functionality). Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-592): Residual classification of Gia---General-Intelligence-Assistant. Classified SUPERSEDED / Claim 0 (nested Claim-0 stub prototype; successor sovereign-clean-room; CI green). Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
