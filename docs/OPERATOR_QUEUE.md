@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-11T14:30 UTC (Sweep-2026-12-11-580 — Residual Classification Sweep: ware-constant-phenomenology)
+**Last Updated:** 2026-12-11T15:01 UTC (Sweep-2026-12-11-581 — Randomized Portfolio Completion Sweep: CFT-v3.0)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. coherence-drive or finite-gasket-spectral-derivatives).
@@ -24,6 +24,7 @@
 - -Entanglement-and-Emergence: Optional deeper residual graph slice. Classification RESEARCH / Claim ≤1 retained (essay + Claim-0 1D ED spin-chain toy). CI green (pytest). Explicit non-claims present. No elevation. Termination conditions met for Claim-≤1 research sketch.
 - blacksite: Optional deeper residual graph slice. Classification RESEARCH / Claim 0 retained (private browser isometric 3D stealth prototype; Ninja + deterministic sim/replay). CI green (Node). Explicit not-shipped-product. No elevation. Termination conditions met for Claim-0 research prototype.
 - ware-constant-phenomenology: Optional deeper residual graph slice. Classification RESEARCH / Claim ≤2 retained (offline SPARC scoring, kill-gates, constant-W verify; honest χ²_red=9.098; SPARC pass UNSUPPORTED). docs-presence CI green. Explicit non-claims. No elevation. Termination conditions met for Claim-≤2 research sketch.
+- CFT-v3.0: Optional deeper residual graph slice. Classification ARCHIVED / Claim 0 retained (historical volumetric metric solution; Claim-0 offline lensing+CMB toy audit; GitHub archive true; preferred successor CFTv3.3-IQG-Unified-Framework). Tests present. Explicit non-claims. No elevation. Termination conditions met for archival historical sketch. No further action.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -32,4 +33,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot #188 (cross-spawn) and related on Digital_Double_virtual_workforce noted for operator review. digital-double-mobile Dependabot (protobufjs, form-data) and secret scanning #1 noted (rotate/revoke). No critical findings that fail CI. Medium residuals retained.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-580): Residual selection reconfirmed ware-constant-phenomenology as RESEARCH / Claim ≤2 with tree, docs, CI success verified. Claim caps intact. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-11-581): Randomized selection reconfirmed CFT-v3.0 as ARCHIVED / Claim 0 with tree, docs, tests verified. Claim caps intact. Residuals recorded. Stop after governed sweep. Do not loop.
