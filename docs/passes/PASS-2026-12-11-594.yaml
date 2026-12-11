@@ -1,0 +1,75 @@
+PASS:
+  id: PASS-2026-12-11-594
+  parent_pass: PASS-2026-12-11-593
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_WITH_RESIDUALS
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 15
+  capabilities_verified: 8
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Residual classification audit of smart_home_BCI; reconfirm ARCHIVED / Claim 0 status.
+  reason_selected: Next bounded residual under ongoing GAP-CLASSIFY-001 from prior pass NEXT; reduces classification uncertainty without product changes.
+
+DISCOVERY:
+  findings:
+    - Live tree: .gitignore, ARCHIVED.md, CLAIM_STATUS.md, LICENSE, README.md, smart_home_bci.py. No CI workflows, no tests.
+    - README and CLAIM_STATUS.md consistent with ARCHIVED / Claim 0 (historical 2023 sketch; bci/SmartHome undefined; not product).
+    - Explicit non-claims (not medical device, not verified BCI, not production). GitHub archived flag false (operator pending).
+    - Inventory remains 91. No unsupported claims.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-11-594.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+    - docs/PORTFOLIO_STATUS_REPORT.md
+    - docs/passes/HEADINGS.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Classification reconfirmed for smart_home_BCI
+
+VERIFICATION:
+  tests_run:
+    - Live get_repository_tree and get_file_contents succeeded
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, claim caps intact, no destructive)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - smart_home_BCI is ARCHIVED / Claim 0 historical sketch. Termination MET under Claim 0.
+    - No source implementation for BCI or SmartHome in-repo.
+  failures:
+    - None
+  decisions:
+    - No code changes; documentation only. Archive flag remains operator-gated.
+
+REMAINING:
+  incomplete:
+    - Full graphs still residual.
+  blockers:
+    - None
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select next residual repository from live inventory (random or queue), live-audit tree/CI/CLAIM_STATUS, classify or reconfirm, update governance docs.
+  reason: Continues highest-value residual classification loop; reduces portfolio uncertainty.
+  prerequisites:
+    - Live GitHub access
+
+PROVENANCE:
+  state_commit: this
+  evidence:
+    - Live tool results: tree of smart_home_BCI, contents of README.md and CLAIM_STATUS.md.
