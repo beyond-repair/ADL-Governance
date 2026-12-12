@@ -1,3 +1,14 @@
+## 2026-12-11T20:00 UTC — Random Selection: ware-constant-phenomenology (Sweep-2026-12-11-603)
+* **Selected:** ware-constant-phenomenology (random from 91-repo pool)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (PR pending) → DOCUMENT → GOVERN
+* **Classification:** RESEARCH (retained). Default claim ≤2. Experimental validation false. SPARC χ² median ~9.098 UNSUPPORTED as pass.
+* **Findings:** Live tree: extensive audit notes, Python phenomenology scripts (sparc_run.py, killgate_verification.py, spectral_Wstar.py, verify_constant_W_action.py, white_light_qed_bounds.py, etc.), data/sparc_flat.csv (Lelli+2016), tests/ (10 tests), requirements.txt, docs-presence CI, CLAIM_STATUS.md, GOVERNANCE.md. Tests pass locally (10 passed). No critical issues. Claim discipline intact.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, CI, tests). Local clone + pytest verification (10 passed). Proposed safe change: add pytest CI workflow (PR #pending on branch sweep-2026-12-11-pytest-ci). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No claim elevation. History preserved. No destructive actions.
+* **Residual:** Termination conditions partially met (tests exist and pass, docs present, CI docs-presence green; full pytest CI proposed). GAP-CLASSIFY-001 continues. Next residual ready.
+* **Evidence:** Live GitHub tools + local deterministic test run. Code/CI hierarchy. Claim tokens preserved. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-12T01:15 UTC — Phase-3 Mandatory Live Verification of Core Pillars (Sweep-2026-12-11-602)
 * **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce
 * **Phase:** DISCOVER → VERIFY (live tree + releases + tags + workflows + dependabot) → DOCUMENT → GOVERN → RE-AUDIT
