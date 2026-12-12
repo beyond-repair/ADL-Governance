@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-11-601
+  parent_pass: PASS-2026-12-11-600
+
+STATE:
+  global_status: ACTIVE_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 50+
+  capabilities_verified: 22+
+  gaps_remaining: 11+
+
+OBJECTIVE:
+  id: GAP-CI-YAML-REPAIR-004
+  description: Identify next earliest failing PASS YAML after 487, apply quoting to offending scalars containing colon, validate local parse, commit.
+  reason_selected: Continuation of highest-value residual from PASS-600. Restores incremental path to governance-ci green. Bounded, verifiable. No claim elevation.
+
+DISCOVERY:
+  findings:
+    - "Next earliest failing file after repaired 487 is PASS-2026-10-21-488.yaml (ScannerError on unquoted description and action scalars containing ': ')."
+    - Quoting the full description and action values as double-quoted scalars resolves the parse (verified with pyyaml.safe_load).
+    - File has nested PASS schema and correct id.
+    - No product code changes. History preserved.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-21-488.yaml
+    - docs/passes/PASS-2026-12-11-601.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/passes/HEADINGS.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Incremental YAML validity for one additional historical pass record
+
+VERIFICATION:
+  tests_run:
+    - Local pyyaml.safe_load on repaired PASS-2026-10-21-488.yaml → PASS
+    - Local check_passes.py now proceeds past 488 (next failures remain later)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (no claim elevation, history preserved, no destructive rewrite)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - "Mapping-value scalars containing ': ' require quoting the same as list-item scalars."
+    - Incremental per-file repair continues to be viable and low-risk.
+  failures:
+    - None this pass.
+  decisions:
+    - Continue sequential earliest-failing-file repair. Do not attempt bulk rewrite.
+
+REMAINING:
+  incomplete:
+    - Repair of remaining invalid PASS-*.yaml files (~51).
+    - Full check_passes.py green on main after all repairs + history updates.
+  blockers:
+    - Volume requires continued incremental slices.
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CI-YAML-REPAIR-005
+  action: "Identify next earliest failing PASS YAML after 488, apply quoting pattern to offending scalars, validate local parse, commit small batch, update history."
+  reason: Continues highest-value maintenance to restore governance CI.
+  prerequisites:
+    - None.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local pyyaml parse success on repaired file
+    - Local python3 scripts/check_passes.py failure isolated to later files
+    - Prior PASS-600 root cause analysis

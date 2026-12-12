@@ -12,7 +12,7 @@ STATE:
 
 OBJECTIVE:
   id: GAP-AUDIT-ADL-NEXUS-488
-  description: Bounded DISCOVER + AUDIT on beyond-repair/ADL-Nexus: inspect tree summary, README, CI workflow, open PRs. Confirm RESEARCH classification and claim cap.
+  description: "Bounded DISCOVER + AUDIT on beyond-repair/ADL-Nexus: inspect tree summary, README, CI workflow, open PRs. Confirm RESEARCH classification and claim cap."
   reason_selected: Highest recent activity among RESEARCH class; central to Nexus claims; synergy with Governance; next recommended by prior pass.
 
 DISCOVERY:
@@ -68,7 +68,7 @@ REMAINING:
 
 NEXT:
   objective_id: GAP-AUDIT-SOVEREIGN-CLEAN-ROOM-489
-  action: Bounded audit of beyond-repair/sovereign-clean-room: tree, README, CLAIM_STATUS if present, CI, open issues. Note VSA completeness status.
+  action: "Bounded audit of beyond-repair/sovereign-clean-room: tree, README, CLAIM_STATUS if present, CI, open issues. Note VSA completeness status."
   reason: Listed as ACTIVE priority 2 in PORTFOLIO_STATE; VSA completeness UNVERIFIED; high synergy with Nexus adapters.
   prerequisites:
     - Direct tool access (available).
