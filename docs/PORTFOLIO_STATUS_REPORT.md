@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-11T23:20 UTC (Sweep-2026-12-11-600 — Portfolio Inventory Reconfirmation)
+**Last Updated:** 2026-12-12T00:02 UTC (Sweep-2026-12-11-601 — LegionOS RESEARCH reconfirm)
 
 **Account:** beyond-repair
 
@@ -20,14 +20,14 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). ... (retained from prior; no changes)
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). LegionOS reconfirmed RESEARCH / Claim 0 (architectural notes only).
 
 **SUPERSEDED:** Historical variants (clear successors retained). ... (retained)
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). ... (retained)
 
 ## Phase-3 Mandatory Live Verification
-This cycle reconfirmed releases empty for the four mandated pillars. Dependabot open high residual on Digital_Double_virtual_workforce reconfirmed (cross-spawn and related). Trees and prior CI success retained. No assumptions.
+This cycle reconfirmed LegionOS tree (docs-only, docs-existence CI). Prior pillars releases empty, high Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No assumptions.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -35,9 +35,10 @@ GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remai
 GAP-CI-YAML-001: governance-ci failing because ~55 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Root cause identified (PASS-588). Incremental repair pending.
 High Dependabot residual on Digital_Double_virtual_workforce (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197; glob, minimatch family).
 btc-adl-trader: RESEARCH / Claim 0 reconfirmed. Extensive .grok scaffold present; no verified trading functionality.
-No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
+LegionOS: RESEARCH / Claim 0 reconfirmed. Unvalidated concept sketch (INTENT ONLY docs). Promotion blocked.
+No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for inventory reconfirmation. Inventory confirmed. Classifications retained under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for LegionOS. Classification retained under claim discipline. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
