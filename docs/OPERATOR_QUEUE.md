@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-12T02:14 UTC (Sweep-2026-12-12-607 — Inventory reconfirm + pillar re-verification)
+**Last Updated:** 2026-12-12T03:00 UTC (Sweep-2026-12-12-608 — Random selection: acoustic-token-modem)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -12,6 +12,7 @@
 - LegionOS: RESEARCH / Claim 0 reconfirmed. Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
 - ware-constant-phenomenology: RESEARCH / Claim ≤2 reconfirmed. Optional: merge pending PR for pytest CI.
 - finite-gasket-spectral-derivatives: RESEARCH / Claim ≤1 reconfirmed. Optional: continue finite exact residue checks or document open items.
+- acoustic-token-modem: RESEARCH / Claim 1 reconfirmed. Optional: implement next milestone (e.g. audio-file roundtrip) under Claim 1 discipline or expand benchmarks.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
 ## Destructive / High-Risk (none pending)
@@ -20,4 +21,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Reconfirmed live this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-12-607): Live inventory 91 reconfirmed. Phase-3 pillar trees re-verified. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-12-608): Random residual acoustic-token-modem re-audited (Claim 1, CI green). Inventory 91 reconfirmed. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
