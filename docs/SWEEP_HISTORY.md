@@ -1,3 +1,14 @@
+## 2026-12-12T02:09 UTC — YAML Repair Slice (Sweep-2026-12-12-606 / PASS-2026-12-12-606)
+* **Selected:** docs/passes/PASS-2026-10-21-489.yaml
+* **Phase:** DISCOVER → REPAIR → VERIFY → DOCUMENT → GOVERN
+* **Classification:** Maintenance. No product change. No claim elevation.
+* **Findings:** Unquoted scalars containing ':' in description, reason_selected, list items, and action fields caused ScannerError. Quoted all offending scalars. Parse now succeeds. Incremental path to CI green continues.
+* **Actions:** Quoted multiple mapping values and list items. Added PASS-2026-12-12-606. Updated HEADINGS.md. No other mutations.
+* **Residual:** ~50 remaining invalid PASS YAML files. Continue sequential repair.
+* **Evidence:** Local pyyaml.safe_load success; commit a13bf8aa6280789c3cad6733a629384bbb553aa1.
+
+Prior content retained below for continuity.
+
 ## 2026-12-12T02:00 UTC — Random Selection: finite-gasket-spectral-derivatives (Sweep-2026-12-12-605)
 * **Selected:** finite-gasket-spectral-derivatives (random.choice from 91-repo pool, seed 20261211)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
