@@ -1,0 +1,86 @@
+PASS:
+  id: PASS-2026-12-12-613
+  parent_pass: PASS-2026-11-30-797
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 2
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 1
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual RESEARCH repository lacking CLAIM_STATUS.md (btc-adl-trader); add classification file justified by tree/package evidence; persist continuation record.
+  reason_selected: Next bounded action from prior PASS-2026-11-30-797 and December sweeps; highest-value incremental closure of residual classification gap. New repo created 2026-12-11 without claim file.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory 91 repositories.
+    - CLAIM_STATUS.md present in 84 repositories prior to this pass (code search).
+    - btc-adl-trader (created 2026-12-11, updated 2026-12-11): JavaScript/TypeScript Grok App Builder workspace with src/lib/trading/* modules (RSI, portfolio, coinbase, venues, indicators, simulation), package.json test scripts present, no README.md, no prior CLAIM_STATUS.md.
+    - Structure supports experimental UI/simulation claims only; no evidence of live trading or fund movement.
+    - ADL-Governance remains Nexus state; December sweeps (611/612) reconfirmed inventory and pillars under claim discipline.
+    - Residual GAP-CLASSIFY-001 continues; ~7 repositories without CLAIM_STATUS.md after this addition.
+
+CHANGES:
+  repositories:
+    - btc-adl-trader
+    - ADL-Governance
+  files:
+    - btc-adl-trader/CLAIM_STATUS.md (created)
+    - docs/passes/PASS-2026-12-12-613.yaml (this file)
+    - docs/passes/HEADINGS.md (updated)
+  commits:
+    - btc-adl-trader: a32972c6c979d2a0ebb338af1b486e66b1de7b70
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Classification of btc-adl-trader as RESEARCH / Claim ≤1
+    - Persistent Basilisk pass record for recursive continuation
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only classification and state persistence; no product code changes)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Inventory stable at 91 under beyond-repair.
+    - btc-adl-trader is experimental App Builder trading workspace; claim-capped at ≤1.
+    - Classification gap reduced by one residual.
+    - No fabrication; evidence from live tree, package.json, and code search.
+  failures: []
+  decisions:
+    - REUSE existing governance pass and claim system; no new repository.
+    - No claim elevation beyond ≤1; no product mutations.
+    - Preserve history.
+    - Next remains residual classification or other gaps (graphs, YAML).
+
+REMAINING:
+  incomplete:
+    - Systematic classification of remaining residual repositories without CLAIM_STATUS.md.
+    - Full capability and dependency graph expansion (aegis-repo-graph locked snapshot).
+    - YAML validity repairs for governance-ci (GAP-CI-YAML-001).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit next residual RESEARCH repository lacking CLAIM_STATUS.md; add classification file if justified by README/tree evidence.
+  reason: Continue incremental closure of the same highest-value bounded gap.
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+    - Identification of remaining residuals (full list vs CLAIM_STATUS.md presence)
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=91
+    - Code search CLAIM_STATUS.md total_count=84 (pre-addition)
+    - btc-adl-trader tree inspection (package.json, src/lib/trading, no CLAIM_STATUS)
+    - Prior PASS-2026-11-30-797 and Sweep-2026-12-12-612
