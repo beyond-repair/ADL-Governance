@@ -1,3 +1,18 @@
+## 2026-12-12T14:30 UTC — Pillar Re-Verification Pass (PASS-2026-12-12-614)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
+* **Phase:** DISCOVER → LIVE CI AUDIT → DOCUMENT → PERSIST
+* **Classification:** All retain ACTIVE under claim discipline. No elevations.
+* **Findings:** 
+  - forge-aegis: CI success 2026-10-05 (run 37258127100). software / RUNNABLE SKETCH claim cap.
+  - sovereign-clean-room: CI success 2026-12-02 (run 46971817268).
+  - BlockSwarm: CI success 2026-12-02 (run 46801025793).
+  - Digital_Double_virtual_workforce: CI success 2026-12-02 (run 46934297024). High Dependabot residual retained.
+* **Actions:** Live actions_list for workflow runs on each. Updated PORTFOLIO_STATUS_REPORT.md, this history. No product code changes. No claim elevation. History preserved.
+* **Residual:** Full Phases 4-10 for residual repos open. GAP items continue. Operator-gated archives unchanged. High Dependabot escalated. Stop after governed pass. Do not loop.
+* **Evidence:** Live GitHub Actions tools. Code/CI hierarchy. No assumptions. Claim caps intact.
+
+Prior content retained below for continuity.
+
 ## 2026-12-12T14:14 UTC — Residual Classification Pass (PASS-2026-12-12-613)
 * **Selected:** btc-adl-trader (residual lacking CLAIM_STATUS.md; new 2026-12-11)
 * **Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → PERSIST
