@@ -64,7 +64,7 @@ REMAINING:
 
 NEXT:
   objective_id: GAP-AUDIT-ADL-NEXUS-488
-  action: Bounded DISCOVER + AUDIT on beyond-repair/ADL-Nexus: get_repository_tree, get_file_contents on README.md and any CI workflows, list open issues. Update classification if needed. Persist findings.
+  action: "Bounded DISCOVER + AUDIT on beyond-repair/ADL-Nexus: get_repository_tree, get_file_contents on README.md and any CI workflows, list open issues. Update classification if needed. Persist findings."
   reason: Highest recent activity among RESEARCH, central Nexus claims, synergy with Governance.
   prerequisites:
     - Direct tool access (available).
