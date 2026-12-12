@@ -12,8 +12,8 @@ STATE:
 
 OBJECTIVE:
   id: AUDIT-OPEN-ENERGY-FUSION
-  description: Perform bounded tree/function-surface audit of unassigned RESEARCH repo Open-Energy-Fusion; document presence of src/energyos modules without inventing cluster or claim_cap; persist this pass.
-  reason_selected: Highest-value next slice per prior NEXT: one unassigned name for tree audit; Open-Energy-Fusion has substantial layout and claim-capped README.
+  description: "Perform bounded tree/function-surface audit of unassigned RESEARCH repo Open-Energy-Fusion; document presence of src/energyos modules without inventing cluster or claim_cap; persist this pass."
+  reason_selected: "Highest-value next slice per prior NEXT: one unassigned name for tree audit; Open-Energy-Fusion has substantial layout and claim-capped README."
 
 DISCOVERY:
   findings:
