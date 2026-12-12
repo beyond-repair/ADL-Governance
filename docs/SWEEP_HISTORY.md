@@ -1,3 +1,14 @@
+## 2026-12-12T03:00 UTC — Random Selection: acoustic-token-modem (Sweep-2026-12-12-608)
+* **Selected:** acoustic-token-modem (random.choice from 91-repo pool)
+* **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + CI) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** RESEARCH / Claim level 1 (reconfirmed). Experimental acoustic modem for direct machine-token transmission via FSK simulation. No hardware validation.
+* **Findings:** Live recursive tree confirmed: README.md (detailed with claim cap, quick start, phases M0-M12), CLAIM_STATUS.md (Claim 1, forbidden list with UNSUPPORTED tokens), GOVERNANCE.md, docs/ (ARCHITECTURE, BENCHMARKS, ERROR_CORRECTION, PACKET_FORMAT, PROTOCOL, RESEARCH, SECURITY, SIGNAL_MODEL), src/acoustic_token_modem/ (channel, coding, demodulation, metrics, modulation with FSK implemented, protocol, tokenizer), tests/ (multiple unit tests including roundtrip), experiments/ (baseline_fsk.py implemented, others stubs), .github/workflows/pytest.yml, pyproject.toml, LICENSE present. Latest CI run 37066282622 success on main. No critical CI failures. No unsupported claims (hardware/novelty/bitrate explicitly capped). Placeholders for PSK/QAM/OFDM/hardware intentional.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, GOVERNANCE), actions_list (workflow runs success). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. No claim elevation. History preserved. No destructive actions.
+* **Residual:** Open milestones (M4+ audio, M10 hardware, OFDM etc.) remain within Claim 1. GAP-CLASSIFY-001 continues. Next residual ready.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. Claim tokens preserved. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-12T02:14 UTC — Inventory Reconfirm + Pillar Re-Verification (Sweep-2026-12-12-607)
 * **Selected:** Full portfolio inventory + mandatory Phase-3 pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
 * **Phase:** DISCOVER → VERIFY (live search + trees) → DOCUMENT → GOVERN → RE-AUDIT
