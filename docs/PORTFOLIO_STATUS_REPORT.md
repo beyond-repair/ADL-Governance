@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-12T02:14 UTC (Sweep-2026-12-12-607 — Full inventory reconfirm + Phase-3 pillar re-verification)
+**Last Updated:** 2026-12-12T03:00 UTC (Sweep-2026-12-12-608 — Random selection: acoustic-token-modem)
 
 **Account:** beyond-repair
 
@@ -20,7 +20,7 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples: finite-gasket-spectral-derivatives (Claim ≤ 1), ware-constant-phenomenology (Claim ≤ 2), LegionOS (Claim 0), btc-adl-trader (Claim 0).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples: acoustic-token-modem (Claim 1, FSK sim only), finite-gasket-spectral-derivatives (Claim ≤ 1), ware-constant-phenomenology (Claim ≤ 2), LegionOS (Claim 0), btc-adl-trader (Claim 0).
 
 **SUPERSEDED:** Historical variants (clear successors retained). ... (retained)
 
@@ -39,9 +39,9 @@ GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Incremental repair continues.
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
+No critical CI failures on reviewed pillars or selected residual. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed. Inventory 91 reconfirmed. Pillar status stable. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed. Inventory 91 reconfirmed. Pillar status stable. Selected residual (acoustic-token-modem) re-audited under Claim 1. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
