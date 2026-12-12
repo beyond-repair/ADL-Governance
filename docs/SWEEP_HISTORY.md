@@ -1,3 +1,14 @@
+## 2026-12-12T04:07 UTC — YAML Repair Slice (Sweep-2026-12-12-610 / PASS-2026-12-12-610)
+* **Selected:** docs/passes/PASS-2026-10-27-563.yaml
+* **Phase:** DISCOVER → REPAIR → VERIFY → DOCUMENT → GOVERN
+* **Classification:** Maintenance. No product change. No claim elevation.
+* **Findings:** Unquoted scalars containing ':' in description and reason_selected caused ScannerError. Quoted offending scalars. Parse now succeeds. Incremental path to CI green continues. ~52 fails remain.
+* **Actions:** Quoted mapping values. Added PASS-2026-12-12-610. Updated HEADINGS.md. No other mutations.
+* **Residual:** Remaining invalid PASS YAML files. Continue sequential repair.
+* **Evidence:** Local pyyaml.safe_load success; commit 3010b03a7251b8c73379403641b2fdb3d0800ca0.
+
+Prior content retained below for continuity.
+
 ## 2026-12-12T03:07 UTC — YAML Repair Slice (Sweep-2026-12-12-609 / PASS-2026-12-12-609)
 * **Selected:** docs/passes/PASS-2026-10-23-513.yaml
 * **Phase:** DISCOVER → REPAIR → VERIFY → DOCUMENT → GOVERN
