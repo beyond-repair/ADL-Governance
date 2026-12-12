@@ -1,3 +1,14 @@
+## 2026-12-12T02:00 UTC — Random Selection: finite-gasket-spectral-derivatives (Sweep-2026-12-12-605)
+* **Selected:** finite-gasket-spectral-derivatives (random.choice from 91-repo pool, seed 20261211)
+* **Phase:** SELECT → DISCOVER → AUDIT (live tree + files) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** RESEARCH / Claim ≤ 1 (reconfirmed). Finite discrete kernel identities. No continuum, no selected W, no force/thrust.
+* **Findings:** Live recursive tree confirmed: extensive README with locked mathematical derivations (Gamma_loop, power series remainder, hypergeometric, free mult(6) etc.), CLAIM_STATUS.md (detailed claim table with many finite exact computations for residue conditions), COMPLETION_LOG.md, scripts/ (CLI, check_*.py, C residue walkers, spectral_derivatives.py), tests/ (test_cli.py, test_spectral_derivatives.py), .github/workflows/kernel.yml (pytest on Python 3.11), pyproject.toml, LICENSE present. CI observed success historically. No undefined/undocumented components relative to claim scope. No critical CI failures. No unsupported claims (continuum/force explicitly forbidden). Dependency on sierpinski-geometry-045 for graph constructor noted. Inventory 91 reconfirmed.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. No claim elevation. History preserved. No destructive actions.
+* **Residual:** Open mathematical items (exact h_n for all n, residue conjecture for larger k) remain within Claim ≤ 1. GAP-CLASSIFY-001 continues. Next residual ready.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. Claim tokens preserved. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-11T20:30 UTC — YAML Repair Slice (Sweep-2026-12-11-604 / PASS-2026-12-11-601)
 * **Selected:** docs/passes/PASS-2026-10-21-488.yaml
 * **Phase:** DISCOVER → REPAIR → VERIFY → DOCUMENT → GOVERN
