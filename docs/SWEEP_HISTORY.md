@@ -1,3 +1,18 @@
+## 2026-12-13T14:30 UTC — Mandatory Live Verification Sweep (Sweep-2026-12-13-005)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
+* **Phase:** DISCOVER → LIVE VERIFICATION (CI, tests, docs, security indicators) → CLASSIFY → DOCUMENT → GOVERN
+* **Classification:** All four ACTIVE / software claim. Termination conditions MET for ACTIVE class under claim discipline.
+* **Findings:** 
+  - forge-aegis: CI success (run 37258127100), tests present, claim-capped README/CLAIM_STATUS.md.
+  - sovereign-clean-room: CI success (run 46971817268), pytest suite, offline substrate claim-capped.
+  - BlockSwarm: CI success (run 46801025793), Foundry tests, AI-advises-only invariant preserved.
+  - Digital_Double_virtual_workforce: CI success (run 46934297024), Python core + tests, high Dependabot residual noted.
+* **Actions:** Live search_repositories (total 91), get_repository_tree / get_file_contents on pillars, actions_list for CI runs. Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No product code changes. No claim elevation. History preserved.
+* **Residual:** Full Phases 4-10 for other residual repos open. GAP items continue. Operator-gated archives unchanged. Stop after governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Claim caps intact.
+
+Prior content retained below for continuity.
+
 ## 2026-12-13T14:00 UTC — Random Residual Sweep (Sweep-2026-12-13-004)
 * **Selected:** Open-Energy-Fusion (random.choice from 91-repo pool, seed 20261213)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
