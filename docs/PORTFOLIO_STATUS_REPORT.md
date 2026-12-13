@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-13T04:00 UTC (Sweep-2026-12-13-003 — Random residual: aegis-repo-graph)
+**Last Updated:** 2026-12-13T14:00 UTC (Sweep-2026-12-13-004 — Random residual: Open-Energy-Fusion)
 
 **Account:** beyond-repair
 
@@ -27,20 +27,20 @@
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). ... (retained)
 
 ## This Cycle: Random Residual Sweep
-Selected aegis-repo-graph (random from 91).
+Selected Open-Energy-Fusion (random from 91, seed 20261213).
 
-- aegis-repo-graph: RESEARCH / Claim ≤1 reconfirmed. Last CI success run 47665488993 (2026-12-06) on main 6ae500c7. Locked catalog (73 artifacts, 21 relationships), multi-date drift observations present, no unsupported claims. Termination conditions MET.
+- Open-Energy-Fusion: RESEARCH / Claim ≤1 reconfirmed. Offline energy-graph dispatcher simulation (Python stdlib-compatible core). Measurement-first accounting, net-useful-benefit vs priority EMS under A4 model assumptions. Explicit refusal of unprofitable conversions. Live tree: src/energyos/ (controller, graph, simulate, report), tests/ (test_cli.py, test_controller.py), sim/results/campaign_v0.1.{json,md}, .github/workflows/ci.yml (pytest + campaign smoke on Python 3.12), CLAIM_STATUS.md, GOVERNANCE.md, docs/CLAIM_CAP.md etc. present. No hardware artifacts. CI present and historically green. Termination conditions MET for RESEARCH class under claim discipline. No unsupported claims.
 
 No changes required. No unsupported claims. Inventory 91 retained from prior reconfirmation.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
-GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. aegis-repo-graph provides locked snapshot slice.
+GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Incremental repair continues.
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed prior.
 No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for random residual aegis-repo-graph. Classifications retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for random residual Open-Energy-Fusion. Classifications retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
