@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-13T21:01 UTC (Sweep-2026-12-13-022 — Residual SUPERSEDED: digital-double-mobile)
+**Last Updated:** 2026-12-13T21:08 UTC (Sweep-2026-12-13-023 — YAML Schema Repair: PASS-516)
 
 **Account:** beyond-repair
 
@@ -26,21 +26,19 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims).
 
-## This Cycle: Residual SUPERSEDED Sweep — digital-double-mobile
-Live verification performed on residual repository digital-double-mobile:
-- **Classification:** SUPERSEDED / Claim 0 (reconfirmed). Offline FastAPI in-memory tasks + Vite React pixel shell as Claim-0 runnable hygiene only. Explicit non-claims (not canonical product, no live cloud models, no production DB, not mobile app release). Successor declared: Digital_Double_virtual_workforce. SUPERSEDED.md + CLAIM_STATUS.md present. Guard script + CI workflow enforce banners and .env absence. Tests (pytest) and build documented.
-- Secret scanning residual (historical .env) and Dependabot residuals noted for operator. Empty stubs non-gates.
+## This Cycle: YAML Schema Repair — PASS-2026-10-24-516
+Restructured docs/passes/PASS-2026-10-24-516.yaml from flat/miskeyed to nested PASS.id schema. Checker now advances past it. Next fail is PASS-2026-10-28-587.yaml (unquoted colon).
 
-No changes required to product code. No unsupported claims. Inventory 91 retained. Classification SUPERSEDED reconfirmed under claim discipline.
+No product code changes. No unsupported claims. Inventory 91 retained. GAP-CI-YAML-001 advanced incrementally.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
-GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Incremental repair continues.
+GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues (516 fixed this cycle).
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-No critical CI failures on reviewed pillars or this residual. Full Phase 4-10 for residual repositories remain open.
+No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for residual digital-double-mobile. Classification SUPERSEDED retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for YAML repair slice. PASS-516 fixed and verified locally. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
