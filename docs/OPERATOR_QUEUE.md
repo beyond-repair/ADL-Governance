@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-13T20:00 UTC (Sweep-2026-12-13-015 — Random Residual: DevelopTool-Unified-Dev-Environment)
+**Last Updated:** 2026-12-13T20:08 UTC (Sweep-2026-12-13-020 — YAML repair of PASS-2026-10-28-582)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because ~51 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Two earliest repaired in PASS-2026-12-13-001. Next: continue incremental repair of remaining earliest failing files.
+- GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Three earliest repaired (PASS-2026-10-24-515, PASS-2026-10-27-564, PASS-2026-10-28-582). Next: continue incremental repair of remaining earliest failing files.
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related glob / minimatch family. Operator review recommended; non-critical for CI green status. Reconfirmed this cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - btc-adl-trader: RESEARCH / Claim ≤ 1. CLAIM_STATUS.md added in prior pass. Optional: add README.md, basic CI workflow under Claim ≤1 discipline.
@@ -21,7 +21,7 @@
 - FortiTrade_Multi-Strategy: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI structure historically green, CLAIM_STATUS.md, no profit/live claim). Optional: operator decision on GitHub archive flag (currently false).
 - CFT-v3.0: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, claim-capped README/scope/citation, GitHub archived=true, no unsupported claims). No further action (already terminal). Optional: none.
 - automate_passive_income: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, empty by design, CLAIM_STATUS.md, ARCHIVED.md, no unsupported claims). No further action (empty stub). Optional: operator decision on GitHub archive flag (currently false).
-- DevelopTool-Unified-Dev-Environment: ARCHIVED / Claim 0 reconfirmed this cycle. Termination conditions MET (docs, surface tests, claim-capped CLAIM_STATUS.md/ARCHIVED.md, documented defects left historical, no unsupported claims). No further action. Optional: operator decision on GitHub archive flag (currently false).
+- DevelopTool-Unified-Dev-Environment: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, surface tests, claim-capped CLAIM_STATUS.md/ARCHIVED.md, documented defects left historical, no unsupported claims). No further action. Optional: operator decision on GitHub archive flag (currently false).
 - Pillar repos (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): ACTIVE reconfirmed prior cycle with green CI structure, tests, and claim-capped docs. No new actions required. Optional: operator review of Dependabot residuals on Digital_Double_virtual_workforce.
 - All prior optional archive flag and termination items remain operator-gated only. No new escalations this cycle.
 
@@ -31,4 +31,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-015): Random residual sweep completed for DevelopTool-Unified-Dev-Environment. ARCHIVED with claim-capped docs. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-020): Incremental YAML repair completed for PASS-2026-10-28-582. Quotes added for colon-containing scalars. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
