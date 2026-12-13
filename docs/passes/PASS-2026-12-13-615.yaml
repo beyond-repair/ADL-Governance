@@ -1,0 +1,85 @@
+PASS:
+  id: PASS-2026-12-13-615
+  parent_pass: PASS-2026-12-13-614
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 2
+  capabilities_known: prior + Sovereign-OS classification
+  capabilities_verified: prior
+  gaps_remaining: 4 (CLAIM_STATUS residuals)
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual RESEARCH repository lacking CLAIM_STATUS.md (Sovereign-OS); add classification file justified by tree/README/RESEARCH.md evidence; persist continuation record.
+  reason_selected: Exact NEXT from PASS-2026-12-13-614; highest-value incremental residual classification gap. Public non-archived residual chosen.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; inventory stable at 91 repositories.
+    - Prior residual list: AEGIS-Project-Nehemiah-, Sovereign-OS, fantom_trading_bot_2, os-family-constitution-map; CFT-v3.0 archived.
+    - Sovereign-OS: public RESEARCH repo; README and RESEARCH.md explicitly claim level 0 / architectural constitution + schema stubs only; no executable control-plane, runtime, or capital kernel; tree confirms docs + empty package directories.
+    - No CLAIM_STATUS.md prior to this pass.
+    - Residual GAP-CLASSIFY-001 continues; 4 remaining after this addition.
+
+CHANGES:
+  repositories:
+    - Sovereign-OS
+    - ADL-Governance
+  files:
+    - Sovereign-OS/CLAIM_STATUS.md (created)
+    - docs/passes/PASS-2026-12-13-615.yaml (this file)
+  commits:
+    - Sovereign-OS: 23b9c88243afd68cf7106fe06f12c83a2cfe7af5
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Classification of Sovereign-OS as RESEARCH / Claim Level 0
+    - Persistent Basilisk pass record for recursive continuation
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only classification and state persistence; no product code changes)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation, history preserved, operator boundaries intact)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Inventory stable at 91 under beyond-repair.
+    - Sovereign-OS is claim-capped architectural constitution (level 0); no implemented control plane.
+    - Classification gap reduced by one residual.
+    - No fabrication; evidence from live tree, README.md, RESEARCH.md, GOVERNANCE.md.
+  failures:
+    - none
+  decisions:
+    - REUSE existing governance pass and claim system; no new repository.
+    - No claim elevation beyond 0; no product mutations.
+    - Preserve history.
+    - Next remains residual classification of remaining 4.
+
+REMAINING:
+  incomplete:
+    - Systematic classification of remaining residual repositories without CLAIM_STATUS.md (AEGIS-Project-Nehemiah-, fantom_trading_bot_2, os-family-constitution-map; CFT-v3.0 archived).
+    - Full capability and dependency graph expansion (aegis-repo-graph locked snapshot).
+    - YAML validity repairs for governance-ci (GAP-CI-YAML-001 and successors).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit next residual RESEARCH repository lacking CLAIM_STATUS.md (prefer non-archived: fantom_trading_bot_2, os-family-constitution-map, or AEGIS-Project-Nehemiah-); add classification file if justified by README/tree evidence.
+  reason: Continue incremental closure of the same highest-value bounded gap.
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+    - Confirmation remaining residuals still lack the file
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=91
+    - Sovereign-OS tree + README.md + RESEARCH.md + GOVERNANCE.md inspection
+    - Prior PASS-2026-12-13-614
+    - Commit 23b9c88243afd68cf7106fe06f12c83a2cfe7af5 on Sovereign-OS
