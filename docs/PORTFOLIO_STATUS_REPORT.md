@@ -1,15 +1,15 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-13T03:15 UTC (Sweep-2026-12-13-002 — Pillar Phase-3 reconfirmation)
+**Last Updated:** 2026-12-13T04:00 UTC (Sweep-2026-12-13-003 — Random residual: aegis-repo-graph)
 
 **Account:** beyond-repair
 
-**Live Inventory:** 91 repositories (search total_count=91, incomplete_results=false; reconfirmed live this cycle)
+**Live Inventory:** 91 repositories (search total_count=91, incomplete_results=false; reconfirmed live prior cycle)
 
 **Governing Source:** ADL-Governance
 
 ## Inventory Summary
-* Total: 91 (live GitHub search confirmed this cycle)
+* Total: 91 (live GitHub search confirmed prior cycle)
 * GitHub archived flag: only CFT-v3.0
 * All others non-archived
 * Classifications from prior registry retained; no unsupported elevations
@@ -20,30 +20,27 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples: acoustic-token-modem (Claim 1, FSK sim only), finite-gasket-spectral-derivatives (Claim ≤ 1), ware-constant-phenomenology (Claim ≤ 2), LegionOS (Claim 0), btc-adl-trader (Claim ≤ 1, experimental App Builder trading workspace; CLAIM_STATUS.md added prior pass), Open-Energy-Fusion (Claim ≤ 1, specification + simulation only; CI green, tests present, termination met).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples: acoustic-token-modem (Claim 1, FSK sim only), finite-gasket-spectral-derivatives (Claim ≤ 1), ware-constant-phenomenology (Claim ≤ 2), LegionOS (Claim 0), btc-adl-trader (Claim ≤ 1, experimental App Builder trading workspace; CLAIM_STATUS.md added prior pass), Open-Energy-Fusion (Claim ≤ 1, specification + simulation only; CI green, tests present, termination met), aegis-repo-graph (Claim ≤1, locked 2026-09-04 Artifact Graph snapshot validator; CI green, tests present, CLAIM_STATUS.md present, termination conditions MET).
 
 **SUPERSEDED:** Historical variants (clear successors retained). Example prior cycle: SEEM-Cognitive_Microservice (Claim 0, successor sovereign-clean-room; CI green, tests present, CLAIM_STATUS.md declares SUPERSEDED, termination conditions MET). ... (retained)
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). ... (retained)
 
-## This Cycle: Phase-3 Pillar Re-Verification
-Mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
+## This Cycle: Random Residual Sweep
+Selected aegis-repo-graph (random from 91).
 
-- forge-aegis: Last CI success run 37258127100 (2026-10-05) on main e7188d5. software / RUNNABLE SKETCH claim cap retained. No releases/tags observed.
-- sovereign-clean-room: Last CI success run 46971817268 (2026-12-02) on main 97672b8. ACTIVE retained. No critical failures.
-- BlockSwarm: Last CI success run 46801025793 (2026-12-02) on main ec35d43. ACTIVE retained. Foundry green.
-- Digital_Double_virtual_workforce: Last CI success run 46934297024 (2026-12-02) on main 1905d2f. ACTIVE retained. High Dependabot residual (cross-spawn and family) reconfirmed, non-blocking for CI green.
+- aegis-repo-graph: RESEARCH / Claim ≤1 reconfirmed. Last CI success run 47665488993 (2026-12-06) on main 6ae500c7. Locked catalog (73 artifacts, 21 relationships), multi-date drift observations present, no unsupported claims. Termination conditions MET.
 
-No changes required. No unsupported claims. Inventory 91 reconfirmed.
+No changes required. No unsupported claims. Inventory 91 retained from prior reconfirmation.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
-GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
+GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. aegis-repo-graph provides locked snapshot slice.
 GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Incremental repair continues.
-High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
+High Dependabot residual on Digital_Double_virtual_workforce reconfirmed prior.
+No critical CI failures on reviewed. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for Phase-3 pillars. Inventory 91 reconfirmed. Classifications retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for random residual aegis-repo-graph. Classifications retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
-Prior content retained in history. Inventory and pillar status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
+Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
