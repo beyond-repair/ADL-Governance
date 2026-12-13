@@ -1,3 +1,14 @@
+## 2026-12-13T23:00 UTC — Residual ACTIVE Sweep (Sweep-2026-12-13-026)
+* **Selected:** sovereign-clean-room (random from portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + status + CI) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** ACTIVE / Claim ≤ 1 (reconfirmed). Offline cognitive substrate / runnable sketch. Explicit non-claims (not a mind, decorative bars not measurements, network_access=FALSE). CLAIM_STATUS.md present confirming termination MET. CI green (last Python tests successful).
+* **Findings:** Live recursive tree confirmed (core/*.py modules for CLI, memory, ledger, VSA, memskill, physics, etc.; tests/; docs/; .github/workflows/python-tests.yml). README.md with ACTIVE badge, quick start, non-claims. CLAIM_STATUS.md documents evidence and allowed claims (≤1). No critical issues, no unsupported claims. Termination conditions MET for ACTIVE class under claim discipline.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow), web search for CI status. No product code changes (pillar hygiene only). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No claim elevation. History preserved.
+* **Residual:** Full Phases 4-10 for other residual repos open. GAP items continue. Operator-gated items (archive flag) unchanged. Stop after governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Claim caps intact.
+
+Prior content retained below for continuity.
+
 ## 2026-12-13T22:30 UTC — Residual ARCHIVED Sweep (Sweep-2026-12-13-025)
 * **Selected:** Agent-Snake (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + status) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
