@@ -1,9 +1,10 @@
-id: PASS-2026-10-24-516
-sweep: 516
-PASS: RECONSTRUCT-PRINCIPAL-AGENT-ENTRY
-parent_pass: PASS-2026-10-24-515
-timestamp: "2026-10-24T17:05:00Z"
-objective_id: reconstruct-before-next-slice
+PASS:
+  id: PASS-2026-10-24-516
+  parent_pass: PASS-2026-10-24-515
+  sweep: 516
+  type: RECONSTRUCT-PRINCIPAL-AGENT-ENTRY
+  timestamp: "2026-10-24T17:05:00Z"
+  objective_id: reconstruct-before-next-slice
 STATE:
   global_status: ACTIVE-INCREMENTAL
   repositories_scanned: 83
