@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-13T20:08 UTC (Sweep-2026-12-13-020 — YAML repair of PASS-2026-10-28-582)
+**Last Updated:** 2026-12-13T20:15 UTC (Sweep-2026-12-13-021 — Residual Classification: Sovereign-OS)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -10,6 +10,7 @@
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - btc-adl-trader: RESEARCH / Claim ≤ 1. CLAIM_STATUS.md added in prior pass. Optional: add README.md, basic CI workflow under Claim ≤1 discipline.
 - LegionOS: RESEARCH / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests for docs, CI structure, claim-capped CLAIM_STATUS.md, no unsupported claims). Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
+- Sovereign-OS: RESEARCH / Claim 0 reconfirmed this cycle. Termination conditions MET (docs, tests for docs, CI structure, claim-capped CLAIM_STATUS.md/RESEARCH.md, no unsupported claims). Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
 - ware-constant-phenomenology: RESEARCH / Claim ≤2 reconfirmed. Optional: merge pending PR for pytest CI.
 - finite-gasket-spectral-derivatives: RESEARCH / Claim ≤1 reconfirmed. Optional: continue finite exact residue checks or document open items.
 - acoustic-token-modem: RESEARCH / Claim 1 reconfirmed. Optional: implement next milestone (e.g. audio-file roundtrip) under Claim 1 discipline or expand benchmarks.
@@ -31,4 +32,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-020): Incremental YAML repair completed for PASS-2026-10-28-582. Quotes added for colon-containing scalars. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-021): Residual classification of Sovereign-OS completed (RESEARCH/Claim 0 reconfirmed). Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
