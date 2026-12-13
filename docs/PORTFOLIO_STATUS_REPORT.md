@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-13T16:30 UTC (Sweep-2026-12-13-008 — Random residual sweep of LegionOS)
+**Last Updated:** 2026-12-13T17:00 UTC (Sweep-2026-12-13-009 — Random residual sweep of FortiTrade_Multi-Strategy)
 
 **Account:** beyond-repair
 
@@ -24,10 +24,10 @@
 
 **SUPERSEDED:** Historical variants (clear successors retained). Example: SEEM-Cognitive_Microservice (Claim 0, successor sovereign-clean-room).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green).
 
-## This Cycle: Random Residual Sweep (LegionOS)
-- **LegionOS**: RESEARCH / Claim 0. Unvalidated concept sketch for a 5-layer holarchy (Founder/Builder/Growth/Operations/Agent Factory). Docs-only tree with architecture notes, intended interfaces, threat model, and open questions. Docs-presence CI only (pytest on existence). No implementation of brains, Knowledge Graph, sandbox, billing, or measured MVA. No autonomy, profitability, or production claims. Termination conditions MET for RESEARCH class under claim discipline. No product code changes required.
+## This Cycle: Random Residual Sweep (FortiTrade_Multi-Strategy)
+- **FortiTrade_Multi-Strategy**: ARCHIVED / Claim 0. Historical TradingView Pine + local decision webhook sketch. Claim-0 runnable (CSV backtest demo, FastAPI webhook, pytest CI green). Not a live trading product, no profit claim, no exchange integration. Termination conditions MET for ARCHIVED class under claim discipline. No product code changes required. GitHub archive flag remains operator-only.
 
 No changes required to product code. No unsupported claims. Inventory 91 retained.
 
@@ -36,9 +36,9 @@ GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Incremental repair continues.
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-No critical CI failures on reviewed pillars or this research sketch. Full Phase 4-10 for residual repositories remain open.
+No critical CI failures on reviewed pillars or this archived sketch. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for random residual LegionOS. Classification RESEARCH retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for random residual FortiTrade_Multi-Strategy. Classification ARCHIVED retained. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
