@@ -1,0 +1,82 @@
+PASS:
+  id: PASS-2026-12-13-020
+  parent_pass: PASS-2026-12-13-001
+
+STATE:
+  global_status: RECONSTRUCTED
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior + YAML hygiene
+  capabilities_verified: prior
+  gaps_remaining: many (YAML remaining ~50, residual classifications, graphs)
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE-2
+  description: Incremental repair of next earliest failing PASS YAML (PASS-2026-10-28-582.yaml) by quoting scalars containing ':'.
+  reason_selected: Continues highest-value next from prior PASS-2026-12-13-001 and OPERATOR_QUEUE GAP-CI-YAML-001; restores checker path for this file.
+
+DISCOVERY:
+  findings:
+    - PASS-2026-10-28-582.yaml failed yaml.safe_load due to unquoted reason_selected starting with 'Highest-value next slice:' and list items with ':' (e.g. 'README:').
+    - Quoted the affected scalars; file now parses as nested PASS schema.
+    - Commit a56852ce created.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-28-582.yaml
+    - docs/passes/PASS-2026-12-13-020.yaml
+    - docs/OPERATOR_QUEUE.md
+    - docs/SWEEP_HISTORY.md
+    - docs/passes/HEADINGS.md
+  commits:
+    - a56852ce3a83ad6c1213f963e432bb79058c639f
+    - this commit
+  capabilities_added_or_changed:
+    - Pass YAML hygiene: one additional historical failure repaired.
+
+VERIFICATION:
+  tests_run:
+    - local yaml.safe_load on repaired file: PASS
+    - full check_passes.py: still FAIL on remaining (expected, ~50 left)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no destructive rewrite)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted ':' in both top-level scalars and list items is a common failure mode.
+    - Quoting the full scalar value is a safe, meaning-preserving repair.
+  failures:
+    - none in this slice
+  decisions:
+    - Continue incremental quoting; do not attempt bulk rewrite.
+    - Preserve original semantic content.
+
+REMAINING:
+  incomplete:
+    - ~50 remaining YAML failures
+    - Residual classifications continue
+    - Full graphs
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CI-YAML-003
+  action: Continue incremental quoting of next earliest failing PASS YAML files (e.g. PASS-2026-10-28-587.yaml or subsequent that fail parse).
+  reason: Completes the CI green path for governance checker; high leverage for persistent memory integrity.
+  prerequisites:
+    - This pass committed
+    - GitHub write access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local yaml.safe_load verification
+    - Commit a56852ce
+    - Parent PASS-2026-12-13-001
