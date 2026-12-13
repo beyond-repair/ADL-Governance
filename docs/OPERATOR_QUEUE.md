@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-13T22:05 UTC (Sweep-2026-12-13-024 — Residual SUPERSEDED Sweep: new-program-1.01)
+**Last Updated:** 2026-12-13T22:30 UTC (Sweep-2026-12-13-025 — Residual ARCHIVED Sweep: Agent-Snake)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -17,7 +17,8 @@
 - Open-Energy-Fusion: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green, no unsupported claims). Optional: further simulation scenarios under Claim ≤1 or operator decision on next research direction.
 - SEEM-Cognitive_Microservice: SUPERSEDED / Claim 0 reconfirmed. Termination conditions MET (docs, tests, CI green, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
 - **digital-double-mobile:** SUPERSEDED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI guard, successor declared, claim-capped CLAIM_STATUS.md/SUPERSEDED.md, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false) after secret rotation/revoke of historical .env credentials. Dependabot residuals noted.
-- **new-program-1.01:** SUPERSEDED / Claim 0 reconfirmed this cycle. Termination conditions MET (docs/CLAIM_STATUS.md, early sketch files preserved, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
+- **new-program-1.01:** SUPERSEDED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs/CLAIM_STATUS.md, early sketch files preserved, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
+- **Agent-Snake:** ARCHIVED / Claim 0 reconfirmed this cycle. Termination conditions MET (docs/CLAIM_STATUS.md/ARCHIVED.md, early AutoGPT sketch files preserved, no product claims). Optional: operator decision on GitHub archive flag (currently false).
 - aegis-repo-graph: RESEARCH / Claim ≤1 reconfirmed. Termination conditions MET (docs, tests, CI green, CLAIM_STATUS.md present, no unsupported claims). Optional: operator decision on expanding locked catalog (currently operator-only).
 - adl-function-census: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI structure, claim-capped README, no unsupported claims). Optional: add CLAIM_STATUS.md for consistency or operator decision on re-locking snapshot (currently locked 2026-09-05).
 - quantum_A.I._optimization.py: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green on 3.10/3.11, CLAIM_STATUS.md, no quantum-advantage claim). Optional: operator decision on GitHub archive flag (currently false).
@@ -34,4 +35,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Historical secret scanning alert on digital-double-mobile noted for operator rotation/revoke. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-024): Residual SUPERSEDED re-audit of new-program-1.01 completed. Termination MET. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-025): Residual ARCHIVED re-audit of Agent-Snake completed. Termination MET. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
