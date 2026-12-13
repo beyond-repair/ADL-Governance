@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-13T21:08 UTC (Sweep-2026-12-13-023 — YAML Schema Repair: PASS-516)
+**Last Updated:** 2026-12-13T22:05 UTC (Sweep-2026-12-13-024 — Residual SUPERSEDED Sweep: new-program-1.01)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). PASS-2026-10-24-516 repaired this cycle (nested schema). Next: repair PASS-2026-10-28-587.yaml (unquoted colon).
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). PASS-2026-10-24-516 repaired prior cycle (nested schema). Next: repair PASS-2026-10-28-587.yaml (unquoted colon).
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related glob / minimatch family. Operator review recommended; non-critical for CI green status. Reconfirmed this cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - btc-adl-trader: RESEARCH / Claim ≤ 1. CLAIM_STATUS.md added in prior pass. Optional: add README.md, basic CI workflow under Claim ≤1 discipline.
@@ -17,6 +17,7 @@
 - Open-Energy-Fusion: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green, no unsupported claims). Optional: further simulation scenarios under Claim ≤1 or operator decision on next research direction.
 - SEEM-Cognitive_Microservice: SUPERSEDED / Claim 0 reconfirmed. Termination conditions MET (docs, tests, CI green, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
 - **digital-double-mobile:** SUPERSEDED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI guard, successor declared, claim-capped CLAIM_STATUS.md/SUPERSEDED.md, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false) after secret rotation/revoke of historical .env credentials. Dependabot residuals noted.
+- **new-program-1.01:** SUPERSEDED / Claim 0 reconfirmed this cycle. Termination conditions MET (docs/CLAIM_STATUS.md, early sketch files preserved, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
 - aegis-repo-graph: RESEARCH / Claim ≤1 reconfirmed. Termination conditions MET (docs, tests, CI green, CLAIM_STATUS.md present, no unsupported claims). Optional: operator decision on expanding locked catalog (currently operator-only).
 - adl-function-census: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI structure, claim-capped README, no unsupported claims). Optional: add CLAIM_STATUS.md for consistency or operator decision on re-locking snapshot (currently locked 2026-09-05).
 - quantum_A.I._optimization.py: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green on 3.10/3.11, CLAIM_STATUS.md, no quantum-advantage claim). Optional: operator decision on GitHub archive flag (currently false).
@@ -33,4 +34,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Historical secret scanning alert on digital-double-mobile noted for operator rotation/revoke. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-023): YAML schema repair of PASS-2026-10-24-516 completed (nested PASS.id). Checker progresses. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-024): Residual SUPERSEDED re-audit of new-program-1.01 completed. Termination MET. Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
