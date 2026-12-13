@@ -1,0 +1,89 @@
+PASS:
+  id: PASS-2026-12-13-614
+  parent_pass: PASS-2026-12-12-613
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 2
+  capabilities_known: prior + census tool classification
+  capabilities_verified: prior
+  gaps_remaining: 5 (CLAIM_STATUS residuals)
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual RESEARCH repository lacking CLAIM_STATUS.md (adl-function-census); add classification file justified by tree/README evidence; persist continuation record.
+  reason_selected: Exact NEXT from PASS-2026-12-12-613; highest-value incremental residual classification gap. Identified 6 missing via inventory vs code search diff.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory 91 repositories.
+    - CLAIM_STATUS.md present in 85 repositories (code search total_count=85).
+    - Missing: AEGIS-Project-Nehemiah-, CFT-v3.0 (archived, read-only), Sovereign-OS, adl-function-census, fantom_trading_bot_2, os-family-constitution-map.
+    - adl-function-census: RESEARCH governance census tool; deterministic checker over locked 2026-09-05 snapshot (57/68); no network, pytest/CI present; README already claim-capped ≤1; no CLAIM_STATUS.md prior.
+    - CFT-v3.0 is archived (403 on write).
+    - Residual GAP-CLASSIFY-001 continues; 5 remaining after this addition.
+
+CHANGES:
+  repositories:
+    - adl-function-census
+    - ADL-Governance
+  files:
+    - adl-function-census/CLAIM_STATUS.md (created)
+    - docs/passes/PASS-2026-12-13-614.yaml (this file)
+    - docs/passes/HEADINGS.md (updated)
+  commits:
+    - adl-function-census: f1e1c3959bb18d48d13e22d3c04d7a48c116922f
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Classification of adl-function-census as RESEARCH / Claim ≤1
+    - Persistent Basilisk pass record for recursive continuation
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only classification and state persistence; no product code changes)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (no claim elevation, history preserved, operator boundaries intact)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Inventory stable at 91 under beyond-repair.
+    - adl-function-census is claim-capped deterministic census checker; no live crawler.
+    - Classification gap reduced by one residual.
+    - No fabrication; evidence from live tree, README, code search, and inventory diff.
+  failures:
+    - CFT-v3.0 write blocked by archived status (expected; operator-only unarchive).
+  decisions:
+    - REUSE existing governance pass and claim system; no new repository.
+    - No claim elevation beyond ≤1; no product mutations.
+    - Preserve history.
+    - Next remains residual classification of remaining 5.
+
+REMAINING:
+  incomplete:
+    - Systematic classification of remaining residual repositories without CLAIM_STATUS.md (AEGIS-Project-Nehemiah-, Sovereign-OS, fantom_trading_bot_2, os-family-constitution-map; CFT-v3.0 archived).
+    - Full capability and dependency graph expansion (aegis-repo-graph locked snapshot).
+    - YAML validity repairs for governance-ci (GAP-CI-YAML-001).
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit next residual RESEARCH repository lacking CLAIM_STATUS.md (prefer non-archived: Sovereign-OS, fantom_trading_bot_2, os-family-constitution-map, or AEGIS-Project-Nehemiah-); add classification file if justified by README/tree evidence.
+  reason: Continue incremental closure of the same highest-value bounded gap.
+  prerequisites:
+    - Live GitHub access to user:beyond-repair repositories
+    - Confirmation remaining residuals still lack the file
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=91
+    - Code search CLAIM_STATUS.md total_count=85
+    - Inventory vs claim-repo diff identifying 6 missing
+    - adl-function-census tree + README inspection
+    - Prior PASS-2026-12-12-613
+    - Commit f1e1c3959bb18d48d13e22d3c04d7a48c116922f on adl-function-census
