@@ -5,7 +5,7 @@
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because ~50 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Root cause identified. Next: incremental repair of earliest failing files.
+- GAP-CI-YAML-001: governance-ci failing because ~51 docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': '). Two earliest repaired in PASS-2026-12-13-001. Next: continue incremental repair of remaining earliest failing files.
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related glob / minimatch family. Operator review recommended; non-critical for CI green status. Reconfirmed prior cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - btc-adl-trader: RESEARCH / Claim ≤ 1. CLAIM_STATUS.md added in prior pass. Optional: add README.md, basic CI workflow under Claim ≤1 discipline.

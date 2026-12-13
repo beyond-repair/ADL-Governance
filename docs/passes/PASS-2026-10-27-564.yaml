@@ -13,7 +13,7 @@ STATE:
 OBJECTIVE:
   id: AUDIT-MEND
   description: Perform bounded tree/function-surface audit of unassigned RESEARCH repo mend; document browser RPG scaffold and claim ceiling without inventing cluster or claim_cap; persist this pass.
-  reason_selected: Highest-value next slice per prior NEXT: one unassigned name for tree audit; mend suggested and has substantial exported game layout with claim-capped README.
+  reason_selected: "Highest-value next slice per prior NEXT: one unassigned name for tree audit; mend suggested and has substantial exported game layout with claim-capped README."
 
 DISCOVERY:
   findings:
