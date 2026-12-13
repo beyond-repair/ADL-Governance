@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-13T20:15 UTC (Sweep-2026-12-13-021 — Residual Classification: Sovereign-OS)
+**Last Updated:** 2026-12-13T21:01 UTC (Sweep-2026-12-13-022 — Residual SUPERSEDED: digital-double-mobile)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -10,12 +10,13 @@
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - btc-adl-trader: RESEARCH / Claim ≤ 1. CLAIM_STATUS.md added in prior pass. Optional: add README.md, basic CI workflow under Claim ≤1 discipline.
 - LegionOS: RESEARCH / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests for docs, CI structure, claim-capped CLAIM_STATUS.md, no unsupported claims). Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
-- Sovereign-OS: RESEARCH / Claim 0 reconfirmed this cycle. Termination conditions MET (docs, tests for docs, CI structure, claim-capped CLAIM_STATUS.md/RESEARCH.md, no unsupported claims). Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
+- Sovereign-OS: RESEARCH / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests for docs, CI structure, claim-capped CLAIM_STATUS.md/RESEARCH.md, no unsupported claims). Optional: further docs refinement or operator decision on consolidation with OS-family sketches.
 - ware-constant-phenomenology: RESEARCH / Claim ≤2 reconfirmed. Optional: merge pending PR for pytest CI.
 - finite-gasket-spectral-derivatives: RESEARCH / Claim ≤1 reconfirmed. Optional: continue finite exact residue checks or document open items.
 - acoustic-token-modem: RESEARCH / Claim 1 reconfirmed. Optional: implement next milestone (e.g. audio-file roundtrip) under Claim 1 discipline or expand benchmarks.
 - Open-Energy-Fusion: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green, no unsupported claims). Optional: further simulation scenarios under Claim ≤1 or operator decision on next research direction.
 - SEEM-Cognitive_Microservice: SUPERSEDED / Claim 0 reconfirmed. Termination conditions MET (docs, tests, CI green, successor declared, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false).
+- **digital-double-mobile:** SUPERSEDED / Claim 0 reconfirmed this cycle. Termination conditions MET (docs, tests, CI guard, successor declared, claim-capped CLAIM_STATUS.md/SUPERSEDED.md, no unsupported claims). Optional: operator decision on GitHub archive flag (currently false) after secret rotation/revoke of historical .env credentials. Dependabot residuals noted.
 - aegis-repo-graph: RESEARCH / Claim ≤1 reconfirmed. Termination conditions MET (docs, tests, CI green, CLAIM_STATUS.md present, no unsupported claims). Optional: operator decision on expanding locked catalog (currently operator-only).
 - adl-function-census: RESEARCH / Claim ≤1 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI structure, claim-capped README, no unsupported claims). Optional: add CLAIM_STATUS.md for consistency or operator decision on re-locking snapshot (currently locked 2026-09-05).
 - quantum_A.I._optimization.py: ARCHIVED / Claim 0 reconfirmed prior cycle. Termination conditions MET (docs, tests, CI green on 3.10/3.11, CLAIM_STATUS.md, no quantum-advantage claim). Optional: operator decision on GitHub archive flag (currently false).
@@ -30,6 +31,6 @@
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
 
 ## Security Escalations
-High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Reconfirmed prior cycle.
+High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Historical secret scanning alert on digital-double-mobile noted for operator rotation/revoke. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-021): Residual classification of Sovereign-OS completed (RESEARCH/Claim 0 reconfirmed). Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-022): Residual SUPERSEDED of digital-double-mobile completed (SUPERSEDED/Claim 0 reconfirmed). Inventory 91 retained. Docs updated. Residuals recorded. Claim caps intact. Stop after governed sweep. Do not loop.
