@@ -1,0 +1,70 @@
+PASS:
+  id: PASS-2026-12-13-023
+  parent_pass: null
+STATE:
+  global_status: ACTIVE-INCREMENTAL
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: partial
+  capabilities_verified: governance checker progressing
+  gaps_remaining: "GAP-CI-YAML-001 (remaining invalid YAMLs), GAP-CLASSIFY-001, GAP-GRAPHS-001"
+OBJECTIVE:
+  id: GAP-CI-YAML-001-slice
+  description: Repair next earliest invalid pass YAML (PASS-2026-10-24-516) to nested schema so PASS.id matches filename
+  reason_selected: Highest-value bounded gap; concrete, verifiable, unblocks governance CI incrementally
+DISCOVERY:
+  findings:
+    - Live census 91 repositories confirmed via github___search_repositories
+    - Governance structure active with residual classification sweeps (latest Sweep-2026-12-13-022)
+    - scripts/check_passes.py fails on PASS-2026-10-24-516 due to flat/misstructured PASS key (id at top-level, PASS as string)
+    - After local restructure to nested PASS.id, checker progresses to next fail at PASS-2026-10-28-587.yaml (unquoted colon)
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-24-516.yaml
+    - docs/passes/PASS-2026-12-13-023.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/PORTFOLIO_STATUS_REPORT.md
+    - docs/OPERATOR_QUEUE.md
+  commits:
+    - 290acd8e7138c9f758ec8dbd9fb0955035046760 (YAML restructure)
+    - this commit
+  capabilities_added_or_changed:
+    - governance pass YAML schema compliance for PASS-516
+VERIFICATION:
+  tests_run:
+    - local python scripts/check_passes.py after restructure: progresses past 516 to next fail (PASS-2026-10-28-587)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (history preserved, no claim elevation, no fabrication)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Nested schema requires top-level PASS.id matching filename
+    - Incremental YAML repair unblocks checker one file at a time
+  failures:
+    - None this slice
+  decisions:
+    - Selected GAP-CI-YAML-001 over residual classification as more deterministic and verifiable
+REMAINING:
+  incomplete:
+    - Remaining ~50 invalid PASS-*.yaml files
+    - Full residual classification and graphs
+  blockers:
+    - None for next YAML repair
+  new_gaps:
+    - None
+NEXT:
+  objective_id: GAP-CI-YAML-001-next
+  action: Repair PASS-2026-10-28-587.yaml (quote scalar containing ':') and re-run checker
+  reason: Next sequential fail after this repair; continues incremental unblocking of governance CI
+  prerequisites:
+    - GitHub write access
+    - Local or tool verification of checker
+PROVENANCE:
+  state_commit: 290acd8e7138c9f758ec8dbd9fb0955035046760
+  evidence:
+    - github___create_or_update_file success for PASS-516
+    - local checker progression confirmed
