@@ -1,3 +1,14 @@
+## 2026-12-13T22:05 UTC — Residual SUPERSEDED Sweep (Sweep-2026-12-13-024)
+* **Selected:** new-program-1.01 (random from portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + status) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** SUPERSEDED / Claim 0 (reconfirmed). Early My Mind agent files. No README originally; status banner only. Explicit non-claims (historical sketch only). Successor: sovereign-clean-room. CLAIM_STATUS.md present confirming termination MET.
+* **Findings:** Live recursive tree confirmed (Python sketch files: main.py, delegate_*.py, task_*.py, test stubs). README.md with SUPERSEDED/Claim-0 banners. CLAIM_STATUS.md documents evidence and allowed claims (none beyond historical). No CI, no product surface, no unique capability. No critical issues, no unsupported claims. Termination conditions MET for SUPERSEDED class under claim discipline.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS). No product code changes (superseded hygiene only). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No claim elevation. History preserved.
+* **Residual:** Full Phases 4-10 for other residual repos open. GAP items continue. Operator-gated items (archive flag) unchanged. Stop after governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Claim caps intact.
+
+Prior content retained below for continuity.
+
 ## 2026-12-13T21:08 UTC — YAML Schema Repair Slice (Sweep-2026-12-13-023)
 * **Selected:** GAP-CI-YAML-001 (next earliest invalid PASS-*.yaml)
 * **Phase:** DISCOVER → SELECT SMALL SLICE → BUILD (restructure) → VERIFY (checker) → PERSIST
