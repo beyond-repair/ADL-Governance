@@ -1,3 +1,14 @@
+## 2026-12-13T16:30 UTC — Random Residual Sweep (Sweep-2026-12-13-008)
+* **Selected:** LegionOS (random residual from portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + CI structure) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
+* **Classification:** RESEARCH / Claim 0 (reconfirmed). Unvalidated concept sketch for a 5-layer holarchy (Founder/Builder/Growth/Operations/Agent Factory). Docs-only tree with architecture notes, intended interfaces, threat model, and open questions. Docs-presence CI only. No implementation of brains, Knowledge Graph, sandbox, billing, or measured MVA. No autonomy, profitability, or production claims. Termination conditions MET for RESEARCH class under claim discipline.
+* **Findings:** Live recursive tree confirmed: docs/ (architecture.md, interfaces.md, open-questions.md, security.md), tests/test_docs.py (existence tests), .github/workflows/ci.yml (pytest docs on Python 3.12), CLAIM_STATUS.md (RESEARCH/Claim 0), RESEARCH.md, GOVERNANCE.md, SECURITY.md, README.md (claim-capped banners). No product code, no releases, no open Dependabot noted. No critical issues, no unsupported claims, CI structure present for docs, docs claim-capped. No product code changes required.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (CLAIM_STATUS.md, ci.yml). No product code changes (already compliant). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No claim elevation. History preserved.
+* **Residual:** Full Phases 4-10 for other residual repos open. GAP items continue. Operator-gated archives unchanged. Stop after governed sweep. Do not loop.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Claim caps intact.
+
+Prior content retained below for continuity.
+
 ## 2026-12-13T16:00 UTC — Random Residual Sweep (Sweep-2026-12-13-007)
 * **Selected:** adl-function-census (random.choice from 91-repo pool)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + CI structure) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
