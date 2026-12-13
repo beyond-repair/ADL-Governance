@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-13T22:30 UTC (Sweep-2026-12-13-025 — Residual ARCHIVED Sweep: Agent-Snake)
+**Last Updated:** 2026-12-13T23:00 UTC (Sweep-2026-12-13-026 — Residual ACTIVE Sweep: sovereign-clean-room)
 
 **Account:** beyond-repair
 
@@ -26,8 +26,8 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure).
 
-## This Cycle: Residual ARCHIVED Sweep — Agent-Snake
-Randomly selected Agent-Snake from portfolio of 91. Live tree + README.md + CLAIM_STATUS.md + ARCHIVED.md confirm ARCHIVED / Claim 0, early AutoGPT sketch only, termination conditions MET. No product code changes. No unsupported claims. Inventory 91 retained.
+## This Cycle: Residual ACTIVE Sweep — sovereign-clean-room
+Randomly selected sovereign-clean-room from portfolio of 91. Live tree + README.md + CLAIM_STATUS.md + CI workflow + last green Python tests run confirm ACTIVE / Claim ≤ 1, offline cognitive substrate / runnable sketch. Termination conditions MET. No product code changes. No unsupported claims. Inventory 91 retained.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
@@ -36,7 +36,7 @@ GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
 
-**Exit Criteria:** Governed sweep completed for Agent-Snake ARCHIVED re-audit. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for sovereign-clean-room ACTIVE re-audit. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
