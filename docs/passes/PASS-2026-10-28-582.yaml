@@ -13,14 +13,14 @@ STATE:
 OBJECTIVE:
   id: AUDIT-COHERENCE-DYNAMICS
   description: Perform bounded tree/function-surface audit of newly created RESEARCH repo coherence-dynamics; document mathematical physics research foundation structure and claim discipline without inventing physical claims or promotion; persist this pass.
-  reason_selected: Highest-value next slice: newly created today (2026-10-28), substantial structured research scaffold (models, spectral, tests, docs, research_log) with explicit claim discipline and provenance inventory; continues incremental closure of portfolio knowledge under claim caps.
+  reason_selected: "Highest-value next slice: newly created today (2026-10-28), substantial structured research scaffold (models, spectral, tests, docs, research_log) with explicit claim discipline and provenance inventory; continues incremental closure of portfolio knowledge under claim caps."
 
 DISCOVERY:
   findings:
-    - coherence-dynamics created 2026-10-28T10:53:53Z; HEAD tree_sha b5e68732307299f81438c5a8b5e3d8b47010c532; 73 tree entries.
-    - Structure: models/ (gaussian_two_field, continuum_spectral, asymptotics, etc.), spectral/ (gasket_construction, graph_laplacian, heat_trace), numerics/, tests/ (analytic identities, conservation, spectral, phase models), docs/ (charter, foundations, assumptions, limitations, roadmap), theory/, research_log/ (provenance, falsification ledger, failed candidates), results/reports/.
-    - README: Mathematical physics research foundation. Stage A — Audit and formalization (in progress). Ware Constant appears only as historical context, not a parameter or target. Explicit 'Do not assume the hypothesis is correct.' Evidence labels: ESTABLISHED, DERIVED, REPRODUCED, SUPPORTED, HYPOTHESIS, FAILED, UNRESOLVED. Provenance inventories prior coherence-drive family repos.
-    - Quick start: venv + pip install -e ".[test]" + pytest. No unsupported product, thrust, or energy claims.
+    - "coherence-dynamics created 2026-10-28T10:53:53Z; HEAD tree_sha b5e68732307299f81438c5a8b5e3d8b47010c532; 73 tree entries."
+    - "Structure: models/ (gaussian_two_field, continuum_spectral, asymptotics, etc.), spectral/ (gasket_construction, graph_laplacian, heat_trace), numerics/, tests/ (analytic identities, conservation, spectral, phase models), docs/ (charter, foundations, assumptions, limitations, roadmap), theory/, research_log/ (provenance, falsification ledger, failed candidates), results/reports/."
+    - "README: Mathematical physics research foundation. Stage A — Audit and formalization (in progress). Ware Constant appears only as historical context, not a parameter or target. Explicit 'Do not assume the hypothesis is correct.' Evidence labels: ESTABLISHED, DERIVED, REPRODUCED, SUPPORTED, HYPOTHESIS, FAILED, UNRESOLVED. Provenance inventories prior coherence-drive family repos."
+    - "Quick start: venv + pip install -e \".[test]\" + pytest. No unsupported product, thrust, or energy claims."
 
 CHANGES:
   repositories:
