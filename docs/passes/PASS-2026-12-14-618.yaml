@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-12-14-618
+  parent_pass: PASS-2026-12-14-617
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 80
+  capabilities_verified: 14
+  gaps_remaining: 9
+
+OBJECTIVE:
+  id: GAP-CI-YAML-002
+  description: Identify and repair the next invalid PASS-*.yaml (PASS-2026-10-28-590.yaml) by quoting unquoted colons in string values to restore parseability under check_passes.py.
+  reason_selected: Explicitly named as highest-value next slice in parent pass NEXT and OPERATOR_QUEUE; closes one verification failure in the YAML CI gap.
+
+DISCOVERY:
+  findings:
+    - Live clone + check_passes.py failed on PASS-2026-10-28-590.yaml at unquoted colon in reason_selected and findings list items.
+    - Pattern: long descriptive strings containing ":" without quotes treated as nested mappings.
+    - After quoting all affected string fields, local yaml.safe_load succeeds for the file.
+    - Commit 02367c851c111cbc11d56e7e095a52a2ba76f23e pushed the repair to main.
+    - Next failure after pull is PASS-2026-10-30-599.yaml (same class of issue).
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-28-590.yaml
+  commits:
+    - 02367c851c111cbc11d56e7e095a52a2ba76f23e
+  capabilities_added_or_changed:
+    - Restored YAML parseability for one historical pass record; reduced GAP-CI-YAML residual by 1.
+
+VERIFICATION:
+  tests_run:
+    - local python3 -c "import yaml; yaml.safe_load(open('fixed'))": PARSE OK
+    - git pull + re-check: this file no longer first failure; next is PASS-2026-10-30-599.yaml
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colons in multi-sentence descriptions and list items are a recurring parse failure mode in older PASS YAMLs.
+    - Systematic quoting of string values containing ":" restores compliance without changing semantics.
+  failures: []
+  decisions:
+    - REUSE existing pass system; EXTEND by surgical string quoting. No claim elevation. Preserve all historical content.
+
+REMAINING:
+  incomplete:
+    - Remaining invalid PASS-*.yaml files (next known: PASS-2026-10-30-599.yaml and others).
+    - Full capability/dependency/authority graphs.
+    - Systematic residual RESEARCH classification.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-003
+  action: Fetch PASS-2026-10-30-599.yaml, identify unquoted colons, apply equivalent quoting fix, commit, verify local parse, persist next pass.
+  reason: Continues highest-value bounded repair of the verification gap blocking governance CI.
+  prerequisites:
+    - This pass persisted.
+    - Remote access to update files.
+
+PROVENANCE:
+  state_commit: 02367c851c111cbc11d56e7e095a52a2ba76f23e
+  evidence:
+    - Local check_passes.py traceback naming PASS-2026-10-28-590.yaml
+    - Successful yaml.safe_load after quoting
+    - GitHub commit 02367c851c111cbc11d56e7e095a52a2ba76f23e
+    - Post-pull next failure on PASS-2026-10-30-599.yaml
