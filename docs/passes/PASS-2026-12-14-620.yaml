@@ -1,0 +1,79 @@
+PASS:
+  id: PASS-2026-12-14-620
+  parent_pass: PASS-2026-12-14-619
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 80
+  capabilities_verified: 14
+  gaps_remaining: 8
+
+OBJECTIVE:
+  id: ECOSYSTEM-RECONSTRUCT-001
+  description: Reconstruct current ecosystem state from live GitHub inventory, recent sweeps, aegis-repo-graph, and governance docs to establish persistent baseline for subsequent incremental gap closure.
+  reason_selected: Initial execution of ADL-BASILISK directive; highest-value first slice is accurate reconstruction before selecting further mutations.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repositories (total_count=91).
+    - Governing source ADL-Governance (ACTIVE, claim ≤0) with constitution, claim levels 0-5, pass records, check_passes.py.
+    - aegis-repo-graph (RESEARCH, claim ≤1) holds locked 2026-09-04 Artifact Graph (73 artifacts, 21 relationships); not live crawler.
+    - Latest prior pass PASS-2026-12-14-619 repaired PASS-2026-10-30-599.yaml (quoting).
+    - Recent randomized sweeps: Sweep-2026-12-14-006 classified btc-adl-trader RESEARCH (claim ≤1, README added).
+    - OPERATOR_QUEUE open: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 (remaining invalid YAMLs).
+    - ACTIVE pillars include forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-14-620.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+    - docs/PORTFOLIO_STATUS_REPORT.md
+  commits:
+    - pending
+  capabilities_added_or_changed:
+    - Persistent reconstruction record for fresh agent continuation.
+
+VERIFICATION:
+  tests_run:
+    - Manual inspection of key READMEs, CLAIM_STATUS, OPERATOR_QUEUE, latest PASS.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem is under claim-disciplined governance with progressive residual classification and YAML CI repair.
+    - Graphs are snapshot-locked; live completeness not claimed.
+  failures: []
+  decisions:
+    - REUSE existing governance and graph systems. No new repository. No claim elevation. Preserve history.
+
+REMAINING:
+  incomplete:
+    - Remaining invalid PASS-*.yaml (GAP-CI-YAML).
+    - Deep classification of residual RESEARCH repos.
+    - Full capability/dependency/authority graphs.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-004
+  action: Identify next invalid PASS-*.yaml via local or remote check_passes equivalent, quote unquoted colons or fix schema, commit, verify parse, persist next pass.
+  reason: Continues highest-value bounded repair of governance verification boundary.
+  prerequisites:
+    - This pass persisted.
+    - Access to update files in ADL-Governance.
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - Live GitHub search total_count=91
+    - Contents of ADL-Governance README, CLAIM_STATUS, OPERATOR_QUEUE, SWEEP_HISTORY, PASS-2026-12-14-619.yaml
+    - aegis-repo-graph README and CLAIM_STATUS
