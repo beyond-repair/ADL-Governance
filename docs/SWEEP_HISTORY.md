@@ -1,3 +1,14 @@
+## 2026-12-14T03:07 UTC / PASS-2026-12-14-617
+* **Selected:** Portfolio discovery under ADL-BASILISK recursive directive
+* **Phase:** DISCOVER → AUDIT (live census + governance state) → DOCUMENT → GOVERN → PERSIST
+* **Classification:** All prior retained. No elevations.
+* **Findings:** Live total_count=91 confirmed. ADL-Governance governing source active. GAP-CI-YAML-001 residual (~50 invalid PASS YAML). Priority ACTIVE repos identified. Pass system used for persistence.
+* **Actions:** Live get_me, search_repositories, get_file_contents on key docs and latest pass. Created PASS-2026-12-14-617.yaml. No product changes. History preserved. Claim caps intact.
+* **Residual:** YAML CI gap, full graphs, residual classification continue. Operator-gated items unchanged.
+* **Evidence:** Live GitHub tools. Commit 54fc2d9a8770e9ee89f2b77128fd5bc730d98abd.
+
+Prior content retained below for continuity.
+
 ## 2026-12-14T03:00 UTC — Residual RESEARCH Sweep (Sweep-2026-12-13-032)
 * **Selected:** Open-Energy-Fusion (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + files + status + CI) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
