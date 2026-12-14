@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-14T01:00 UTC (Sweep-2026-12-13-028 — Residual RESEARCH Sweep: beyond-repair profile index)
+**Last Updated:** 2026-12-14T01:20 UTC (Sweep-2026-12-13-029 — Phase-3 Mandatory Live Verification Reconfirm + Residual Recording)
 
 **Account:** beyond-repair
 
@@ -26,17 +26,23 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure).
 
-## This Cycle: Residual RESEARCH Sweep — beyond-repair (profile index)
-Randomly selected beyond-repair from portfolio of 91. Live tree + README.md + CLAIM_STATUS.md + GOVERNANCE.md confirm RESEARCH / Claim 0, profile index only (not ACTIVE product). Census note updated from 89 to live 91. Termination conditions MET. No product code changes. No unsupported claims. Inventory 91 retained.
+## This Cycle: Phase-3 Mandatory Live Verification Reconfirm
+Live verification performed on mandatory pillars: forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
+
+- Releases: empty on all four (list_releases returned []).
+- Tags: empty on forge-aegis (list_tags returned []); consistent with prior for others.
+- Dependabot: High residual reconfirmed on Digital_Double_virtual_workforce (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high severity, open alerts #193/#191 and related glob/minimatch family). No CI-blocking criticals.
+- No new unsupported claims. Classifications retained.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
-GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues (516 fixed prior cycle).
+GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues.
 High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
 No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
+Exit criteria not fully met (full graphs, complete deep classification, all demonstrated/planned distinction residual).
 
-**Exit Criteria:** Governed sweep completed for beyond-repair RESEARCH re-audit. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed sweep completed for Phase-3 reconfirm. Docs updated. Residuals recorded. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md (none new). High Dependabot residual escalated for review.
