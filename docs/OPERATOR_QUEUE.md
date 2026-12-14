@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-14T18:05 UTC (Sweep-2026-12-14-005 — Randomized Completion Sweep: aegis-repo-graph)
+**Last Updated:** 2026-12-14T21:00 UTC (Sweep-2026-12-14-006 — Randomized Completion Sweep: btc-adl-trader)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -12,6 +12,7 @@
 - RepoRover-: Classification ARCHIVED / Claim 0 confirmed. GitHub archived flag remains false. Operator may run `gh repo archive beyond-repair/RepoRover- --yes` if desired. Not escalated as destructive pending.
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed. Local features verified; live adapters UNSUPPORTED. No action required.
 - aegis-repo-graph: Classification RESEARCH / Claim ≤1 reconfirmed. Locked snapshot validator, CI green, drift witnesses intact. No action required.
+- btc-adl-trader: Classification RESEARCH / Claim ≤1 reconfirmed. README.md added (claim-capped). Experimental trading UI workspace. No CI. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). RepoRover- archive flag noted but not forced. No new escalations this cycle.
@@ -19,4 +20,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Historical secret scanning alert on digital-double-mobile noted for operator rotation/revoke. Reconfirmed this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-14-005): Randomized selection aegis-repo-graph re-audited as RESEARCH (claim ≤1), docs updated. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-14-006): Randomized selection btc-adl-trader re-audited as RESEARCH (claim ≤1), README added. Stop after governed sweep. Do not loop.
