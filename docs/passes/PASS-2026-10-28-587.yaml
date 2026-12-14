@@ -13,14 +13,14 @@ STATE:
 OBJECTIVE:
   id: AUDIT-WARE-CONSTANT-DERIVATION
   description: Perform bounded tree/function-surface audit of RESEARCH repo -ware-constant-derivation; document mathematical derivation sketch structure, claim discipline (0.08 not derived), verifiers, and proofs without inventing physical claims or promotion; persist this pass.
-  reason_selected: Highest-value next slice per prior NEXT: recently updated (2026-10-28T09:46:05Z), substantial structured research scaffold (multiple PROOF_*.md, verify_*.py, tests, CI, CLAIM_STATUS.md) with explicit claim discipline and falsification records; continues incremental closure of portfolio knowledge under claim caps.
+  reason_selected: "Highest-value next slice per prior NEXT: recently updated (2026-10-28T09:46:05Z), substantial structured research scaffold (multiple PROOF_*.md, verify_*.py, tests, CI, CLAIM_STATUS.md) with explicit claim discipline and falsification records; continues incremental closure of portfolio knowledge under claim caps."
 
 DISCOVERY:
   findings:
     - -ware-constant-derivation HEAD tree_sha 5946329976a8160f27689f93aa0de1955b1921e2; 74 tree entries, recursive not truncated.
-    - Structure: numerous PROOF_*.md (5R to 15A series covering spectral geometry, action principles, entropy, vacuum, etc.), verify_*.py scripts for identity checks, run_derivation_checks.py, main.py, tests/test_verifiers.py, CLAIM_STATUS.md, STATUS_LOCK_2026-10-01.md, FALSIFICATION_2026-10-01_PINCH.md, QUARANTINE_HISTORICAL_CLAIMS.md, pyproject.toml, requirements.txt, .github/workflows/checks.yml.
-    - README: Status RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). Explicit: this tree does not derive W ≈ 0.08. GitHub description tying W to Coherence Drive thrust is not a proof. Verifiers check identities, print numbers including misses. experimental_validation = false, thrust_validated = false, energy_extraction_validated = false. Locked vs open table: constant-W action DERIVED, 0.08 OPEN/NOT DERIVED, pinch families REJECTED, etc.
-    - Quick start: venv + pip install -r requirements.txt + pip install -e . + ware-constant-checks or python main.py + pytest. CI runs checks. Exit 0 is not a measurement of 0.08.
+    - "Structure: numerous PROOF_*.md (5R to 15A series covering spectral geometry, action principles, entropy, vacuum, etc.), verify_*.py scripts for identity checks, run_derivation_checks.py, main.py, tests/test_verifiers.py, CLAIM_STATUS.md, STATUS_LOCK_2026-10-01.md, FALSIFICATION_2026-10-01_PINCH.md, QUARANTINE_HISTORICAL_CLAIMS.md, pyproject.toml, requirements.txt, .github/workflows/checks.yml."
+    - "README: Status RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). Explicit: this tree does not derive W ≈ 0.08. GitHub description tying W to Coherence Drive thrust is not a proof. Verifiers check identities, print numbers including misses. experimental_validation = false, thrust_validated = false, energy_extraction_validated = false. Locked vs open table: constant-W action DERIVED, 0.08 OPEN/NOT DERIVED, pinch families REJECTED, etc."
+    - "Quick start: venv + pip install -r requirements.txt + pip install -e . + ware-constant-checks or python main.py + pytest. CI runs checks. Exit 0 is not a measurement of 0.08."
 
 CHANGES:
   repositories:
@@ -48,7 +48,7 @@ VERIFICATION:
 KNOWLEDGE:
   confirmed:
     - -ware-constant-derivation has non-empty, structured research implementation surface consistent with claim-capped mathematical derivation sketch.
-    - Claim discipline holds: 0.08 not derived, prior falsifications recorded, open items listed, no unsupported product/thrust/energy claims.
+    - "Claim discipline holds: 0.08 not derived, prior falsifications recorded, open items listed, no unsupported product/thrust/energy claims."
     - Portfolio census total_count=84 confirmed from prior.
   failures: []
   decisions:
