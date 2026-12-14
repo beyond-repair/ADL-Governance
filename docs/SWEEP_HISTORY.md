@@ -1,3 +1,14 @@
+## 2026-12-14T04:09 UTC / PASS-2026-12-14-618
+* **Selected:** GAP-CI-YAML-002 (repair of PASS-2026-10-28-590.yaml)
+* **Phase:** DISCOVER (local check_passes) → AUDIT (identify unquoted colons) → BUILD (quote string values) → VERIFY (local yaml.safe_load) → PERSIST
+* **Classification:** All prior retained. No elevations.
+* **Findings:** PASS-2026-10-28-590.yaml failed parse due to unquoted ":" in reason_selected and findings. Quoted all affected strings. Commit 02367c8. Next residual is PASS-2026-10-30-599.yaml.
+* **Actions:** Local clone + check_passes.py, surgical YAML quoting, github___create_or_update_file. Created PASS-2026-12-14-618.yaml. History preserved. Claim caps intact.
+* **Residual:** Remaining invalid PASS YAMLs (~49), full graphs, residual classification continue. Operator-gated items unchanged.
+* **Evidence:** Local yaml parse success post-fix; GitHub commits 02367c851c111cbc11d56e7e095a52a2ba76f23e and cc2401df76d3d6a79454e47dba7c8885d84d4061.
+
+Prior content retained below for continuity.
+
 ## 2026-12-14T04:00 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-14-001)
 * **Selected:** CFT-v3.1 (random from live inventory of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
