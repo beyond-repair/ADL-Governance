@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-14-617
+  parent_pass: PASS-2026-12-13-616
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 80
+  capabilities_verified: 14
+  gaps_remaining: 10
+
+OBJECTIVE:
+  id: DISCOVER-INITIAL-BASILISK
+  description: Reconstruct current ecosystem from live GitHub and persist initial pass under ADL-BASILISK directive; confirm census, active gaps, and next bounded slice without claim elevation.
+  reason_selected: First execution of the recursive directive; highest-value is accurate discovery and state persistence before any change.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; public_repos=86, live search total_count=91 (incomplete_results=false).
+    - ADL-Governance is the governing source with constitution, pass records, check_passes.py, and graphs slices.
+    - Latest prior pass PASS-2026-12-13-616 repaired PASS-2026-10-28-587.yaml; GAP-CI-YAML-001 remains with ~50 invalid YAML files blocking CI.
+    - PORTFOLIO_STATE.md last locked at 83 repos (outdated); OPERATOR_QUEUE.md current as of 2026-12-14T03:00 UTC naming residual gaps.
+    - Priority ACTIVE: Digital_Double_virtual_workforce, sovereign-clean-room, BlockSwarm, forge-aegis (RELEASE_BLOCKED).
+    - Many RESEARCH repos around Ware Constant, CFT, VSA, SEEM, OS family.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-14-617.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Persisted initial discovery pass for recursive Basilisk loop; live census confirmed.
+
+VERIFICATION:
+  tests_run:
+    - github___search_repositories user:beyond-repair: total_count=91 PASS
+    - github___get_file_contents on latest pass, PORTFOLIO_STATE, OPERATOR_QUEUE, SWEEP_HISTORY: consistent with findings
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Live portfolio size is 91 public repositories.
+    - Governance pass system is active and used for persistence.
+    - Primary open verification gap is multi-file YAML parseability in docs/passes/.
+  failures: []
+  decisions:
+    - REUSE existing governance pass system for persistence. No new repository. No claim elevation. Preserve history.
+
+REMAINING:
+  incomplete:
+    - Remaining invalid PASS-*.yaml (~50) blocking governance-ci.
+    - Full capability, dependency, and authority graphs for 91 repos.
+    - Systematic classification of residual RESEARCH repos.
+  blockers:
+    - Full CI green requires systematic YAML repair (GAP-CI-YAML-002).
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-002
+  action: Identify next invalid PASS-*.yaml via local or remote parse, repair unquoted colons or schema issues, commit, update SWEEP_HISTORY heading, re-verify check_passes.py slice.
+  reason: Highest-value bounded gap explicitly named in prior NEXT and OPERATOR_QUEUE; closes verification failure.
+  prerequisites:
+    - This pass persisted.
+    - Ability to fetch and update specific PASS YAML.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live github___get_me and search_repositories total_count=91
+    - Contents of PASS-2026-12-13-616.yaml, OPERATOR_QUEUE.md, PORTFOLIO_STATE.md
+    - Tree of ADL-Governance confirming passes/ and check_passes.py
