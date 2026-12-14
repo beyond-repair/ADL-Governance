@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-13-616
+  parent_pass: null
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 80
+  capabilities_verified: 14
+  gaps_remaining: 10
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE-587
+  description: Repair invalid YAML in docs/passes/PASS-2026-10-28-587.yaml (unquoted colons in reason_selected and findings list items) to advance governance-ci parseability under claim discipline.
+  reason_selected: Explicitly named as next in OPERATOR_QUEUE.md for GAP-CI-YAML-001; highest-value bounded slice that closes a concrete verification failure without claim elevation or new capability.
+
+DISCOVERY:
+  findings:
+    - Live GitHub census user:beyond-repair total_count=91 confirmed.
+    - governance-ci fails on first invalid PASS YAML; PASS-2026-10-28-587.yaml was the initial failure due to unquoted ': ' in scalars.
+    - Multiple additional PASS-*.yaml files contain similar unquoted colons, tabs, or structural issues (at least 50 originally invalid).
+    - check_passes.py enforces yaml.safe_load + heading presence; nested schema required.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-28-587.yaml
+    - docs/passes/PASS-2026-12-13-616.yaml
+  commits:
+    - d82c60bc752161b70517eb9a9cc2caa0549c10a0
+  capabilities_added_or_changed:
+    - YAML parseability of PASS-2026-10-28-587.yaml restored (quoted scalars)
+
+VERIFICATION:
+  tests_run:
+    - local yaml.safe_load on repaired PASS-2026-10-28-587.yaml: PASS
+    - full check_passes.py still fails on subsequent files (expected)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Specific file PASS-2026-10-28-587.yaml now parses as valid nested PASS schema.
+    - CI YAML gap is multi-file; single-file repair is incremental progress.
+  failures:
+    - Attempted bulk quote of all list items left residual issues in other files (tabs, other unquoted keys).
+  decisions:
+    - REPAIR existing historical pass record rather than rewrite; preserve history. No claim elevation.
+
+REMAINING:
+  incomplete:
+    - Remaining invalid PASS-*.yaml files (approx 50) that block governance-ci.
+    - Full capability/dependency graphs for all 91 repos.
+  blockers:
+    - Systematic multi-file YAML repair required before CI green; risk of over-quoting or schema drift.
+  new_gaps:
+    - GAP-CI-YAML-002: bulk safe quoting or schema normalization of remaining PASS YAML.
+
+NEXT:
+  objective_id: GAP-CI-YAML-002
+  action: Identify and repair the next failing PASS-*.yaml (currently PASS-2026-10-28-590.yaml or similar) by quoting unquoted colons; re-run check_passes.py; persist pass.
+  reason: Continues highest-value incremental closure of the named CI verification gap.
+  prerequisites:
+    - This pass persisted.
+    - Local clone or remote tree available for next file.
+
+PROVENANCE:
+  state_commit: d82c60bc752161b70517eb9a9cc2caa0549c10a0
+  evidence:
+    - Commit d82c60bc752161b70517eb9a9cc2caa0549c10a0 repairing PASS-2026-10-28-587.yaml
+    - Local yaml.safe_load success on repaired file
+    - Live OPERATOR_QUEUE.md naming this file
+    - Census 91 from github___search_repositories
