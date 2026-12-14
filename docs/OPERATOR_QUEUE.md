@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-14T03:15 UTC (Sweep-2026-12-13-033 — Phase 3 Mandatory Live Verification of Priority ACTIVE Pillars)
+**Last Updated:** 2026-12-14T04:00 UTC (Sweep-2026-12-14-001 — Randomized selection CFT-v3.1 SUPERSEDED confirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -8,7 +8,7 @@
 - GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues.
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related glob / minimatch family. Operator review recommended; non-critical for CI green status. Reconfirmed this cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
-- All prior optional items (btc-adl-trader, LegionOS, Sovereign-OS, ware-constant-phenomenology, finite-gasket-spectral-derivatives, acoustic-token-modem, Open-Energy-Fusion, SEEM variants, digital-double-mobile, new-program-1.01, Agent-Snake, beyond-repair profile, aegis-repo-graph, adl-function-census, quantum_A.I._optimization.py, FortiTrade_Multi-Strategy, CFT-v3.0, automate_passive_income, DevelopTool-Unified-Dev-Environment, pillars) remain operator-gated or residual. No new escalations this cycle.
+- All prior optional items (btc-adl-trader, LegionOS, Sovereign-OS, ware-constant-phenomenology, finite-gasket-spectral-derivatives, acoustic-token-modem, Open-Energy-Fusion, SEEM variants, digital-double-mobile, new-program-1.01, Agent-Snake, beyond-repair profile, aegis-repo-graph, adl-function-census, quantum_A.I._optimization.py, FortiTrade_Multi-Strategy, CFT-v3.0, automate_passive_income, DevelopTool-Unified-Dev-Environment, pillars) remain operator-gated or residual. No new escalations this cycle. CFT-v3.1 confirmed SUPERSEDED with successor; no action required.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (GitHub archived flag false except CFT-v3.0). No new escalations this cycle.
@@ -16,4 +16,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot (cross-spawn GHSA-w3gc-668g-rf8f) and related on Digital_Double_virtual_workforce noted for operator review. No critical findings that fail CI. Medium residuals retained. Historical secret scanning alert on digital-double-mobile noted for operator rotation/revoke. Reconfirmed this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-13-033): Phase 3 live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce completed (CI green, no releases, claim caps intact). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-14-001): Randomized selection of CFT-v3.1 completed (SUPERSEDED confirmed, Claim 0, successor CFTv3.3-IQG-Unified-Framework, no CI, historical papers only). Docs updated. Residuals recorded. Stop after governed sweep. Do not loop.
