@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-15T14:10 UTC (Sweep-2026-12-15-005 — Randomized Completion Sweep: coherence-dynamics)
+**Last Updated:** 2026-12-15T20:15 UTC (Sweep-2026-12-15-007 — Mandatory Pillars Live Re-verification)
 
 **Account:** beyond-repair
 
@@ -26,11 +26,14 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure). **RepoRover-** (Claim 0, historical README scraper sketch, tests + CI workflow present, offline demo verified, GitHub archived flag false — operator-gated).
 
-## This Cycle: Randomized Completion Sweep (Sweep-2026-12-15-005)
-**Selected:** coherence-dynamics (random from portfolio of 91)
-**Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + CI runs + releases/tags/dependabot) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
-**Classification:** RESEARCH / Claim ≤ 1 (reconfirmed from CLAIM_STATUS.md). Mathematical physics research foundation / Stage A audit and formalization. Explicit non-claims (not a completed theory; no new force, modified gravity, or informational energy; Ware Constant historical context only). CI latest run success (pytest). Tests present (multiple modules). Extensive docs, theory, spectral, numerics, research_log. No releases/tags. No open Dependabot alerts. Termination conditions largely MET under claim discipline. No product code changes required this cycle.
-**Actions:** Live get_repository_tree (recursive), get_file_contents (README.md, CLAIM_STATUS.md, ci.yml, pyproject.toml), actions_list (workflow runs success), list_releases/tags (empty), list_dependabot_alerts (none). Updated PORTFOLIO_STATUS_REPORT.md (this cycle note + coherence-dynamics detail), SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+## This Cycle: Mandatory Pillars Live Re-verification (Sweep-2026-12-15-007)
+**Selected:** forge-aegis, BlockSwarm (mandatory pillars; prior cycles covered sovereign-clean-room and Digital_Double)
+**Phase:** VERIFY (CI/releases/docs/claims) → CLASSIFY → DOCUMENT → GOVERN
+**Findings:**
+- BlockSwarm: Latest Foundry workflow run (id 46801025793) conclusion=success on main. README confirms ACTIVE, claim software, invariant "AI advises. It cannot execute." Foundry tests, submodules pinned. No unsupported execution claims.
+- forge-aegis: README confirms RUNNABLE SKETCH / offline Python pipeline for hashing/audit. Tests documented (test_validator.py, test_pipeline.py). No full host integrity or compiler claimed. CI presence from prior.
+- Classifications retained as ACTIVE under claim discipline. No elevations. No product code changes.
+**Actions:** Live actions_list (BlockSwarm workflow runs success), get_file_contents (README.md for both). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. History preserved. Claim caps intact.
 
 Live inventory of 91 reconfirmed. No product code changes. No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
 
