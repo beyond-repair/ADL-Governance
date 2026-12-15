@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-15T00:20 UTC (Sweep-2026-12-15-002 — Mandatory Live Verification Pass)
+**Last Updated:** 2026-12-15T04:00 UTC (Sweep-2026-12-15-003 — Randomized Completion Sweep: sovereign-clean-room)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -12,7 +12,7 @@
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed. Local features verified; live adapters UNSUPPORTED. No action required.
 - aegis-repo-graph: Classification RESEARCH / Claim ≤1 reconfirmed. Locked snapshot validator, CI green, drift witnesses intact. No action required.
 - btc-adl-trader: Classification RESEARCH / Claim ≤1 reconfirmed. README.md added (claim-capped). Experimental trading UI workspace. No CI. No action required beyond residual classification.
-- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification complete. ACTIVE retained. No action required.
+- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification complete. ACTIVE retained. sovereign-clean-room re-audited this cycle: CI green, termination largely MET. No action required.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
@@ -20,4 +20,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot residual noted for operator review. No critical findings that fail CI. Reconfirmed this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-15-002): Mandatory live verification of four pillars. Persisted updates. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-15-003): Randomized Completion Sweep on sovereign-clean-room. Persisted updates. Stop after governed sweep. Do not loop.
