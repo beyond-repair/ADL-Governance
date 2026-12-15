@@ -17,9 +17,9 @@ OBJECTIVE:
 
 DISCOVERY:
   findings:
-    - Authenticated as beyond-repair; 85 public repos.
-    - Digital_Double_virtual_workforce open Dependabot: no critical. High: vite/launch-editor (GHSA-587h-7wmj-h5pm, CVE-2026-112942, Windows command injection bypass, multiple manifests, dev scope, first patched 6.4.4+); source-map-js (GHSA-68fv-2mgg-jv7q, CVE-2026-93749, event-loop DoS, dev scope); js-yaml (GHSA-2883-xcg3-v3hh, CVE-2026-84375, CPU consumption via empty merges, dev scope). Medium: vite path traversal variants, brace-expansion, pytest. All development scope. Created mostly 2026-09 to 2026-11.
-    - No production runtime impact claimed. Operator residual confirmed.
+    - "Authenticated as beyond-repair; 85 public repos."
+    - "Digital_Double_virtual_workforce open Dependabot: no critical. High: vite/launch-editor (GHSA-587h-7wmj-h5pm, CVE-2026-112942, Windows command injection bypass, multiple manifests, dev scope, first patched 6.4.4+); source-map-js (GHSA-68fv-2mgg-jv7q, CVE-2026-93749, event-loop DoS, dev scope); js-yaml (GHSA-2883-xcg3-v3hh, CVE-2026-84375, CPU consumption via empty merges, dev scope). Medium: vite path traversal variants, brace-expansion, pytest. All development scope. Created mostly 2026-09 to 2026-11."
+    - "No production runtime impact claimed. Operator residual confirmed."
 
 CHANGES:
   repositories:
@@ -45,12 +45,12 @@ VERIFICATION:
 
 KNOWLEDGE:
   confirmed:
-    - High-severity Dependabot on Digital_Double_virtual_workforce remain open, all development scope (npm vite/launch-editor, source-map-js, js-yaml). No critical. No production claim impact.
-    - Residuals persist as operator action (triage/patch or dismiss with justification). Readiness FAIL until resolved remains accurate for product surface.
+    - "High-severity Dependabot on Digital_Double_virtual_workforce remain open, all development scope (npm vite/launch-editor, source-map-js, js-yaml). No critical. No production claim impact."
+    - "Residuals persist as operator action (triage/patch or dismiss with justification). Readiness FAIL until resolved remains accurate for product surface."
   failures:
     - none
   decisions:
-    - Document residual triage. No capability code changes this pass. Continue incremental. Operator residuals unchanged.
+    - "Document residual triage. No capability code changes this pass. Continue incremental. Operator residuals unchanged."
 
 REMAINING:
   incomplete:
