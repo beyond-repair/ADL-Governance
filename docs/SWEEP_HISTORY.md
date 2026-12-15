@@ -1,3 +1,17 @@
+## 2026-12-15T04:07 UTC — GAP-CI-YAML-005 Quote Fix (Sweep-2026-12-15-004)
+* **Selected:** docs/passes/PASS-2026-11-01-612.yaml
+* **Phase:** SELECT → BUILD → VERIFY → PERSIST
+* **Classification:** Governance verification boundary repair. No product changes.
+* **Findings:** 
+  - Unquoted colon scalars ('High:', 'Medium:') in findings list caused ScannerError.
+  - Quoted the three findings strings; local yaml.safe_load now succeeds.
+  - Commit 5cb2b439 applied the repair.
+* **Actions:** Updated PASS-2026-11-01-612.yaml. Created PASS-2026-12-15-004.yaml. Updated this history and OPERATOR_QUEUE. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML residual continue. Next: identify next failing PASS YAML or residual classification.
+* **Evidence:** Local yaml.safe_load success; GitHub commit 5cb2b439e963d0dd60904d4f8be16ffd1129a86b.
+
+Prior content retained below for continuity.
+
 ## 2026-12-15T04:00 UTC — Randomized Completion Sweep (Sweep-2026-12-15-003)
 * **Selected:** sovereign-clean-room (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + CI) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
