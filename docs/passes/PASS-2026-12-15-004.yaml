@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-12-15-004
+  parent_pass: PASS-2026-12-14-621
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: unknown
+  capabilities_verified: unknown
+  gaps_remaining: multiple (GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML residual)
+
+OBJECTIVE:
+  id: GAP-CI-YAML-005
+  description: Fix ScannerError in docs/passes/PASS-2026-11-01-612.yaml by quoting list-item scalars containing unquoted colons. Governance docs only. No product code changes.
+  reason_selected: Next recommended action from OPERATOR_QUEUE (GAP-CI-YAML-005 on PASS-2026-11-01-612.yaml). Highest-value bounded gap for CI verification boundary.
+
+DISCOVERY:
+  findings:
+    - "Live inventory confirmed: 91 repositories for user:beyond-repair."
+    - "PASS-2026-11-01-612.yaml failed yaml.safe_load with ScannerError on unquoted 'High:' and 'Medium:' in findings list."
+    - "Quoted the three findings strings; local safe_load now succeeds and schema keys match."
+    - "Commit 5cb2b439e963d0dd60904d4f8be16ffd1129a86b applied the fix."
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-01-612.yaml
+    - docs/passes/PASS-2026-12-15-004.yaml
+  commits:
+    - 5cb2b439e963d0dd60904d4f8be16ffd1129a86b
+    - this commit
+  capabilities_added_or_changed:
+    - none (YAML parse repair only)
+
+VERIFICATION:
+  tests_run:
+    - local yaml.safe_load on fixed content: PASS
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (history preserved, claim caps intact, no elevation)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - "Unquoted colon in YAML list scalars causes ScannerError; quoting resolves it."
+    - "PASS-2026-11-01-612.yaml now parses."
+  failures:
+    - none
+  decisions:
+    - "Incremental YAML repair preferred over bulk rewrite. Continue residual classification or next invalid file."
+
+REMAINING:
+  incomplete:
+    - Remaining invalid PASS YAMLs (GAP-CI-YAML residual)
+    - Full classification of residual RESEARCH repos (GAP-CLASSIFY-001)
+    - Full capability/dependency graphs (GAP-GRAPHS-001)
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CI-YAML-006
+  action: Identify and quote next failing PASS-*.yaml (or continue residual classification if check_passes green)
+  reason: Incremental closure of CI verification boundary; highest remaining bounded gap.
+  prerequisites:
+    - none
+
+PROVENANCE:
+  state_commit: this
+  evidence:
+    - local yaml.safe_load success
+    - GitHub commit 5cb2b439e963d0dd60904d4f8be16ffd1129a86b
