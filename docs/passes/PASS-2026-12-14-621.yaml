@@ -1,0 +1,74 @@
+PASS:
+  id: PASS-2026-12-14-621
+  parent_pass: PASS-2026-12-14-620
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 80
+  capabilities_verified: 14
+  gaps_remaining: 7
+
+OBJECTIVE:
+  id: GAP-CI-YAML-004
+  description: Identify and repair next invalid PASS-*.yaml by quoting unquoted colon scalars so governance-ci check_passes.py can parse it.
+  reason_selected: Highest-value bounded gap continuing YAML CI repair; restores verification boundary one file at a time.
+
+DISCOVERY:
+  findings:
+    - 50 files failed yaml.safe_load prior to this pass.
+    - First failure was PASS-2026-10-31-609.yaml line with unquoted "Description: Closed-surface...".
+    - After quoting the scalar, that file parses; 49 remain.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-10-31-609.yaml
+    - docs/passes/PASS-2026-12-14-621.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+  commits:
+    - 189d29a51e4166f6bf549ba020fbd14bd215f682 (quote fix)
+  capabilities_added_or_changed:
+    - One additional PASS YAML now valid for check_passes.py.
+
+VERIFICATION:
+  tests_run:
+    - Local python3 scripts/check_passes.py after pull: still fails on next file (PASS-2026-11-01-612.yaml) but target file now parses.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colon-containing scalars are the dominant failure mode in residual PASS YAMLs.
+    - Incremental quoting restores parse without altering semantics.
+  failures: []
+  decisions:
+    - REPAIR existing file in place. No schema change. Preserve history.
+
+REMAINING:
+  incomplete:
+    - 49 remaining invalid PASS-*.yaml (GAP-CI-YAML).
+    - Residual RESEARCH classification and full graphs.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-005
+  action: Identify and quote next failing PASS-*.yaml (currently PASS-2026-11-01-612.yaml), commit, verify parse, persist next pass.
+  reason: Continues highest-value bounded repair of governance verification boundary.
+  prerequisites:
+    - This pass persisted.
+    - Access to update files in ADL-Governance.
+
+PROVENANCE:
+  state_commit: 189d29a51e4166f6bf549ba020fbd14bd215f682
+  evidence:
+    - Commit 189d29a quote fix
+    - Local check_passes.py residual count 49
+    - Prior PASS-2026-12-14-620

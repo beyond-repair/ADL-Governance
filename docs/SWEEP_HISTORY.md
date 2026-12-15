@@ -1,3 +1,17 @@
+## 2026-12-15T00:10 UTC — GAP-CI-YAML-004 Quote Fix (Sweep-2026-12-15-001)
+* **Selected:** docs/passes/PASS-2026-10-31-609.yaml
+* **Phase:** SELECT → BUILD → VERIFY → PERSIST
+* **Classification:** Governance verification boundary repair. No product changes.
+* **Findings:** 
+  - Unquoted colon scalar caused ScannerError.
+  - Quoted the finding string; file now parses.
+  - 49 invalid YAMLs remain.
+* **Actions:** Updated PASS-2026-10-31-609.yaml (commit 189d29a). Created PASS-2026-12-14-621.yaml. Updated this history and OPERATOR_QUEUE. History preserved. Claim caps intact.
+* **Residual:** GAP-CI-YAML continues. Next: PASS-2026-11-01-612.yaml.
+* **Evidence:** Local yaml.safe_load success on target; check_passes residual failure expected.
+
+Prior content retained below for continuity.
+
 ## 2026-12-14T21:08 UTC — Ecosystem Reconstruction Pass (Sweep-2026-12-14-007)
 * **Selected:** Entire accessible GitHub ecosystem (beyond-repair, 91 repos)
 * **Phase:** DISCOVER → AUDIT → MODEL → PERSIST
