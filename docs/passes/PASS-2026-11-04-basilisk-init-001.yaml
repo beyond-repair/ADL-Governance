@@ -5,14 +5,14 @@ PASS:
 STATE:
   global_status: DISCOVERY_IN_PROGRESS
   repositories_scanned: 86
-  repositories_changed: 1 (ADL-Governance: this pass record)
+  repositories_changed: "1 (ADL-Governance: this pass record)"
   capabilities_known: prior + existence of ADL_NEXUS_COMMAND_CENTER
   capabilities_verified: prior (no new verification this pass)
   gaps_remaining: many (full audit of new command center, catalog sync, capability graphs)
 
 OBJECTIVE:
   id: GAP-ECOSYSTEM-DISCOVERY-20261104-001
-  description: Reconstruct current GitHub ecosystem state from live search, identify delta from last observation (2026-11-03: 85 repos), and document new repository beyond-repair/ADL_NEXUS_COMMAND_CENTER.
+  description: "Reconstruct current GitHub ecosystem state from live search, identify delta from last observation (2026-11-03: 85 repos), and document new repository beyond-repair/ADL_NEXUS_COMMAND_CENTER."
   reason_selected: Highest-value bounded first slice for recursive loop start; establishes fresh baseline without mutation of locked catalogs or implementations.
 
 DISCOVERY:
