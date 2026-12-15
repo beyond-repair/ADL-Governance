@@ -17,7 +17,7 @@ OBJECTIVE:
 
 DISCOVERY:
   findings:
-    - Repo: beyond-repair/informational-flux-identity, Python, updated 2026-10-31. Description: Closed-surface identity for the frozen Coherence Drive residual.
+    - "Repo: beyond-repair/informational-flux-identity, Python, updated 2026-10-31. Description: Closed-surface identity for the frozen Coherence Drive residual."
     - Latest CI: flux-identity CI run 41229437530 success on main b33223d (2026-10-31). Multiple recent successes.
     - Has tests/, scripts/, docs/, CLAIM_STATUS.md (large), GASKET.md, witness.json. No releases observed in this pass.
     - Classification consistent with RESEARCH / Claim-0 or low; no production/thrust claims in recent commits.
