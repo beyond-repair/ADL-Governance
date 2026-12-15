@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-14T21:08 UTC (Sweep-2026-12-14-007 — Ecosystem Reconstruction Pass)
+**Last Updated:** 2026-12-15T00:20 UTC (Sweep-2026-12-15-002 — Mandatory Live Verification Pass)
 
 **Account:** beyond-repair
 
@@ -26,20 +26,24 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure). **RepoRover-** (Claim 0, historical README scraper sketch, tests + CI workflow present, offline demo verified, GitHub archived flag false — operator-gated).
 
-## This Cycle: Ecosystem Reconstruction Pass (Sweep-2026-12-14-007)
-Full live inventory reconfirmed (91 repos). Key governing artifacts (ADL-Governance constitution + passes, aegis-repo-graph locked catalog) inspected. Latest prior pass (619) and recent sweeps (btc-adl-trader) incorporated. New PASS-2026-12-14-620 persisted as baseline. No product code changes. No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
+## This Cycle: Mandatory Live Verification Pass (Sweep-2026-12-15-002)
+Performed explicit live verification on mandatory pillars:
+- **forge-aegis**: Branches present (main + repair/*). No releases/tags. CI workflow (.github/workflows/ci.yml) present. Tests present (python/tests/test_*.py). README and docs (CLAIM_STATUS.md, V0_1_VERTICAL_SLICE.md, THREAT_MODEL.md) confirm RUNNABLE SKETCH / Claim software. No network, offline. Classification ACTIVE retained. Code > docs.
+- **sovereign-clean-room**: No releases/tags. CI badge present (python-tests.yml). Tests directory present. README + CLAIM_STATUS confirm offline cognitive substrate, fail-closed. High docs/governance. ACTIVE retained.
+- **BlockSwarm**: No releases/tags listed (prior tag lineage noted in README as historical). Foundry/Solidity substrate. README confirms AI advises · cannot execute invariant. ACTIVE retained. No mainnet claims.
+- **Digital_Double_virtual_workforce**: No releases/tags. Tests (pytest + smoke). README confirms typed agents, orchestrator. Optional UI. High Dependabot residual (cross-spawn high alerts) reconfirmed. ACTIVE retained. No claim elevations.
 
-No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
+Live inventory of 91 reconfirmed. No product code changes. No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues.
-High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+High Dependabot residual on Digital_Double_virtual_workforce reconfirmed (multiple high cross-spawn / vite alerts open).
 No critical CI failures on reviewed pillars or this cycle. Full Phase 4-10 for residual repositories remain open.
 Exit criteria not fully met (full graphs, complete deep classification, all demonstrated/planned distinction residual).
 
-**Exit Criteria:** Governed reconstruction completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed verification completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md. High Dependabot residual escalated for review.
