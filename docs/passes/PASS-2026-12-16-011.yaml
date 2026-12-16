@@ -1,0 +1,69 @@
+PASS:
+  id: PASS-2026-12-16-011
+  parent_pass: null
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 72
+  capabilities_verified: 6
+  gaps_remaining: 11
+OBJECTIVE:
+  id: GAP-CI-YAML-001
+  description: "Incremental repair of governance pass YAML: quote scalars containing ':' in PASS-2026-11-05-661.yaml so checker accepts it."
+  reason_selected: "Highest-value next bounded slice from OPERATOR_QUEUE after prior sweep; continues CI-YAML residual without product mutation."
+DISCOVERY:
+  findings:
+    - Live census ~91 under beyond-repair.
+    - check_passes.py fails on non-matching filenames (basilisk-init etc.) and on unquoted ':' in several numeric PASS files.
+    - PASS-2026-11-05-661.yaml had unquoted description/reason/action/invariants with ':' causing ScannerError.
+    - After quoting, local safe_load succeeds.
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-05-661.yaml
+    - docs/passes/PASS-2026-12-16-011.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+  commits:
+    - fix: quote scalars... (6a203cda)
+    - this commit
+  capabilities_added_or_changed:
+    - YAML validity for one additional pass file
+VERIFICATION:
+  tests_run:
+    - Local python3 -c yaml.safe_load on fixed content: success
+    - No full check_passes.py (blocked by non-matching names)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, claim discipline, no elevation)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Incremental quoting repairs ScannerError on colon-containing scalars.
+    - Non-matching PASS-*-basilisk-*.yaml files exist and block full checker until renamed or schema extended.
+  failures: []
+  decisions:
+    - Docs-only repair. Continue incremental quoting. Address non-matching names in future slice.
+REMAINING:
+  incomplete:
+    - Remaining ~45+ PASS files with unquoted colons
+    - Non-matching basilisk pass filenames
+    - Full classification and graphs
+  blockers:
+    - none for this slice
+  new_gaps:
+    - GAP-CI-YAML-NONMATCHING: basilisk-named PASS files do not match PASS-YYYY-MM-DD-N.yaml pattern
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: "Identify and quote next failing numeric PASS file (e.g. PASS-2026-11-05-666.yaml) or address non-matching names."
+  reason: "Continues highest-value residual on governance CI validity."
+  prerequisites:
+    - This pass committed
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Local yaml.safe_load success on fixed 661
+    - GitHub create_or_update_file commits
