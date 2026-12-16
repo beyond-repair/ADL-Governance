@@ -1,3 +1,18 @@
+## 2026-12-16T23:18 UTC — Residual Classification Verification Sweep (Sweep-2026-12-16-013)
+* **Selected:** btc-adl-trader (residual RESEARCH)
+* **Phase:** DISCOVER (inventory reconfirm total_count=91) → LIVE VERIFY (README.md, CLAIM_STATUS.md, recursive tree) → CLASSIFY → DOCUMENT → GOVERN
+* **Classification:** RESEARCH / Claim ≤ 1 retained. RUNNABLE SKETCH / experimental trading UI / RSI / portfolio simulation workspace. Explicit non-claims intact. No elevations.
+* **Findings:** 
+  - Live recursive tree confirmed App Builder workspace (.grok/skills, .bolt, Vite/TanStack elements).
+  - README.md and CLAIM_STATUS.md explicitly mark experimental, no live trading, no fund movement, no production execution.
+  - No CI workflow observed. No releases/tags noted.
+  - Pillars remain ACTIVE as verified in Sweep-2026-12-16-012. forge-aegis releases/tags empty reconfirmed.
+* **Actions:** Live github___search_repositories, github___get_file_contents (README, CLAIM_STATUS), github___get_repository_tree (recursive). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual unchanged.
+* **Evidence:** Live GitHub tools. Code/docs hierarchy. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-16T20:15 UTC — Mandatory Live Verification Sweep (Sweep-2026-12-16-012)
 * **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
 * **Phase:** DISCOVER (inventory reconfirm total_count=91) → LIVE VERIFY (root trees, CLAIM_STATUS.md, .github/workflows, releases, tags, security advisories) → CLASSIFY → DOCUMENT → GOVERN
