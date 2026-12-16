@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-16T14:05 UTC (Sweep-2026-12-16-010 — Randomized Completion Sweep: RealityOS)
+**Last Updated:** 2026-12-16T20:15 UTC (Sweep-2026-12-16-012 — Mandatory Live Verification of Pillars)
 
 **Account:** beyond-repair
 
@@ -26,15 +26,15 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure). **RepoRover-** (Claim 0, historical README scraper sketch, tests + CI workflow present, offline demo verified, GitHub archived flag false — operator-gated).
 
-## This Cycle: Randomized Completion Sweep (Sweep-2026-12-16-010)
-**Selected:** RealityOS (random from 91)
-**Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT
-**Findings:**
-- Live tree: backend/app (FastAPI main, models, services/simulation.py + scenario.py, agents/simulation_quality.py stub, api/routes.py), backend/tests/test_simulation_engine.py (18 passed historical), demo.py, requirements.txt, CLAIM_STATUS.md, GOVERNANCE.md, POLSIA_PROMPT.md, README.md, SECURITY.md, .github/workflows/research-guard.yml.
-- README.md and CLAIM_STATUS.md explicitly mark RESEARCH / Claim ≤ 1 / RUNNABLE SKETCH. In-memory heuristic what-if API. Explicit non-claims on OS, persistence, connectors, calibrated forecasts, production autonomy.
-- CI: research-guard latest run (id 37648961131) conclusion=success on main. Tests cover heuristics, HTTP flow, quality stub.
-- Classification retained as RESEARCH. Termination conditions MET under claim discipline. No critical issues. Archive not indicated.
-**Actions:** Live get_repository_tree (recursive), get_file_contents (README.md, CLAIM_STATUS.md, research-guard.yml), actions_list (workflow runs). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+## This Cycle: Mandatory Live Verification (Sweep-2026-12-16-012)
+**Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
+**Phase:** DISCOVER → LIVE VERIFY (CI workflows, CLAIM_STATUS, releases/tags, security advisories, tree structure) → CLASSIFY → DOCUMENT
+**Findings (evidence hierarchy: code/CI/docs > priors):**
+- **forge-aegis**: ACTIVE. CI workflow ci.yml present. CLAIM_STATUS.md confirms offline Python reference pipeline, tests (validator + pipeline), prior CI success. No releases, no tags. No security advisories. Explicit non-claims (no full product, no kernel agent, no Forge language compiler). Classification retained.
+- **sovereign-clean-room**: ACTIVE. CI workflow python-tests.yml present. CLAIM_STATUS.md confirms offline cognitive substrate, tests present, CI present. No releases, no tags. No security advisories. Explicit non-claims. Classification retained.
+- **BlockSwarm**: ACTIVE. CI workflow foundry.yml present. CLAIM_STATUS.md confirms contracts + Foundry tests, advice/execution separation invariant. No releases, no tags. No security advisories. Explicit non-claims (no mainnet, no AI execution of value). Classification retained.
+- **Digital_Double_virtual_workforce**: ACTIVE. CI workflow ci.yml present. CLAIM_STATUS.md confirms Python package + tests + optional UI. No releases, no tags. No security advisories listed (Dependabot residual noted separately). Explicit non-claims. Classification retained.
+**Actions:** Live search_repositories (inventory=91), get_file_contents (root trees, CLAIM_STATUS.md, workflows), list_releases/list_tags (empty), list_repository_security_advisories (empty). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
 
 Live inventory of 91 reconfirmed. No product code changes. No claim elevations. Evidence hierarchy: Code/docs > priors. All destructive proposals remain operator-gated.
 
