@@ -1,3 +1,18 @@
+## 2026-12-16T20:15 UTC — Mandatory Live Verification Sweep (Sweep-2026-12-16-012)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
+* **Phase:** DISCOVER (inventory reconfirm total_count=91) → LIVE VERIFY (root trees, CLAIM_STATUS.md, .github/workflows, releases, tags, security advisories) → CLASSIFY → DOCUMENT → GOVERN
+* **Classification:** All four retained as ACTIVE under claim discipline. No elevations.
+* **Findings:** 
+  - forge-aegis: CI ci.yml present; CLAIM_STATUS confirms runnable sketch + prior CI success; tests referenced; no releases/tags; no security advisories; explicit non-claims intact.
+  - sovereign-clean-room: CI python-tests.yml present; CLAIM_STATUS confirms offline substrate + tests + CI; no releases/tags; no security advisories; explicit non-claims intact.
+  - BlockSwarm: CI foundry.yml present; CLAIM_STATUS confirms contracts + Foundry tests + invariant; no releases/tags; no security advisories; explicit non-claims intact.
+  - Digital_Double_virtual_workforce: CI ci.yml present; CLAIM_STATUS confirms Python core + tests + optional UI; no releases/tags; no security advisories listed (Dependabot residual separate); explicit non-claims intact.
+* **Actions:** Live github___search_repositories, github___get_file_contents (multiple), github___list_releases, github___list_tags, github___list_repository_security_advisories. Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual unchanged.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-16T17:10 UTC — CI-YAML Incremental Repair (PASS-2026-12-16-011)
 * **Selected:** PASS-2026-11-05-661.yaml (next after prior GAP-CI-YAML recommendation)
 * **Phase:** AUDIT (local PyYAML parse) → REPAIR (quote scalars containing special chars) → PERSIST (new pass + history + queue)
