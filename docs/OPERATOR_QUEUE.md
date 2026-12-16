@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-16T14:05 UTC (Sweep-2026-12-16-010 — RealityOS randomized completion)
+**Last Updated:** 2026-12-16T17:10 UTC (PASS-2026-12-16-011 — CI-YAML incremental repair of PASS-2026-11-05-661)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues. Next: identify and quote next failing file (e.g. PASS-2026-11-05-661.yaml).
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues. Next: identify and quote next failing numeric file (e.g. PASS-2026-11-05-666.yaml) or address non-matching names.
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related (vite / launch-editor). Operator review recommended; non-critical for CI green status. Reconfirmed prior cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
@@ -13,8 +13,8 @@
 - aegis-repo-graph: Classification RESEARCH / Claim ≤1 reconfirmed. Locked snapshot validator, CI green, drift witnesses intact. No action required.
 - btc-adl-trader: Classification RESEARCH / Claim ≤1 reconfirmed prior cycle. Experimental trading UI / RSI / portfolio simulation workspace. README + CLAIM_STATUS present. No CI. No action required beyond residual classification.
 - coherence-dynamics: Classification RESEARCH / Claim ≤1 reconfirmed prior cycle. Mathematical physics research foundation / Stage A. CI green, tests/docs present, explicit non-claims. No action required.
-- RealityOS: Classification RESEARCH / Claim ≤1 reconfirmed this cycle. In-memory heuristic what-if FastAPI sketch / RUNNABLE SKETCH. research-guard CI green, tests present, explicit non-claims. No action required.
-- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior cycle (BlockSwarm CI green, forge-aegis sketch). ACTIVE retained. No action required.
+- RealityOS: Classification RESEARCH / Claim ≤1 reconfirmed prior cycle. In-memory heuristic what-if FastAPI sketch / RUNNABLE SKETCH. research-guard CI green, tests present, explicit non-claims. No action required.
+- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior cycle. ACTIVE retained. No action required.
 - SEEM-Cognitive-Microservice: Classification SUPERSEDED / Claim 0 reconfirmed prior cycle. Historical microservice line, successor sovereign-clean-room. Tests present, no CI. Archive flag remains false — operator-gated. No action required beyond residual.
 
 ## Destructive / High-Risk (none pending)
@@ -23,4 +23,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot residual noted for operator review. No critical findings that fail CI. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-16-010): RealityOS RESEARCH reconfirmed, termination MET, governance docs updated. Residual CI-YAML and graphs continue. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (PASS-2026-12-16-011): CI-YAML repair on one file, termination MET, governance docs updated. Residual CI-YAML (including non-matching names) and graphs continue. Stop after governed pass. Do not loop.
