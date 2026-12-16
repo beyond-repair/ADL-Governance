@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-15T19:05 UTC (Sweep-2026-12-15-008 — Randomized Completion Sweep: SEEM-Cognitive-Microservice)
+**Last Updated:** 2026-12-16T03:00 UTC (Sweep-2026-12-16-009 — Randomized Completion Sweep: btc-adl-trader)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -11,10 +11,10 @@
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed. Local features verified; live adapters UNSUPPORTED. No action required.
 - aegis-repo-graph: Classification RESEARCH / Claim ≤1 reconfirmed. Locked snapshot validator, CI green, drift witnesses intact. No action required.
-- btc-adl-trader: Classification RESEARCH / Claim ≤1 reconfirmed. README.md added (claim-capped). Experimental trading UI workspace. No CI. No action required beyond residual classification.
+- btc-adl-trader: Classification RESEARCH / Claim ≤1 reconfirmed this cycle. Experimental trading UI / RSI / portfolio simulation workspace. README + CLAIM_STATUS present. No CI. No action required beyond residual classification.
 - coherence-dynamics: Classification RESEARCH / Claim ≤1 reconfirmed prior cycle. Mathematical physics research foundation / Stage A. CI green, tests/docs present, explicit non-claims. No action required.
 - Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior cycle (BlockSwarm CI green, forge-aegis sketch). ACTIVE retained. No action required.
-- SEEM-Cognitive-Microservice: Classification SUPERSEDED / Claim 0 reconfirmed this cycle. Historical microservice line, successor sovereign-clean-room. Tests present, no CI. Archive flag remains false — operator-gated. No action required beyond residual.
+- SEEM-Cognitive-Microservice: Classification SUPERSEDED / Claim 0 reconfirmed prior cycle. Historical microservice line, successor sovereign-clean-room. Tests present, no CI. Archive flag remains false — operator-gated. No action required beyond residual.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated (including SEEM-Cognitive-Microservice). No new escalations this cycle.
@@ -22,4 +22,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot residual noted for operator review. No critical findings that fail CI. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-15-008): Randomized selection of SEEM-Cognitive-Microservice, SUPERSEDED reconfirmed. Persisted updates. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-16-009): Randomized selection of btc-adl-trader, RESEARCH reconfirmed. Persisted updates. Stop after governed sweep. Do not loop.
