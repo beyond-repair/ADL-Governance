@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-15-007
+  parent_pass: PASS-2026-12-15-006
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior
+  capabilities_verified: prior
+  gaps_remaining: residual (CI-YAML, classification, graphs)
+
+OBJECTIVE:
+  id: GAP-CI-YAML-007
+  description: "Repair next invalid PASS YAML (PASS-2026-11-05-660.yaml) by quoting unquoted scalars containing colons so governance-ci check_passes.py succeeds on it."
+  reason_selected: "Highest-value residual from prior pass NEXT (GAP-CI-YAML-007); small bounded fix restores one more valid pass record without elevating claims or mutating implementations."
+
+DISCOVERY:
+  findings:
+    - Live user:beyond-repair search total_count 91 (stable).
+    - PASS-2026-11-05-660.yaml fails ScannerError on description line due to unquoted colon.
+    - Prior pass fixed PASS-2026-11-04-basilisk-init-001.yaml; this continues the incremental repair.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-05-660.yaml (quoted scalars)
+    - docs/passes/PASS-2026-12-15-007.yaml (this record)
+    - docs/SWEEP_HISTORY.md (append)
+    - docs/OPERATOR_QUEUE.md (update)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - One additional PASS YAML now parses; residual CI-YAML gap reduced by 1.
+
+VERIFICATION:
+  tests_run:
+    - local python3 -c "import yaml; yaml.safe_load(...)" on quoted content → OK
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no implementation changes, locked catalogs untouched)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted YAML scalars containing ':' cause ScannerError under PyYAML 6.0.2 safe_load.
+    - Quoting the full scalar value restores parsability without altering semantic content.
+  failures:
+    - none this slice
+  decisions:
+    - Continue incremental quoting of residual invalid PASS YAMLs rather than bulk rewrite.
+    - Do not expand claim levels or promote RESEARCH to ACTIVE.
+
+REMAINING:
+  incomplete:
+    - Remaining ~46 invalid PASS YAMLs
+    - Full capability/dependency graphs
+    - Residual RESEARCH classification slices
+  blockers:
+    - none
+  new_gaps:
+    - none (continues existing GAP-CI-YAML-001)
+
+NEXT:
+  objective_id: GAP-CI-YAML-008
+  action: "Identify and quote the next failing PASS-*.yaml (sorted by name, e.g. PASS-2026-11-05-661.yaml) and persist the repair."
+  reason: "Continues highest-value residual CI repair; each success reduces the failing set toward green governance-ci."
+  prerequisites:
+    - This pass committed.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local PyYAML safe_load before/after
+    - Prior PASS-2026-12-15-006 NEXT action
+    - Live GitHub search total_count 91

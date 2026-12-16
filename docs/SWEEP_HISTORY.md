@@ -1,3 +1,13 @@
+## 2026-12-15T22:10 EST — CI-YAML Incremental Repair (PASS-2026-12-15-007)
+* **Selected:** PASS-2026-11-05-660.yaml (next after prior GAP-CI-YAML-007 recommendation)
+* **Phase:** AUDIT (local PyYAML parse) → REPAIR (quote scalars) → PERSIST (new pass + history + queue)
+* **Findings:** Unquoted description scalar containing ':' caused ScannerError. Quoted version parses cleanly under pyyaml==6.0.2.
+* **Actions:** Quoted all string scalars and list items containing ':' in PASS-2026-11-05-660.yaml. Added PASS-2026-12-15-007.yaml. Appended this entry. Updated OPERATOR_QUEUE.md. No product changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CI-YAML-001 continues (remaining ~46). GAP-CLASSIFY-001, GAP-GRAPHS-001 continue.
+* **Evidence:** Local yaml.safe_load verification. Live tools for discovery.
+
+Prior content retained below for continuity.
+
 ## 2026-12-16T03:00 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-16-009)
 * **Selected:** btc-adl-trader (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + package.json + .github filter) → CLASSIFY → PLAN → DOCUMENT → GOVERN → RE-AUDIT

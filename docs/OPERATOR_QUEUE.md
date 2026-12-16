@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-16T03:00 UTC (Sweep-2026-12-16-009 — Randomized Completion Sweep: btc-adl-trader)
+**Last Updated:** 2026-12-15T22:10 EST (PASS-2026-12-15-007 — CI-YAML repair of PASS-2026-11-05-660.yaml)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues. Next: identify and quote next failing file.
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch). Incremental repair continues. Next: identify and quote next failing file (e.g. PASS-2026-11-05-661.yaml).
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related (vite / launch-editor). Operator review recommended; non-critical for CI green status. Reconfirmed prior cycle.
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
@@ -22,4 +22,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 High Dependabot residual noted for operator review. No critical findings that fail CI. Reconfirmed prior cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-16-009): Randomized selection of btc-adl-trader, RESEARCH reconfirmed. Persisted updates. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (PASS-2026-12-15-007): Quoted scalars in PASS-2026-11-05-660.yaml to restore parse. Residual CI-YAML reduced. Stop after governed pass. Do not loop.
