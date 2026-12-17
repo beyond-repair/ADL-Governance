@@ -1,3 +1,16 @@
+## 2026-12-17T14:19 UTC — CI-YAML Incremental Repair (Sweep-2026-12-17-016 / PASS-2026-12-17-016)
+* **Selected:** GAP-CI-YAML-001 (from OPERATOR_QUEUE next action)
+* **Phase:** SELECT → DISCOVER → AUDIT (PASS-2026-11-05-666.yaml) → REPAIR → VERIFY → DOCUMENT → GOVERN
+* **Classification:** Docs-only. No claim elevation. RESEARCH portfolio status retained.
+* **Findings:** 
+  - PASS-2026-11-05-666.yaml contained unquoted scalars with ':' in description, reason_selected, action, and reason.
+  - PyYAML safe_load failed with ScannerError; after quoting full scalar values it succeeds.
+* **Actions:** Quoted four scalars in docs/passes/PASS-2026-11-05-666.yaml (commit 38b63b6e). Persisted this pass record (4eb0abb3). Updated history and queue. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue (remaining ~44+ invalid PASS YAMLs + non-matching basilisk filenames).
+* **Evidence:** Local yaml.safe_load before/after. GitHub create_or_update_file commits.
+
+Prior content retained below for continuity.
+
 ## 2026-12-17T09:15 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-17-015)
 * **Selected:** ADL_Nexas2.0 (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + package.json + CI runs + Dependabot) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
