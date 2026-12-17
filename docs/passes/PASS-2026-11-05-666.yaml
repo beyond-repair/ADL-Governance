@@ -10,8 +10,8 @@ STATE:
   gaps_remaining: 11
 OBJECTIVE:
   id: GAP-BLOCKSWARM-RESIDUAL-AUDIT
-  description: Residual audit of priority ACTIVE repo BlockSwarm: confirm classification, open PRs, recent CI, tags/releases residual, AI-advises-only invariant. Persist Basilisk pass.
-  reason_selected: Next highest-value bounded slice from prior NEXT after sovereign-clean-room residual: advance priority queue #3 without product mutation or claim elevation.
+  description: "Residual audit of priority ACTIVE repo BlockSwarm: confirm classification, open PRs, recent CI, tags/releases residual, AI-advises-only invariant. Persist Basilisk pass."
+  reason_selected: "Next highest-value bounded slice from prior NEXT after sovereign-clean-room residual: advance priority queue #3 without product mutation or claim elevation."
 DISCOVERY:
   findings:
     - Live census remains total_count=86 under beyond-repair.
@@ -57,8 +57,8 @@ REMAINING:
     - none specific this pass
 NEXT:
   objective_id: GAP-FORGE-AEGIS-OR-NEXT-PRIORITY
-  action: Select next: audit forge-aegis release blocker status, or continue priority/random selection of remaining repos.
-  reason: Highest-value is advancing next ACTIVE priority in queue while residuals persist.
+  action: "Select next: audit forge-aegis release blocker status, or continue priority/random selection of remaining repos."
+  reason: "Highest-value is advancing next ACTIVE priority in queue while residuals persist."
   prerequisites:
     - This pass committed
 PROVENANCE:
