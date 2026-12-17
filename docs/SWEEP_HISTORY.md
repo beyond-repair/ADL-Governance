@@ -1,3 +1,19 @@
+## 2026-12-17T21:07 UTC — ADL-BASILISK Initial Ecosystem Reconstruction (Sweep-2026-12-17-018 / PASS-2026-12-17-018)
+* **Selected:** Entire accessible GitHub ecosystem (discovery-first)
+* **Phase:** DISCOVER → AUDIT (live repo search, core READMEs, trees) → MODEL (graphs conceptual) → RECORD → GOVERN
+* **Classification:** Discovery only. No claim changes. RESEARCH portfolio status retained.
+* **Findings:** 
+  - 91 public repositories under beyond-repair.
+  - Authority: ADL-Governance (constitution + pass system).
+  - Platform: ADL-Nexus (layered, claim ≤1, RESEARCH).
+  - Graph: aegis-repo-graph (locked 72-repo snapshot).
+  - Residuals: CI-YAML validity, full graphs, deep classification.
+* **Actions:** Live search_repositories (91), get_file_contents on core READMEs and latest pass, get_repository_tree on aegis-repo-graph. Persisted PASS-2026-12-17-018.yaml (commit 44eeef88). No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CI-YAML-001, GAP-GRAPHS-001, GAP-CLASSIFY-001, and new Basilisk graph-update gaps continue.
+* **Evidence:** Live GitHub tool results. Code/docs hierarchy. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-17T17:21 UTC — Phase-3 Mandatory Live Verification (Sweep-2026-12-17-017 / PASS-2026-12-17-017)
 * **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (mandatory Phase 3)
 * **Phase:** SELECT → DISCOVER → AUDIT (CI runs, releases, tags, Dependabot) → CLASSIFY → DOCUMENT → GOVERN
