@@ -1,0 +1,73 @@
+PASS:
+  id: PASS-2026-12-17-018
+  parent_pass: PASS-2026-12-17-016
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 72
+  capabilities_verified: 6
+  gaps_remaining: 11
+OBJECTIVE:
+  id: BASILISK-INIT-001
+  description: "Initial reconstruction of the beyond-repair GitHub ecosystem under ADL-BASILISK recursive engineering directive. Establish current repository, capability, and dependency model from live sources."
+  reason_selected: "First execution of the recursive directive; highest-value is accurate discovery before any mutation."
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repositories.
+    - Core: ADL-Governance (ACTIVE constitution, pass recording, claim validation).
+    - ADL-Nexus (RESEARCH, layered local-first platform, claim ≤1).
+    - aegis-repo-graph (RESEARCH, locked Artifact Graph of 72 repos + relationships).
+    - Additional: Sovereign-OS, LegionOS, btc-adl-trader, forge-aegis related.
+    - Pass system active; latest numeric PASS-2026-12-17-016; history references pending 017.
+    - YAML validity residual remains (unquoted colons, non-matching filenames).
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-17-018.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Persisted initial Basilisk discovery record
+VERIFICATION:
+  tests_run:
+    - Live GitHub search_repositories, get_file_contents, get_repository_tree
+    - YAML structure matches nested schema used by check_passes.py
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no product mutation)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Portfolio size 91 as of 2026-12-17.
+    - Governance is the authority for lifecycle and claims.
+    - aegis-repo-graph holds the locked snapshot graph.
+    - Incremental pass recording is the persistence mechanism.
+  failures: []
+  decisions:
+    - Discovery-first; no new repositories or code changes in this slice.
+    - Next slices should target residual gaps (CI-YAML, graphs update, classification).
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs
+    - Complete claim classification across all 91
+    - YAML validity for all passes
+    - Integration verification of core platforms
+  blockers:
+    - none for discovery
+  new_gaps:
+    - BASILISK-GRAPH-UPDATE-001: refresh aegis-repo-graph observation for current 91
+    - BASILISK-CLASSIFY-001: deep audit of high-value non-core repos
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: "Continue quoting next invalid PASS YAML or address non-matching basilisk filenames to restore full checker."
+  reason: "Highest residual from prior operator queue; unblocks verification of new passes."
+  prerequisites:
+    - This pass committed
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Live GitHub tool results (search, contents, tree)
+    - README and history excerpts
