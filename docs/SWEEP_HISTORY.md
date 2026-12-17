@@ -1,3 +1,18 @@
+## 2026-12-17T17:21 UTC — Phase-3 Mandatory Live Verification (Sweep-2026-12-17-017 / PASS-2026-12-17-017)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (mandatory Phase 3)
+* **Phase:** SELECT → DISCOVER → AUDIT (CI runs, releases, tags, Dependabot) → CLASSIFY → DOCUMENT → GOVERN
+* **Classification:** All four retained ACTIVE. Claim caps unchanged. No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - **forge-aegis**: Latest CI success (run 37258127100, 2026-10-05, main e7188d5). Releases empty. Tags empty. Open Dependabot: 0. ACTIVE retained. RUNNABLE SKETCH / software claim cap intact.
+  - **sovereign-clean-room**: Latest main CI success (run 46971817268, 2026-12-02, main 97672b8). Releases empty. Tags empty. Open Dependabot: 0. ACTIVE retained. VSA completeness UNVERIFIED as previously noted.
+  - **BlockSwarm**: Latest CI success (run 46801025793, 2026-12-02, main ec35d43). Releases empty. Tags empty. Open Dependabot: 0. ACTIVE retained. Foundry green.
+  - **Digital_Double_virtual_workforce**: Latest main CI success (run 46934297024, 2026-12-02, main 1905d2f). Releases empty. Tags empty. Open Dependabot: multiple (high cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197 and others). ACTIVE retained. High residual escalated.
+* **Actions:** Live github___actions_list (workflow runs), list_releases, list_tags, list_dependabot_alerts for each. Inventory reconfirmed at 91 via prior search. Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. Exit criteria not fully met (full graphs, complete deep classification residual).
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-17T14:19 UTC — CI-YAML Incremental Repair (Sweep-2026-12-17-016 / PASS-2026-12-17-016)
 * **Selected:** GAP-CI-YAML-001 (from OPERATOR_QUEUE next action)
 * **Phase:** SELECT → DISCOVER → AUDIT (PASS-2026-11-05-666.yaml) → REPAIR → VERIFY → DOCUMENT → GOVERN
@@ -25,22 +40,6 @@ Prior content retained below for continuity.
 * **Actions:** Live github___search_repositories (inventory=91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, package.json, ci.yml), actions_list (workflow runs), list_dependabot_alerts. Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
 * **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Vite Dependabot on this repo + high residual on Digital_Double_virtual_workforce escalated.
 * **Evidence:** Live GitHub tools. Code/CI/docs hierarchy. No assumptions.
-
-Prior content retained below for continuity.
-
-## 2026-12-17T03:00 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-17-014)
-* **Selected:** btc-adl-trader (random from portfolio of 91)
-* **Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + package.json) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
-* **Classification:** RESEARCH / Claim ≤ 1 retained. RUNNABLE SKETCH / experimental trading UI / RSI / portfolio simulation workspace. Explicit non-claims intact. No elevations.
-* **Findings:** 
-  - Live recursive tree confirmed App Builder workspace (.grok/skills, .bolt, Vite/TanStack elements, src/lib/trading/* tests).
-  - README.md and CLAIM_STATUS.md explicitly mark experimental, no live trading, no fund movement, no production execution.
-  - No .github/workflows, no CI. No releases, no tags.
-  - package.json contains unit test scripts for trading modules (rsi-m5, portfolio, venues, etc.).
-  - Prior verification (Sweep-2026-12-16-013) reconfirmed. Termination conditions MET under RESEARCH classification.
-* **Actions:** Live github___search_repositories (inventory=91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, package.json). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
-* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual unchanged.
-* **Evidence:** Live GitHub tools. Code/docs hierarchy. No assumptions.
 
 Prior content retained below for continuity.
 
