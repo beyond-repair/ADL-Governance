@@ -1,3 +1,19 @@
+## 2026-12-18T03:07 UTC — ADL-BASILISK ADL-Nexus Core Audit (Sweep-2026-12-18-020 / PASS-2026-12-18-020)
+* **Selected:** ADL-Nexus core structure and claim status
+* **Phase:** DISCOVER → AUDIT (README, CLAIM_STATUS, pyproject, core tree) → MODEL → RECORD → GOVERN
+* **Classification:** RESEARCH / Claim ≤1 retained. No elevations. Explicit unsupported live claims reconfirmed.
+* **Findings:** 
+  - Version 0.3.2 confirmed.
+  - Core modules present (kernel, nexus, objective, pathways, version).
+  - Layers 0-8 directories exist; production/live adapters UNSUPPORTED.
+  - Zero runtime deps; local verified units (anchors, supervised workforce) vs unsupported claims.
+  - Portfolio inventory remains 91.
+* **Actions:** Live get_file_contents and get_repository_tree. Created PASS-2026-12-18-020.yaml. Updated this history. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001, GAP-NEXUS-PATHWAY-DETAIL-001 continue.
+* **Evidence:** Live GitHub tools. Code/docs hierarchy. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-17T23:45 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-17-019 / PASS-2026-12-17-019)
 * **Selected:** LegionOS (random from portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT (live tree + README + CLAIM_STATUS + docs + tests + CI runs) → CLASSIFY → DOCUMENT → GOVERN → RE-AUDIT
