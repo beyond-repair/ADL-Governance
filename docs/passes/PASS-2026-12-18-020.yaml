@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-12-18-020
+  parent_pass: PASS-2026-12-17-019
+
+STATE:
+  global_status: RESEARCH portfolio under ADL-Governance constitution; claim caps intact
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 15
+  capabilities_verified: 8
+  gaps_remaining: 5
+
+OBJECTIVE:
+  id: GAP-NEXUS-CORE-AUDIT-001
+  description: Deep audit of ADL-Nexus core package structure, version, claim status, and layered pathways
+  reason_selected: Highest-value next slice after portfolio inventory and random classification; confirms platform core before further graph or classification work
+
+DISCOVERY:
+  findings:
+    - ADL-Nexus version 0.3.2 confirmed in pyproject.toml and CLAIM_STATUS.md
+    - Lifecycle RESEARCH, published claim ≤1, local ceiling 2; no Level 2 evidence
+    - Core package: kernel.py, nexus.py, objective.py, pathways.py, version.py present
+    - Layers 0-8 directories exist; production/live adapters UNSUPPORTED as declared
+    - Zero runtime dependencies; stdlib + optional pytest
+    - CLAIM_STATUS explicitly lists verified local units (anchors, supervised workforce) vs unsupported live claims
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-18-020.yaml
+    - docs/SWEEP_HISTORY.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - none (audit only)
+
+VERIFICATION:
+  tests_run:
+    - none (docs/audit pass)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ADL-Nexus remains RESEARCH claim ≤1 with explicit unsupported boundaries
+    - Core modules and packaging match documented quick-start
+  failures:
+    - none
+  decisions:
+    - No claim elevation; no code changes to product repos
+
+REMAINING:
+  incomplete:
+    - Full capability graph population
+    - Deep classification of remaining RESEARCH repos
+  blockers:
+    - none
+  new_gaps:
+    - GAP-NEXUS-PATHWAY-DETAIL-001 (detailed pathway action verification)
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and fully audit one remaining high-priority RESEARCH repository (e.g. SEEM-2.0 or sovereign-clean-room)
+  reason: Continue progressive classification while core platform is reconfirmed
+  prerequisites:
+    - Access to live GitHub tree and CI
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - github___get_file_contents on README.md, CLAIM_STATUS.md, pyproject.toml
+    - github___get_repository_tree on core/
+    - prior passes 018 and 019
