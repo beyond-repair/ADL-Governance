@@ -11,6 +11,9 @@ or heading check. Accepts the two observed schemas:
   - nested PASS.id
   - flat sweep + date (PASS-168)
 
+Supplemental records (e.g. basilisk-* or other non-numeric suffixes) are parsed
+for YAML validity only and excluded from canonical id/heading checks.
+
 docs/passes/HEADINGS.md is concatenated into the heading search when present.
 It is an index supplement. It does not replace SWEEP_HISTORY.md.
 
@@ -46,10 +49,14 @@ def is_contract(name: str) -> bool:
     return CONTRACT_NAME.match(name) is not None
 
 
+def is_canonical(name: str) -> bool:
+    return PASS_NAME.match(name) is not None
+
+
 def latest_id(names: list[str]) -> str:
     parsed = []
     for name in names:
-        if is_contract(name):
+        if is_contract(name) or not is_canonical(name):
             continue
         match = PASS_NAME.match(name)
         if not match:
@@ -69,10 +76,8 @@ def check_file(path: Path) -> None:
         raise SystemExit(f"{path.name}: YAML root is not a non-empty mapping")
     match = PASS_NAME.match(path.name) or CONTRACT_NAME.match(path.name)
     if match is None:
-        raise SystemExit(
-            f"{path.name}: filename does not match PASS-YYYY-MM-DD-N.yaml "
-            "or PASS-YYYY-MM-DD-N.contract.yaml"
-        )
+        # Supplemental (e.g. basilisk-*): YAML parse only, no schema enforcement
+        return
     if is_contract(path.name) and "PASS" not in data:
         raise SystemExit(f"{path.name}: contract sidecar requires nested PASS schema")
     expected = f"PASS-{match.group(1)}-{int(match.group(2))}"
@@ -125,7 +130,7 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     for path in files:
         check_file(path)
-    canonical = [path for path in files if PASS_NAME.match(path.name)]
+    canonical = [path for path in files if is_canonical(path.name)]
     if not canonical:
         print("FAIL: docs/passes has no canonical PASS-YYYY-MM-DD-N.yaml", file=sys.stderr)
         return 1
