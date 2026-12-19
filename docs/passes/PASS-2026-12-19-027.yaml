@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-12-19-027
+  parent_pass: PASS-2026-12-18-020
+
+STATE:
+  global_status: RESEARCH portfolio under ADL-Governance constitution; claim caps intact; 91 repositories
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 15
+  capabilities_verified: 8
+  gaps_remaining: 5
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Reconstruct ecosystem from GitHub and persist initial Basilisk pass confirming residual classification path
+  reason_selected: Directive requires reconstruction before local work; highest-value is confirming ongoing GAP-CLASSIFY-001 after prior sweeps
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repositories
+    - ADL-Governance is the constitution with 415+ pass records in docs/passes/
+    - Latest prior pass PASS-2026-12-18-020 audited ADL-Nexus (RESEARCH / claim ≤1)
+    - OPERATOR_QUEUE updated 2026-12-19 with Sweep-026 on My-mind-A.I. (SUPERSEDED / Claim 0)
+    - SEEM-2.0-Self-Evolving-Emergent-Mind confirmed SUPERSEDED / Claim 0, successor sovereign-clean-room
+    - Residual gaps: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-19-027.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - none (reconstruction and confirmation only)
+
+VERIFICATION:
+  tests_run:
+    - none (docs/audit pass)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem is under continuous recursive governance with pass records as persistent memory
+    - Claim caps and lifecycle classifications are actively maintained
+    - SEEM line is SUPERSEDED in favor of sovereign-clean-room
+  failures:
+    - none
+  decisions:
+    - Continue progressive classification of residual RESEARCH repos; no claim elevations
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graphs
+    - Deep audits of remaining residual repositories
+  blockers:
+    - none
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and fully audit one remaining high-priority residual RESEARCH repository (e.g. finite-gasket-spectral-derivatives or ware-constant-phenomenology)
+  reason: Continue progressive classification while core and superseded lines are reconfirmed
+  prerequisites:
+    - Access to live GitHub tree and CI
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - github___get_me, search_repositories (91 items)
+    - get_repository_tree and get_file_contents on ADL-Governance and SEEM-2.0
+    - SWEEP_HISTORY.md and OPERATOR_QUEUE.md as of 2026-12-19
