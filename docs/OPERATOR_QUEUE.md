@@ -1,11 +1,11 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T14:05 UTC (Sweep-2026-12-20-031 — Random Selection Sweep: Digital_Double_Virtual_Workforce_4.)
+**Last Updated:** 2026-12-20T14:14 UTC (Sweep-2026-12-20-032 — CI-YAML Repair: PASS-2026-11-06-670.yaml quoted)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues.
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues. This cycle: PASS-2026-11-06-670.yaml repaired (quoted scalars). 43 remaining. Next: repair PASS-2026-11-06-671.yaml or subsequent.
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related (vite / launch-editor). Operator review recommended; non-critical for CI green status. Reconfirmed prior.
 - **Critical Dependabot (prior):** ADL_Nexas2.0 — Vite network-exposed development server permits remote code execution (GHSA-p4f5-76q4-ffq7 / CVE-2026-140097, critical). Additional high cross-spawn alert open. CI workflow present but failing. Operator review recommended before any network exposure of the Vite dev server. Upgrade path available (Vite ≥8.3.7 / 8.2.5 etc.).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
@@ -20,7 +20,7 @@
 - **SEEM-Cognitive-Microservice:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Historical cognitive-microservice line (runnable sketch). Successor sovereign-clean-room. Distinct from underscore variant. Tests present (shapes/persistence/auth only). No CI. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
 - **scale-functional-I:** Classification RESEARCH / Claim 1 reconfirmed prior. Declared I = Perimeter/sqrt(Area) on lattice dumbbells. beta_I no zero on tested families. 0.08 not an input. Rejected Seeley proxy (a0 < 0). Tests + CI present. experimental_validation/thrust/energy-extraction false. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **ADL-Mathematical-Proofs:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Mathematical formalizations of provisional ansatz only (Ware recursion identities via Lean + SymPy). Explicit non-claims for physics/thrust/constants. Methodology, registries, falsification protocols present. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **Digital_Double_Virtual_Workforce_4.:** Classification SUPERSEDED / Claim 0 reconfirmed this cycle. Private naming-lineage predecessor stub. Governance docs + claim-cap unittest + lifecycle workflow only. No application source. Successor Digital_Double_virtual_workforce. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated (`gh repo archive beyond-repair/Digital_Double_Virtual_Workforce_4. --yes`). No action required beyond residual classification.
+- **Digital_Double_Virtual_Workforce_4.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Private naming-lineage predecessor stub. Governance docs + claim-cap unittest + lifecycle workflow only. No application source. Successor Digital_Double_virtual_workforce. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated (`gh repo archive beyond-repair/Digital_Double_Virtual_Workforce_4. --yes`). No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
@@ -28,4 +28,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-031): Random selection sweep of Digital_Double_Virtual_Workforce_4. completed. SUPERSEDED / Claim 0 retained. Residual classification, graphs, and CI-YAML continue. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-032): Incremental YAML repair of PASS-2026-11-06-670.yaml completed (quoted scalars). CI-YAML residual reduced by 1. Residual classification, graphs, and CI-YAML continue. Stop after governed sweep. Do not loop.
