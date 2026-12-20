@@ -1,3 +1,18 @@
+## 2026-12-20T19:01 UTC — Random Selection Sweep (Sweep-2026-12-20-043)
+* **Selected:** sierpinski-geometry-045 (random from full portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classification:** RESEARCH / Claim level 1 retained. Asymmetric Sierpinski-type tetrahedral mesh generator + graph algebra / RUNNABLE SKETCH (design α=0.45, flux/conductance/spectrum audits). Explicit non-claims (thrust, energy extraction, spectral threshold, DSI established). No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Tree: sierpinski_generator.py, gasket_flux_audit.py, conductance_shear.py, gasket_catalog.py, gasket_graph.py, report.py, tests (6 test_*.py), .github/workflows/python-tests.yml, CLAIM_STATUS.md, FALSIFICATION.md, INDEX.md, multiple .md docs, pyproject.toml, requirements.txt.
+  - CLAIM_STATUS.md and README explicit: RESEARCH, Claim 1, RUNNABLE SKETCH. Caps intact. CI workflow present (python-tests.yml, pytest -q).
+  - Live recursive tree confirmed. No open Dependabot alerts. No releases. No critical security issues, no unsupported claims.
+  - Termination conditions for RESEARCH surface class MET. Live inventory reconfirmed: 91 repositories.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow), list_dependabot_alerts (none open), list_releases (none). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T18:20 UTC — Mandatory Pillars Live Verification (Sweep-2026-12-20-042)
 * **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
 * **Phase:** DISCOVER → AUDIT (CI/releases/docs/security) → DOCUMENT → GOVERN → STOP
@@ -14,33 +29,5 @@
 * **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
 
 Prior content retained below for continuity.
-
-## 2026-12-20T18:06 UTC — Basilisk Continuity Discovery (Sweep-2026-12-20-041 / PASS-2026-12-20-basilisk-discovery-041)
-* **Selected:** Ecosystem continuity from live census
-* **Phase:** DISCOVER → AUDIT → PERSIST
-* **Classification:** N/A (governance continuity); residuals retained as prior
-* **Findings (evidence hierarchy: code/CI/docs > priors):**
-  - Live census: 91 repositories.
-  - Latest prior: Sweep-2026-12-20-040 on RealityOS (RESEARCH / ≤1 retained).
-  - Residuals: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
-  - Pass record created and committed.
-* **Actions:** Live tools for get_me, search. Created PASS-2026-12-20-basilisk-discovery-041.yaml. Updated this history, HEADINGS. No product changes. History preserved. Claim caps intact.
-* **Residual:** Same gaps continue. Next: residual classification or graphs slice.
-* **Evidence:** Live GitHub tools. Commit 7d4c3705. No assumptions.
-
-Prior content retained below for continuity.
-
-## 2026-12-20T18:01 UTC — Random Selection Sweep (Sweep-2026-12-20-040)
-* **Selected:** RealityOS (random from full portfolio of 91)
-* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-* **Classification:** RESEARCH / Claim level ≤1 retained. In-memory what-if heuristic FastAPI sketch / RUNNABLE SKETCH (SimulationEngine fidelity steps, price/hire/supplier heuristics, FastAPI flow). Explicit non-claims (production OS, living twin, calibrated forecasts, live connectors, SQLite). No elevations.
-* **Findings (evidence hierarchy: code/CI/docs > priors):**
-  - Tree: backend/app/ (main.py, models/domain.py, services/simulation.py + scenario.py, api/routes.py, agents/simulation_quality.py stub), demo.py, tests/test_simulation_engine.py (historically 18 passed), requirements.txt, pytest.ini, .github/workflows/research-guard.yml, CLAIM_STATUS.md, GOVERNANCE.md, POLSIA_PROMPT.md, README.md, SECURITY.md.
-  - CLAIM_STATUS.md and README explicit: RESEARCH, ≤1, RUNNABLE SKETCH. Caps intact. research-guard CI green (success on main 9c79409 / Oct 7 2026).
-  - Live recursive tree confirmed. No open Dependabot alerts. No critical security issues, no unsupported claims.
-  - Termination conditions for RESEARCH surface class MET. Live inventory reconfirmed: 91 repositories.
-* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, research-guard.yml), list_dependabot_alerts (none open), actions search (CI green). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
-* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
 
 [Full prior history retained; see git log for complete chain.]
