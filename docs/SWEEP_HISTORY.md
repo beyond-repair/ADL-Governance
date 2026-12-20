@@ -1,3 +1,19 @@
+## 2026-12-20T16:10 UTC — Reconstruction Sweep (Sweep-2026-12-20-037 / PASS-2026-12-20-037)
+* **Selected:** Ecosystem reconstruction from ADL-Governance (governing source)
+* **Phase:** DISCOVER → AUDIT → MODEL → SELECT NEXT → PERSIST
+* **Classification:** N/A (governance reconstruction); residuals retained as prior
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Live census: 91 repositories.
+  - Latest prior: Sweep-2026-12-20-036 on aegis-repo-graph (RESEARCH / ≤1 retained, locked snapshot).
+  - Residuals: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
+  - Pillars ACTIVE; ADL-Nexus RESEARCH.
+  - Pass record created and committed.
+* **Actions:** Live tools for get_me, search, get_file_contents on key docs. Created PASS-2026-12-20-037.yaml. Updated this history, OPERATOR_QUEUE, HEADINGS. No product changes. History preserved. Claim caps intact.
+* **Residual:** Same gaps continue. Next: residual classification slice.
+* **Evidence:** Live GitHub tools. Commit 39e050fa. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T16:05 UTC — Random Selection Sweep (Sweep-2026-12-20-036)
 * **Selected:** aegis-repo-graph (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
