@@ -1,3 +1,18 @@
+## 2026-12-20T21:10 UTC — YAML Repair Slice (Sweep-2026-12-20-048)
+* **Selected:** GAP-CI-YAML-001 residual (PASS-2026-11-06-682.yaml)
+* **Phase:** DISCOVER → AUDIT → SELECT SMALL SLICE → BUILD → VERIFY → PERSIST
+* **Classification:** Maintenance / Claim ≤0 retained. Structural YAML validity restored for one historical pass record. No content semantic change beyond tab replacement. No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - scripts/check_passes.py requires all docs/passes/PASS-*.yaml to parse via yaml.safe_load and match nested or flat schema, plus SWEEP_HISTORY headings.
+  - PASS-2026-11-06-682.yaml contained invalid tab character preventing parse ("81\to86").
+  - 43 total parse failures observed locally prior to fix.
+  - Live portfolio: 91 public repositories. ADL-Governance remains ACTIVE governing source.
+* **Actions:** Replaced tab with " to " in the finding line. Committed via GitHub API (2e38472). Local validation passed. This history and new pass record added. No product changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CI-YAML-001 continues (~42 remaining). GAP-CLASSIFY-001, GAP-GRAPHS-001 continue.
+* **Evidence:** Local yaml.safe_load, GitHub commit. Stop after bounded repair. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T21:00 UTC — Random Selection Sweep (Sweep-2026-12-20-047)
 * **Selected:** docs (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
@@ -27,4 +42,3 @@ Prior content retained below for continuity.
 * **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
 
 Prior content retained below for continuity.
-

@@ -1,37 +1,19 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T21:00 UTC (Sweep-2026-12-20-047 — docs ARCHIVED Classification)
+**Last Updated:** 2026-12-20T21:10 UTC (Sweep-2026-12-20-048 — YAML tab repair slice)
 
 ## Current Items (non-destructive)
-- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
-- GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues. Prior cycle: fixed and pushed quoted scalars in PASS-2026-11-06-671/672/673.yaml. Local parse advanced. ~42 residual parse failures (tabs, complex structures) remain. Continue next slice on PASS-2026-11-06-682.yaml (tab character).
-- High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related (vite / launch-editor). Operator review recommended; non-critical for CI green status. Reconfirmed this cycle.
-- **Critical Dependabot (prior):** ADL_Nexas2.0 — Vite network-exposed development server permits remote code execution (GHSA-p4f5-76q4-ffq7 / CVE-2026-140097, critical). Additional high cross-spawn alert open. CI workflow present but failing. Operator review recommended before any network exposure of the Vite dev server. Upgrade path available (Vite ≥8.3.7 / 8.2.5 etc.).
-- Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
-- All prior optional items remain operator-gated or residual. No new escalations this cycle.
-- ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed prior. Local features verified; live adapters UNSUPPORTED. No action required.
-- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior (Sweep-2026-12-20-045). All CI green on latest runs. ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
-- **RealityOS:** Classification RESEARCH / Claim ≤1 reconfirmed prior (Sweep-2026-12-20-040). In-memory what-if heuristic FastAPI sketch / RUNNABLE SKETCH. Tree: backend/services/simulation.py + tests (18 passed historically), research-guard CI green. CLAIM_STATUS + README explicit. Caps intact. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **sierpinski-geometry-045:** Classification RESEARCH / Claim level 1 reconfirmed prior (Sweep-2026-12-20-043). Asymmetric Sierpinski-type tetrahedral mesh generator + graph algebra / RUNNABLE SKETCH (design α=0.45). Tests present, CI workflow present, CLAIM_STATUS + README + FALSIFICATION explicit non-claims. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- LegionOS: Classification RESEARCH / Claim 0 reconfirmed prior. Unvalidated concept sketch / architectural notes only for 5-layer holarchy. Docs + docs-presence CI green. README + CLAIM_STATUS present. No runtime implementation. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **aegis-repo-graph:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Deterministic validator of locked 2026-09-04 Artifact Graph (73 artifacts, 21 relationships). Tests + CI structure present. Explicit non-claims. Catalog expansion remains operator-only. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **atomicdreamlabs1.1:** Classification RESEARCH / Claim 0–1 reconfirmed prior. Residual test assertion closed. 151 tests + typecheck green. Explicit non-claims intact. No action required beyond residual classification.
-- **momentum-closure:** Classification RESEARCH / Claim 1 reconfirmed prior. Classical bookkeeping + helpers only. 16 pytest passed (prior). CI present. Physical residual / thrust / Ware flux / energy-extraction all UNSUPPORTED. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **seem-identity-unifier:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Claim-capped identity map for three SEEM repositories. CI green. Deterministic tests present. No SUPERSEDES. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **My-mind-A.I.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Early 2023 agent sketch. Successor sovereign-clean-room. README + CLAIM_STATUS + COMPLETION_REPORT present. Tests pass locally. CI non-functional documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
-- **SEEM-Cognitive-Microservice:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Historical cognitive-microservice line. Successor sovereign-clean-room. Tests present. No CI. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
-- **scale-functional-I:** Classification RESEARCH / Claim 1 reconfirmed prior. Declared I = Perimeter/sqrt(Area). Tests + CI present. experimental_validation/thrust/energy-extraction false. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **ADL-Mathematical-Proofs:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Mathematical formalizations of provisional ansatz only. Explicit non-claims. Docs CI green. Termination MET for RESEARCH surface. No action required beyond residual classification.
-- **Digital_Double_Virtual_Workforce_4.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Private naming-lineage predecessor stub. No application source. Successor Digital_Double_virtual_workforce. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
-- **Sovereign-Epistemic-Reality-Engine:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Architectural baseline / specification skeleton only. Docs + inventory tests + skeleton CI green. Explicit non-claims. Termination MET for RESEARCH skeleton. No action required beyond residual classification.
-- **Auto_Legion:** Classification SUPERSEDED / Claim 0 reconfirmed prior (Sweep-2026-12-20-046). Historical legion prototype / AI agent management sketch. Successor sovereign-clean-room. README + CLAIM_STATUS + ARCHIVED.md + supersede-guard CI present. Known defects documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
-- **docs:** Classification ARCHIVED / Claim 0 reconfirmed this cycle (Sweep-2026-12-20-047). Historical Mintlify documentation for SID.ai. Pure docs, last activity 2024-02. Successor concepts absorbed. Termination MET for ARCHIVED class. Archive remains operator-gated. No action required beyond residual classification.
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. This cycle: fixed tab in PASS-2026-11-06-682.yaml (committed 2e38472). ~42 residual parse failures remain (unquoted colons, > scalars, etc.). Continue next slice on next bad file (e.g. PASS-2026-11-07-687.yaml unquoted colon).
+- GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual.
+- GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
+- High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn) and related. Operator review recommended.
+- Critical Dependabot prior on ADL_Nexas2.0 (Vite) remains escalated.
+- All prior items remain as previously documented. No new escalations.
 
 ## Destructive / High-Risk (none pending)
-No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
+No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated.
 
 ## Security Escalations
-Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed this cycle). No other critical findings that fail pillar CI or this cycle.
+Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review. High Dependabot residual noted for Digital_Double_virtual_workforce. No other critical findings.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-047): Random selection of docs. ARCHIVED classification reconfirmed and registered. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-048): Bounded YAML repair on one pass record. Residuals recorded. Stop after governed sweep. Do not loop.

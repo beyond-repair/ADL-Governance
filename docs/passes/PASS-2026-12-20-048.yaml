@@ -1,0 +1,64 @@
+PASS:
+  id: PASS-2026-12-20-048
+  parent_pass: null
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_SWEEPS
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 70
+  capabilities_verified: 2
+  gaps_remaining: 11
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE
+  description: Fix invalid tab character in PASS-2026-11-06-682.yaml to advance YAML parse residual for governance-ci.
+  reason_selected: OPERATOR_QUEUE explicitly recommended next slice on this file for GAP-CI-YAML-001; highest-value bounded repair without claim elevation.
+DISCOVERY:
+  findings:
+    - Live search total_count=91 for user:beyond-repair.
+    - ADL-Governance is the ACTIVE constitution with claim ≤0; pass records and check_passes.py enforce structural YAML + heading consistency.
+    - 43 PASS-*.yaml files had parse failures prior to this pass (tabs, unquoted colons, > scalars).
+    - PASS-2026-11-06-682.yaml contained a literal tab in "81\to86" which prevented yaml.safe_load.
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-06-682.yaml
+  commits:
+    - 2e38472cc9402e2226f581581f17afecb58e3fcf
+  capabilities_added_or_changed:
+    - YAML parse validity for one historical pass record restored
+VERIFICATION:
+  tests_run:
+    - Local yaml.safe_load succeeded on fixed file
+    - Commit accepted by GitHub API
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no product code)
+  overall: PASS
+KNOWLEDGE:
+  confirmed:
+    - Tab characters are invalid in unquoted YAML scalars in this context.
+    - Governance CI depends on all PASS-*.yaml parsing cleanly.
+  failures: []
+  decisions:
+    - Repair historical records in place rather than rewrite; preserve content meaning.
+REMAINING:
+  incomplete:
+    - Remaining ~42 invalid YAML pass files
+    - Full capability and dependency graphs
+  blockers:
+    - None for this slice
+  new_gaps: []
+NEXT:
+  objective_id: GAP-CI-YAML-001-CONTINUE
+  action: Fix the next residual invalid YAML (e.g. unquoted colon in repositories_changed fields or >50 scalars) in one or more PASS-*.yaml files.
+  reason: Continues highest-value residual that blocks governance-ci green status.
+  prerequisites:
+    - No destructive history rewrite
+    - Claim caps held
+PROVENANCE:
+  state_commit: 2e38472cc9402e2226f581581f17afecb58e3fcf
+  evidence:
+    - GitHub commit 2e38472
+    - Local yaml validation
