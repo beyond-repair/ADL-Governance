@@ -1,3 +1,18 @@
+## 2026-12-20T18:06 UTC — Basilisk Continuity Discovery (Sweep-2026-12-20-041 / PASS-2026-12-20-basilisk-discovery-041)
+* **Selected:** Ecosystem continuity from live census
+* **Phase:** DISCOVER → AUDIT → PERSIST
+* **Classification:** N/A (governance continuity); residuals retained as prior
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Live census: 91 repositories.
+  - Latest prior: Sweep-2026-12-20-040 on RealityOS (RESEARCH / ≤1 retained).
+  - Residuals: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
+  - Pass record created and committed.
+* **Actions:** Live tools for get_me, search. Created PASS-2026-12-20-basilisk-discovery-041.yaml. Updated this history, HEADINGS. No product changes. History preserved. Claim caps intact.
+* **Residual:** Same gaps continue. Next: residual classification or graphs slice.
+* **Evidence:** Live GitHub tools. Commit 7d4c3705. No assumptions.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T18:01 UTC — Random Selection Sweep (Sweep-2026-12-20-040)
 * **Selected:** RealityOS (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
