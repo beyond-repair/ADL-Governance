@@ -1,17 +1,17 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T19:30 UTC (Sweep-2026-12-20-044 — Incremental YAML repair GAP-CI-YAML-001)
+**Last Updated:** 2026-12-20T19:20 UTC (Sweep-2026-12-20-045 — Live Pillar Reconfirmation)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue. Recommended next: residual classification or next graph slice.
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues. This cycle: fixed and pushed quoted scalars in PASS-2026-11-06-671/672/673.yaml. Local parse advanced. ~42 residual parse failures (tabs, complex structures) remain. Continue next slice on PASS-2026-11-06-682.yaml (tab character).
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML (unquoted scalars with ': ' or schema mismatch) and non-matching filenames (basilisk-*). Incremental repair continues. Prior cycle: fixed and pushed quoted scalars in PASS-2026-11-06-671/672/673.yaml. Local parse advanced. ~42 residual parse failures (tabs, complex structures) remain. Continue next slice on PASS-2026-11-06-682.yaml (tab character).
 - High Dependabot residual: Digital_Double_virtual_workforce alert (cross-spawn GHSA-w3gc-668g-rf8f / CVE-2026-137197, high) and related (vite / launch-editor). Operator review recommended; non-critical for CI green status. Reconfirmed this cycle.
 - **Critical Dependabot (prior):** ADL_Nexas2.0 — Vite network-exposed development server permits remote code execution (GHSA-p4f5-76q4-ffq7 / CVE-2026-140097, critical). Additional high cross-spawn alert open. CI workflow present but failing. Operator review recommended before any network exposure of the Vite dev server. Upgrade path available (Vite ≥8.3.7 / 8.2.5 etc.).
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed prior. Local features verified; live adapters UNSUPPORTED. No action required.
-- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior (Sweep-2026-12-20-042). All CI green on latest runs. ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
+- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed this cycle (Sweep-2026-12-20-045). All CI green on latest runs. ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
 - **RealityOS:** Classification RESEARCH / Claim ≤1 reconfirmed prior (Sweep-2026-12-20-040). In-memory what-if heuristic FastAPI sketch / RUNNABLE SKETCH. Tree: backend/services/simulation.py + tests (18 passed historically), research-guard CI green. CLAIM_STATUS + README explicit. Caps intact. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **sierpinski-geometry-045:** Classification RESEARCH / Claim level 1 reconfirmed prior (Sweep-2026-12-20-043). Asymmetric Sierpinski-type tetrahedral mesh generator + graph algebra / RUNNABLE SKETCH (design α=0.45). Tests present, CI workflow present, CLAIM_STATUS + README + FALSIFICATION explicit non-claims. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - LegionOS: Classification RESEARCH / Claim 0 reconfirmed prior. Unvalidated concept sketch / architectural notes only for 5-layer holarchy. Docs + docs-presence CI green. README + CLAIM_STATUS present. No runtime implementation. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
@@ -32,4 +32,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed this cycle). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-044): Incremental YAML repair on three early failing pass records. Quoted unquoted colon scalars, pushed, local parse advanced. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-045): Live Phase 3 mandatory pillar reconfirmation. All CI green on latest. Residuals recorded. Stop after governed sweep. Do not loop.
