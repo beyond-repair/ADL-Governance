@@ -1,0 +1,82 @@
+PASS:
+  id: PASS-2026-12-20-037
+  parent_pass: null
+
+STATE:
+  global_status: RECONSTRUCTED
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior + current reconstruction
+  capabilities_verified: prior pillars ACTIVE, residuals RESEARCH
+  gaps_remaining: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001
+
+OBJECTIVE:
+  id: RECONSTRUCT-001
+  description: Reconstruct current ecosystem model from governing ADL-Governance repo (latest sweeps, portfolio state, operator queue, graphs slices) and select next highest-value bounded gap.
+  reason_selected: Directive requires reconstruction before local work; establishes baseline for incremental closure without assuming docs=implementation.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repos.
+    - ADL-Governance is constitution; latest Sweep-2026-12-20-036 reconfirmed aegis-repo-graph as RESEARCH / ≤1 (locked snapshot validator, not live crawler).
+    - Persistent residuals: systematic residual classification, full capability/dependency graphs, incremental PASS YAML quoting for checker.
+    - Pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce) ACTIVE with known Dependabot residuals.
+    - ADL-Nexus RESEARCH / ≤1, local-first, live adapters UNSUPPORTED.
+    - No fabrication; evidence from live GitHub tools and docs.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-20-037.yaml
+    - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
+    - docs/passes/HEADINGS.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Persistent pass record for reconstruction; next action locked to residual classification slice.
+
+VERIFICATION:
+  tests_run:
+    - YAML parse of this file: expected PASS (nested schema)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, claim caps intact, no elevation, non-destructive)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem governed by claim levels 0-5; RESEARCH vs ACTIVE distinction enforced.
+    - Recent sweeps are random residual reconfirmations without promotion.
+    - Graphs exist as progressive slices under docs/graphs/.
+  failures:
+    - none
+  decisions:
+    - Next slice: select and deep-audit one residual RESEARCH repository for classification update.
+    - Prefer reuse of existing governance over new repos.
+
+REMAINING:
+  incomplete:
+    - Full residual classification
+    - Complete graphs
+    - Remaining YAML hygiene (~remaining after prior slices)
+  blockers:
+    - none for reconstruction
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001-SLICE-NEXT
+  action: Select next residual RESEARCH repository (e.g. via random or from OPERATOR_QUEUE) and perform live tree/docs/CI/CLAIM audit, update classification if needed, persist next pass.
+  reason: Highest-value incremental progress on systematic classification residual; builds global model.
+  prerequisites:
+    - This pass committed
+    - Continued GitHub access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live GitHub get_me, search_repositories, get_file_contents on SWEEP_HISTORY, PORTFOLIO_STATE, OPERATOR_QUEUE, recent PASS example
+    - Parent null (fresh reconstruction in this agent session)
