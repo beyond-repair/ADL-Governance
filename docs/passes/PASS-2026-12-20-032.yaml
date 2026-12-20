@@ -1,0 +1,78 @@
+PASS:
+  id: PASS-2026-12-20-032
+  parent_pass: Sweep-2026-12-20-031
+
+STATE:
+  global_status: CONTINUING
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior + CI-YAML partial repair
+  capabilities_verified: prior
+  gaps_remaining: residual classification, graphs, CI-YAML (43 remaining)
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001
+  description: Repair one invalid PASS YAML (PASS-2026-11-06-670.yaml) by quoting scalars containing unquoted colons so check_passes.py advances past the first failure.
+  reason_selected: governance-ci is currently failing on YAML parse errors in historical PASS files; highest-value bounded slice to restore CI integrity incrementally without rewriting history or elevating claims.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; census total_count=91.
+    - check_passes.py fails on first sorted invalid YAML (PASS-2026-11-06-670.yaml) due to unquoted ': ' in description scalar.
+    - 44 total PASS-*.yaml fail safe_load (mostly unquoted colons, some tabs, block scalars).
+    - Live CI runs on main conclude failure for governance-ci.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-06-670.yaml (quoted scalars)
+    - docs/passes/PASS-2026-12-20-032.yaml (this record)
+  commits:
+    - c4b2e173c02edb24299239f5f2ae740a4e9b789b (repair)
+    - this commit (pass record)
+  capabilities_added_or_changed:
+    - Partial progress on GAP-CI-YAML-001: one historical pass now parses.
+
+VERIFICATION:
+  tests_run:
+    - Local clone + pyyaml safe_load on fixed file succeeded.
+    - No full check_passes.py run yet (next failures remain).
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (history preserved, no claim elevation, no product changes)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colons in YAML scalars are a systematic cause of governance-ci failures.
+    - Incremental quoting repairs advance the checker without data loss.
+  failures:
+    - none this slice
+  decisions:
+    - Prefer smallest correct quote repairs over bulk rewrite or schema change.
+    - Continue residual classification in parallel with CI-YAML progress.
+
+REMAINING:
+  incomplete:
+    - Remaining 43 invalid PASS YAMLs.
+    - Full capability/dependency graphs.
+    - Residual classifications.
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: Repair next failing PASS YAML (PASS-2026-11-06-671.yaml or subsequent) by quoting scalars with unquoted colons.
+  reason: Highest-value to restore governance-ci to green by progressive YAML fixes.
+  prerequisites:
+    - Live GitHub access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local safe_load success on repaired file.
+    - Commit c4b2e173c02edb24299239f5f2ae740a4e9b789b.
