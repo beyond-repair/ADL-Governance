@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T23:01 UTC (Sweep-2026-12-20-052 — RepoRover- re-audit)
+**Last Updated:** 2026-12-20T23:20 UTC (Sweep-2026-12-20-053 — coherence-drive re-audit)
 
 ## Current Items (non-destructive)
 - GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. Prior cycle quoted unquoted colon in PASS-2026-11-07-687.yaml. ~41 residual parse failures remain. Continue next slice.
@@ -15,6 +15,6 @@
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated.
 
 ## Security Escalations
-Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review. High Dependabot residual noted for Digital_Double_virtual_workforce. No other critical findings from this cycle (selected ARCHIVED repo CI/tests present, claim-capped).
+Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review. High Dependabot residual noted for Digital_Double_virtual_workforce. No other critical findings from this cycle (selected RESEARCH repo CI/tests presence, claim-capped).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-052): Re-audited RepoRover- (ARCHIVED / Claim 0 confirmed, termination MET except operator-gated archive flag). Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-053): Re-audited coherence-drive (RESEARCH / Claim ≤2 Stage-1 index / Claim-0 runnable sketch confirmed, termination MET). Residuals recorded. Stop after governed sweep. Do not loop.
