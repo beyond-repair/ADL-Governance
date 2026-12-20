@@ -16,7 +16,7 @@ DISCOVERY:
   findings:
     - Authenticated as beyond-repair; 81 public_repos reported by get_me, live search total_count=86.
     - Central governing repos: ADL-Governance (ACTIVE constitution), ADL-Nexus (RESEARCH, v0.3.2, layers 0-8), aegis-repo-graph (RESEARCH, locked snapshot 72 repos).
-    - Latest Sweep-681 closed profile census drift (81	o86). Sweep-680 completed randomized on Quantumclustering (ARCHIVED.md added).
+    - Latest Sweep-681 closed profile census drift (81 to 86). Sweep-680 completed randomized on Quantumclustering (ARCHIVED.md added).
     - Many empty/archive-queue repos present with claim 0 and ARCHIVED.md markers.
     - Pass records and SWEEP_HISTORY.md present; claim validation enforced.
 CHANGES:
