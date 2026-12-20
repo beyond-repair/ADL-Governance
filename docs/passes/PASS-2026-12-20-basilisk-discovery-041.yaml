@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-12-20-basilisk-discovery-041
+  parent_pass: Sweep-2026-12-20-040
+
+STATE:
+  global_status: DISCOVERY_CONTINUITY
+  repositories_scanned: 91
+  repositories_changed: 1 (ADL-Governance: this pass record)
+  capabilities_known: extensive prior + current live census
+  capabilities_verified: prior sweeps (forge-aegis ACTIVE, RealityOS RESEARCH, etc.)
+  gaps_remaining: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 and others
+
+OBJECTIVE:
+  id: GAP-ECOSYSTEM-CONTINUITY-20261220-041
+  description: "Reconstruct current GitHub ecosystem state from live search (91 repos), confirm recent sweeps, and persist continuity pass under ADL-BASILISK recursive directive."
+  reason_selected: Fresh agent session requires Discover & Audit baseline before selecting next gap; highest-value non-mutating slice to preserve state for future agents.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; search total_count 91 public repositories.
+    - Latest sweeps today: Sweep-2026-12-20-040 RealityOS RESEARCH ≤1 reconfirmed; Sweep-2026-12-20-039 forge-aegis ACTIVE pillar verified.
+    - ADL-Governance governing source active with extensive pass history and SWEEP_HISTORY.md.
+    - ADL-Nexus remains RESEARCH claim-capped.
+    - Residuals persist: classification, graphs, CI YAML repairs.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-20-basilisk-discovery-041.yaml (new)
+  commits:
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Persistent continuity pass record for Basilisk recursive engineering directive.
+
+VERIFICATION:
+  tests_run:
+    - none (pure discovery/documentation pass)
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no destructive changes, claim levels not elevated)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem has 91 public repositories as of 2026-12-20 search.
+    - Recent governed sweeps completed on pillars and random selections without claim elevations.
+    - Pass checker and governance standards in place.
+  failures:
+    - none
+  decisions:
+    - Persist this as continuity Basilisk pass; next to address residual gaps like graphs or classification if selected.
+
+REMAINING:
+  incomplete:
+    - Full capability and dependency graph reconstruction
+    - Residual classification of all repos
+    - CI YAML repairs
+  blockers:
+    - none for next non-mutating or small slice
+  new_gaps:
+    - none identified this pass
+
+NEXT:
+  objective_id: GAP-GRAPHS-001 or GAP-CLASSIFY-001
+  action: Select and perform bounded next slice on residual graph or classification gap, or continue pillar verification.
+  reason: Highest-value remaining from prior residuals; maintains incremental progress.
+  prerequisites:
+    - This pass record committed and visible.
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - GitHub search user:beyond-repair total_count 91
+    - Recent commits and SWEEP_HISTORY.md on ADL-Governance
+    - Prior pass structures
