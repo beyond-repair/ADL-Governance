@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T19:20 UTC (Sweep-2026-12-20-045 — Live Pillar Reconfirmation)
+**Last Updated:** 2026-12-20T20:00 UTC (Sweep-2026-12-20-046 — Auto_Legion SUPERSEDED Classification)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -11,7 +11,7 @@
 - Optional: Address non-critical Dependabot residuals on Digital_Double_virtual_workforce.
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed prior. Local features verified; live adapters UNSUPPORTED. No action required.
-- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed this cycle (Sweep-2026-12-20-045). All CI green on latest runs. ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
+- Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior (Sweep-2026-12-20-045). All CI green on latest runs. ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
 - **RealityOS:** Classification RESEARCH / Claim ≤1 reconfirmed prior (Sweep-2026-12-20-040). In-memory what-if heuristic FastAPI sketch / RUNNABLE SKETCH. Tree: backend/services/simulation.py + tests (18 passed historically), research-guard CI green. CLAIM_STATUS + README explicit. Caps intact. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **sierpinski-geometry-045:** Classification RESEARCH / Claim level 1 reconfirmed prior (Sweep-2026-12-20-043). Asymmetric Sierpinski-type tetrahedral mesh generator + graph algebra / RUNNABLE SKETCH (design α=0.45). Tests present, CI workflow present, CLAIM_STATUS + README + FALSIFICATION explicit non-claims. No open Dependabot. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - LegionOS: Classification RESEARCH / Claim 0 reconfirmed prior. Unvalidated concept sketch / architectural notes only for 5-layer holarchy. Docs + docs-presence CI green. README + CLAIM_STATUS present. No runtime implementation. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
@@ -25,6 +25,7 @@
 - **ADL-Mathematical-Proofs:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Mathematical formalizations of provisional ansatz only. Explicit non-claims. Docs CI green. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **Digital_Double_Virtual_Workforce_4.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Private naming-lineage predecessor stub. No application source. Successor Digital_Double_virtual_workforce. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
 - **Sovereign-Epistemic-Reality-Engine:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Architectural baseline / specification skeleton only. Docs + inventory tests + skeleton CI green. Explicit non-claims. Termination MET for RESEARCH skeleton. No action required beyond residual classification.
+- **Auto_Legion:** Classification SUPERSEDED / Claim 0 reconfirmed this cycle (Sweep-2026-12-20-046). Historical legion prototype / AI agent management sketch. Successor sovereign-clean-room. README + CLAIM_STATUS + ARCHIVED.md + supersede-guard CI present. Known defects documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
@@ -32,4 +33,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed this cycle). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-045): Live Phase 3 mandatory pillar reconfirmation. All CI green on latest. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-046): Random selection of Auto_Legion. SUPERSEDED classification reconfirmed and registered. Residuals recorded. Stop after governed sweep. Do not loop.
