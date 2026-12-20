@@ -1,3 +1,17 @@
+## 2026-12-20T14:14 UTC — CI-YAML Repair Sweep (Sweep-2026-12-20-032)
+* **Selected:** GAP-CI-YAML-001 (governance-ci failing on invalid PASS YAMLs)
+* **Phase:** DISCOVER → AUDIT → SELECT SMALL SLICE → BUILD (quote repair) → VERIFY → PERSIST
+* **Classification:** Maintenance / CI integrity. No product claims affected. No elevations.
+* **Findings:** 
+  - check_passes.py fails on sorted first invalid file PASS-2026-11-06-670.yaml (unquoted ': ' in description scalar).
+  - 44 total PASS-*.yaml fail safe_load (systemic unquoted colons, occasional tabs/block issues).
+  - Live governance-ci runs on main conclude failure.
+* **Actions:** Quoted problematic scalars in PASS-2026-11-06-670.yaml. Persisted PASS-2026-12-20-032.yaml. Local safe_load verified. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 (43 remaining) continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+* **Evidence:** Local pyyaml safe_load success post-repair. Commit c4b2e173c02edb24299239f5f2ae740a4e9b789b + this update.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T14:05 UTC — Random Selection Sweep (Sweep-2026-12-20-031)
 * **Selected:** Digital_Double_Virtual_Workforce_4. (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (docs only) → TEST → CI → DOCUMENT → GOVERN → RE-AUDIT
