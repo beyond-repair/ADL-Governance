@@ -1,0 +1,73 @@
+PASS:
+  id: PASS-2026-12-20-030
+  parent_pass: Sweep-2026-12-20-029
+
+STATE:
+  global_status: CONTINUING
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior + mathematical-proofs residual reconfirm
+  capabilities_verified: prior
+  gaps_remaining: residual classification, graphs, CI-YAML
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Bounded residual classification reconfirm of ADL-Mathematical-Proofs.
+  reason_selected: Next residual from OPERATOR_QUEUE after scale-functional-I; highest-value is confirming RESEARCH/Claim ≤1 status without elevating claims.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; census total_count=91.
+    - ADL-Mathematical-Proofs: RESEARCH, Claim ≤1, mathematical formalizations of provisional ansatz only. Lean formalization of recursion identities, SymPy checks. Explicit non-claims for physics/thrust. Methodology and registries present. Termination MET for RESEARCH surface.
+    - OPERATOR_QUEUE last updated Sweep-2026-12-20-029.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-20-030.yaml
+    - docs/OPERATOR_QUEUE.md
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Residual classification confirmation for ADL-Mathematical-Proofs.
+
+VERIFICATION:
+  tests_run:
+    - Live GitHub inspection of README, CLAIM_STATUS, tree. No local execution required for classification reconfirm.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_APPLICABLE
+  invariants: PASS (claim caps enforced, no elevation)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - ADL-Mathematical-Proofs remains RESEARCH / Claim ≤1. Algebraic identities of provisional formula only. No physical claims.
+  failures:
+    - none
+  decisions:
+    - Continue residual classification slices. Do not elevate claims. Archive remains operator-gated where applicable.
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency graphs for all 91.
+    - CI-YAML repair for invalid PASS yamls.
+    - Residual classifications.
+  blockers:
+    - none for this slice
+  new_gaps:
+    - none
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select next residual RESEARCH/SUPERSEDED repository for classification reconfirm (e.g. next unclassified or deeper slice).
+  reason: Highest-value bounded gap remains residual classification and graph completeness.
+  prerequisites:
+    - Live GitHub access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live inspection of ADL-Mathematical-Proofs README.md, CLAIM_STATUS.md, tree.
+    - OPERATOR_QUEUE.md update.
