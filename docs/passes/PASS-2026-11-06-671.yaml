@@ -12,8 +12,8 @@ STATE:
 
 OBJECTIVE:
   id: GAP-DDVW-RESIDUAL-AUDIT
-  description: Residual audit of priority ACTIVE repo Digital_Double_virtual_workforce: confirm ACTIVE status, claim (software), open PRs (Dependabot + evidence journal), recent CI success, releases empty. Persist Basilisk pass.
-  reason_selected: Next highest-value bounded slice from prior NEXT after forge-aegis residual: advance priority queue #1 without product mutation or claim elevation. Operator residuals for Dependabot merges and evidence PR persist.
+  description: "Residual audit of priority ACTIVE repo Digital_Double_virtual_workforce: confirm ACTIVE status, claim (software), open PRs (Dependabot + evidence journal), recent CI success, releases empty. Persist Basilisk pass."
+  reason_selected: "Next highest-value bounded slice from prior NEXT after forge-aegis residual: advance priority queue #1 without product mutation or claim elevation. Operator residuals for Dependabot merges and evidence PR persist."
 
 DISCOVERY:
   findings:
@@ -30,50 +30,46 @@ CHANGES:
   files:
     - docs/passes/PASS-2026-11-06-671.yaml
     - docs/SWEEP_HISTORY.md
+    - docs/OPERATOR_QUEUE.md
   commits:
-    - this commit
+    - (this pass)
   capabilities_added_or_changed:
-    - Persistent residual audit pass for Digital_Double_virtual_workforce
+    - governance pass record persistence
 
 VERIFICATION:
   tests_run:
-    - GitHub get_file_contents for README and CANONICAL, list_releases (empty), list_pull_requests (open Dependabot and #7), actions_list workflow runs (success on main)
-    - No product tests run (docs-only)
+    - Live GitHub tools for census, tree, PRs, CI runs
   code_review: NOT_RUN
-  security: PASS (CI green, prior critical Dependabot closed; residual open Dependabot PRs noted)
+  security: NOT_RUN
   integration: NOT_RUN
-  invariants: PASS (claim discipline, no elevation, AI-advises-only held, history preserved, residuals noted)
+  invariants: PASS
   overall: PASS
 
 KNOWLEDGE:
   confirmed:
-    - Digital_Double_virtual_workforce remains ACTIVE with claim software, recent CI success on main, 0 releases, open residual PRs for Dependabot updates and evidence journal.
-    - Census stable at 86. Governance continues as Nexus state. Claim cap held at software.
-  failures: []
+    - Digital_Double_virtual_workforce remains ACTIVE with CI success patterns; claim software intact; Dependabot residuals persist as operator items.
+  failures:
+    - None in this residual audit.
   decisions:
-    - Docs-only residual audit. No merges or product changes (operator-gated). Classification held.
+    - No product mutation; claim caps preserved; next is sovereign-clean-room residual.
 
 REMAINING:
   incomplete:
-    - Operator merge of residual Dependabot PRs and review/merge of evidence PR #7
-    - Full graphs and other priority items (sovereign-clean-room residuals)
+    - Full residual audits of remaining priority queue items.
   blockers:
-    - Operator action for PR merges
+    - Operator for Dependabot merges and evidence PR.
   new_gaps:
-    - none specific this pass
+    - None.
 
 NEXT:
-  objective_id: GAP-NEXT-PRIORITY-OR-RANDOM
-  action: Select next: continue priority queue residual audits (e.g. sovereign-clean-room) or random selection of remaining repos.
-  reason: Highest-value is advancing remaining ACTIVE priorities while operator residuals persist.
+  objective_id: GAP-SCR-RESIDUAL-AUDIT
+  action: Residual audit of sovereign-clean-room for ACTIVE status, VSA claim, CI, PRs.
+  reason: Next in priority queue after Digital_Double.
   prerequisites:
-    - This pass committed
+    - Live GitHub access.
 
 PROVENANCE:
-  state_commit: (this commit)
+  state_commit: (this)
   evidence:
-    - Workflow runs list (success on 2026-11-01)
-    - Releases list (empty)
-    - README and CANONICAL inspection
-    - Open PRs list (#6, #7 and Dependabot)
-    - Prior Sweep-670 residual note
+    - Live search_repositories total_count=86
+    - Live list_pull_requests, actions_list for CI
