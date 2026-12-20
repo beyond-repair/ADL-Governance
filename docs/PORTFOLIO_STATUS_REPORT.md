@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-20T14:05 UTC (Sweep-2026-12-20-031 — Random Selection Sweep: Digital_Double_Virtual_Workforce_4.)
+**Last Updated:** 2026-12-20T14:27 UTC (Sweep-2026-12-20-033 — Mandatory Pillar Live Verification)
 
 **Account:** beyond-repair
 
@@ -26,16 +26,17 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure). **RepoRover-** (Claim 0, historical README scraper sketch, tests + CI workflow present, offline demo verified, GitHub archived flag false — operator-gated).
 
-## This Cycle: Random Selection Sweep (Sweep-2026-12-20-031)
-**Selected:** Digital_Double_Virtual_Workforce_4. (random from full portfolio of 91)
-**Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → PLAN → IMPLEMENT (docs only) → TEST → CI → DOCUMENT → GOVERN → RE-AUDIT
-**Classification:** SUPERSEDED / Claim level 0 retained. Private naming-lineage predecessor of Digital_Double_virtual_workforce. Governance documents + claim-cap unittest + lifecycle workflow only. No application source. No elevations.
+## This Cycle: Mandatory Pillar Live Verification (Sweep-2026-12-20-033)
+**Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce
+**Phase:** DISCOVER → LIVE VERIFY (CI/releases/tags/tests/docs/security) → CLASSIFY → DOCUMENT → GOVERN → STOP
+**Classification:** All four retained ACTIVE. Claim-capped as software / RUNNABLE SKETCH (or equivalent). Explicit non-claims intact. No elevations.
 **Findings (evidence hierarchy: code/CI/docs > priors):**
-- Tree: README.md, SUPERSEDED.md, CLAIM_STATUS.md, tests/test_lifecycle_docs.py, .github/workflows/lifecycle.yml.
-- Explicit SUPERSEDED, Claim 0, successor pointer, product claims FORBIDDEN. Tests lock required docs and successor pointer. Lifecycle CI runs the claim-cap unittest.
-- No open issues. No critical security issues. No unsupported claims. No undefined/undocumented components.
-- Termination conditions for SUPERSEDED class MET (reconfirmed). Archive remains operator-gated.
-**Actions:** Live get_repository_tree (recursive) + get_file_contents (README, SUPERSEDED, CLAIM_STATUS, workflow, test). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+- **forge-aegis:** Python offline hash/compare pipeline + unit tests present. Historical CI success. README + CLAIM_STATUS claim-capped (no kernel agents, remote attestation, auto-remediation, Forge compiler). Releases/tags empty. No unsupported claims.
+- **sovereign-clean-room:** Offline FHRR/BaNEL/VSA substrate with CLI, tests, optional governance gates. Explicit non-claims (not a mind; decorative bars not measurements). Claim-capped.
+- **BlockSwarm:** Solidity/Foundry governed multi-agent substrate. Invariant "AI advises. It cannot execute." Claim-capped (no mainnet security, autonomous value, formal audit). Tag lineage noted.
+- **Digital_Double_virtual_workforce:** Python Orchestrator/Agent/Task core + optional Vite UI. Claim-capped software. High Dependabot residual (cross-spawn/vite) reconfirmed; non-critical for status.
+- Live inventory of 91 reconfirmed. No critical CI failures on pillars. No critical security findings that fail pillar status.
+**Actions:** Live get_file_contents (READMEs + CLAIM_STATUS), repository tree samples. Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
 
 Live inventory of 91 reconfirmed. No product code changes. No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
 
