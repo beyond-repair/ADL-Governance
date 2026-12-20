@@ -1,3 +1,20 @@
+## 2026-12-20T16:05 UTC — Random Selection Sweep (Sweep-2026-12-20-036)
+* **Selected:** aegis-repo-graph (random from full portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classification:** RESEARCH / Claim level ≤1 retained. Deterministic Artifact Graph validator of locked 2026-09-04 snapshot (73 artifacts / 21 relationships). Explicit non-claims (not live crawler, not FLS compiler/host, catalog claim:3 is snapshot data only). No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Tree: graph/ (catalog.py, engine.py, drift.py, model.py, observed_*.py for various dates, observed_relationships_*.py), tests/test_graph.py, .github/workflows/ci.yml, README.md, CLAIM_STATUS.md, pyproject.toml, requirements.txt, docs/ sweep notes.
+  - CLAIM_STATUS.md (v0.1.3): RESEARCH, ≤1, snapshot 2026-09-04, allowed claims limited to in-repo validation, forbidden live completeness/FLS/host. Catalog integer 3 remains snapshot data.
+  - README confirms contract, quickstart (python -m graph.engine / pytest), sweep notes on drift/reconfirm without expansion. Actions pinned to SHAs.
+  - CI: checkout + setup-python + pip install -r requirements.txt + engine + pytest. No open PRs. Prior success runs documented in CLAIM_STATUS.
+  - No critical security issues, no unsupported claims, no undefined L1 components beyond locked snapshot. Catalog expansion operator-only.
+  - Termination conditions for RESEARCH surface class MET. Live inventory reconfirmed: 91 repositories.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, ci.yml). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. Pillars verified prior; ACTIVE retained.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T15:19 UTC — Residual Reconfirmation Sweep (Sweep-2026-12-20-035)
 * **Selected:** LegionOS (residual RESEARCH from full portfolio of 91)
 * **Phase:** DISCOVER → LIVE VERIFY (tree/docs/CI/CLAIM) → CLASSIFY → DOCUMENT → GOVERN → STOP
