@@ -1,3 +1,18 @@
+## 2026-12-20T17:20 UTC — Mandatory Pillar Verification (Sweep-2026-12-20-039)
+* **Selected:** forge-aegis (mandatory Phase 3 pillar)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classification:** ACTIVE / Claim level software / RUNNABLE SKETCH retained. Offline Python reference pipeline for FLS/AEGIS v0.1 vertical slice (hash directory, compare digests to baseline policy, write audit record; same bytes+policy → same result_hash). Explicit non-claims (not full Nehemiah host, not kernel agent, not compiler, not remote attestation). No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Tree: fls/ (draft FLS-000..005), python/ (aegis_pipeline.py, aegis_validator.py, tests/test_pipeline.py, test_validator.py), schemas/, examples/, docs/, .github/workflows/ci.yml, CLAIM_STATUS.md, README.md, GOVERNANCE.md.
+  - CLAIM_STATUS.md and README explicit: ACTIVE, software / RUNNABLE SKETCH. Caps intact. Historical tests 2+8 passed; CI workflow present.
+  - Live recursive tree confirmed. No critical security issues, no unsupported claims.
+  - Termination conditions for ACTIVE pillar MET. Live inventory reconfirmed: 91 repositories.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS). Updated this history, PORTFOLIO_STATUS_REPORT.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T17:00 UTC — Random Selection Sweep (Sweep-2026-12-20-038)
 * **Selected:** ADL-Mathematical-Proofs (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
