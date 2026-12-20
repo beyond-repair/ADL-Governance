@@ -5,7 +5,7 @@ PASS:
 STATE:
   global_status: RECONSTRUCTED
   repositories_scanned: 86 (live search total_count=86, incomplete_results=false)
-  repositories_changed: 1 (ADL-Governance: this pass record)
+  repositories_changed: "1 (ADL-Governance: this pass record)"
   capabilities_known: prior + coherence-drive index/CLI/ledger/discovery archive
   capabilities_verified: prior (docs-only remote)
   gaps_remaining: many (full residual classification, CI on priority, operator actions, catalog expansion)
