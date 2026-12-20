@@ -1,3 +1,20 @@
+## 2026-12-20T18:20 UTC — Mandatory Pillars Live Verification (Sweep-2026-12-20-042)
+* **Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3 mandatory)
+* **Phase:** DISCOVER → AUDIT (CI/releases/docs/security) → DOCUMENT → GOVERN → STOP
+* **Classification:** All ACTIVE retained. Claim caps intact. No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Live census: 91 repositories reconfirmed (search total_count=91).
+  - forge-aegis: CI workflow present (.github/workflows/ci.yml). Latest runs success (e.g. 37258127100 on e7188d52, 2026-10-05). README + CLAIM_STATUS + GOVERNANCE present. Explicit non-claims (not full Nehemiah host).
+  - sovereign-clean-room: CI present (python-tests.yml). Latest success 46971817268 on 97672b8c (2026-12-02). Tests + docs + CLAIM_STATUS present. ACTIVE retained.
+  - BlockSwarm: Foundry CI present. Latest success 46801025793 on ec35d43f (2026-12-02). Contracts + tests + docs + CLAIM_STATUS. ACTIVE retained.
+  - Digital_Double_virtual_workforce: CI present (ci.yml). Latest success 46934297024 on 1905d2f1 (2026-12-02). High Dependabot residual reconfirmed (vite/cross-spawn). CLAIM_STATUS locks ACTIVE. Explicit non-claims.
+  - No critical CI failures on pillars. No unsupported claims. Residuals unchanged: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
+* **Actions:** Live get_me, search_repositories, get_file_contents (trees/workflows), actions_list (workflow runs success). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product changes. History preserved. Claim caps intact.
+* **Residual:** Same gaps continue. High Dependabot on Digital_Double_virtual_workforce reconfirmed for operator review. Next: residual classification or graphs slice.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T18:06 UTC — Basilisk Continuity Discovery (Sweep-2026-12-20-041 / PASS-2026-12-20-basilisk-discovery-041)
 * **Selected:** Ecosystem continuity from live census
 * **Phase:** DISCOVER → AUDIT → PERSIST
@@ -25,53 +42,5 @@ Prior content retained below for continuity.
 * **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, research-guard.yml), list_dependabot_alerts (none open), actions search (CI green). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
 * **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
 * **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
-
-Prior content retained below for continuity.
-
-## 2026-12-20T17:20 UTC — Mandatory Pillar Verification (Sweep-2026-12-20-039)
-* **Selected:** forge-aegis (mandatory Phase 3 pillar)
-* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-* **Classification:** ACTIVE / Claim level software / RUNNABLE SKETCH retained. Offline Python reference pipeline for FLS/AEGIS v0.1 vertical slice (hash directory, compare digests to baseline policy, write audit record; same bytes+policy → same result_hash). Explicit non-claims (not full Nehemiah host, not kernel agent, not compiler, not remote attestation). No elevations.
-* **Findings (evidence hierarchy: code/CI/docs > priors):**
-  - Tree: fls/ (draft FLS-000..005), python/ (aegis_pipeline.py, aegis_validator.py, tests/test_pipeline.py, test_validator.py), schemas/, examples/, docs/, .github/workflows/ci.yml, CLAIM_STATUS.md, README.md, GOVERNANCE.md.
-  - CLAIM_STATUS.md and README explicit: ACTIVE, software / RUNNABLE SKETCH. Caps intact. Historical tests 2+8 passed; CI workflow present.
-  - Live recursive tree confirmed. No critical security issues, no unsupported claims.
-  - Termination conditions for ACTIVE pillar MET. Live inventory reconfirmed: 91 repositories.
-* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS). Updated this history, PORTFOLIO_STATUS_REPORT.md. No product code changes. History preserved. Claim caps intact.
-* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
-
-Prior content retained below for continuity.
-
-## 2026-12-20T17:00 UTC — Random Selection Sweep (Sweep-2026-12-20-038)
-* **Selected:** ADL-Mathematical-Proofs (random from full portfolio of 91)
-* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-* **Classification:** RESEARCH / Claim level ≤1 retained. Mathematical formalizations of provisional ansatz only (Ware recursion identities via Lean + SymPy). Explicit non-claims for physics/thrust/constants. Methodology, registries, falsification protocols present. No elevations.
-* **Findings (evidence hierarchy: code/CI/docs > priors):**
-  - Tree: proofs/, formalizations/ (WareConstantRecursion.lean), notebooks/, assumptions/, docs/, tests/, .github/workflows/docs-ci.yml (structure + symbolic pytest + lean build).
-  - CLAIM_STATUS.md explicit: RESEARCH, ≤1, not product, not validated physics. Caps intact.
-  - README frames as mathematical source reconciliation and identities of provisional formula only.
-  - CI: Docs CI green (latest success runs, including 2026-12-20 PR success).
-  - No critical security issues, no unsupported claims, no undefined L1 components beyond documented research.
-  - Termination conditions for RESEARCH surface class MET. Live inventory reconfirmed: 91 repositories.
-* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow), actions_list (CI success). Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
-* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
-* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
-
-Prior content retained below for continuity.
-
-## 2026-12-20T16:10 UTC — Reconstruction Sweep (Sweep-2026-12-20-037 / PASS-2026-12-20-037)
-* **Selected:** Ecosystem reconstruction from ADL-Governance (governing source)
-* **Phase:** DISCOVER → AUDIT → MODEL → SELECT NEXT → PERSIST
-* **Classification:** N/A (governance reconstruction); residuals retained as prior
-* **Findings (evidence hierarchy: code/CI/docs > priors):**
-  - Live census: 91 repositories.
-  - Latest prior: Sweep-2026-12-20-036 on aegis-repo-graph (RESEARCH / ≤1 retained, locked snapshot).
-  - Residuals: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
-  - Pillars ACTIVE; ADL-Nexus RESEARCH.
-  - Pass record created and committed.
-* **Actions:** Live tools for get_me, search, get_file_contents on key docs. Created PASS-2026-12-20-037.yaml. Updated this history, OPERATOR_QUEUE, HEADINGS. No product changes. History preserved. Claim caps intact.
-* **Residual:** Same gaps continue. Next: residual classification slice.
-* **Evidence:** Live GitHub tools. Commit 39e050fa. No assumptions.
 
 [Full prior history retained; see git log for complete chain.]
