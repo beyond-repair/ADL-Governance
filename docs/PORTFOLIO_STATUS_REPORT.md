@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-20T21:00 UTC (Sweep-2026-12-20-047 — docs ARCHIVED Classification)
+**Last Updated:** 2026-12-20T21:20 UTC (Sweep-2026-12-20-049 — Mandatory Phase 3 Live Verification)
 
 **Account:** beyond-repair
 
@@ -26,18 +26,18 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py (Claim 0, Qiskit sketch, CI green), FortiTrade_Multi-Strategy (Claim 0, Pine + webhook sketch, CI green). **CFT-v3.0** (Claim 0, volumetric metric phenomenological audit sketch, GitHub archived=true, tests present, no CI, explicit non-claims). **automate_passive_income** (Claim 0, empty historical stub, no code/system present). **DevelopTool-Unified-Dev-Environment** (Claim 0, archive-queue agent engineering sketch, surface tests present, defects documented, no product claims). **Agent-Snake** (Claim 0, early AutoGPT-module note / historical sketch only, no product, no CI, successor concepts absorbed into agent infrastructure). **RepoRover-** (Claim 0, historical README scraper sketch, tests + CI workflow present, offline demo verified, GitHub archived flag false — operator-gated). **docs** (Claim 0, historical Mintlify documentation site for SID.ai personalized AI platform with Drive/Notion/Gmail sources; pure MDX docs, last pushed 2024-02-15, no code/tests/CI, successor concepts absorbed into agent/workforce platforms; ARCHIVED reconfirmed this cycle).
 
-## This Cycle: docs ARCHIVED Classification (Sweep-2026-12-20-047)
-**Selected:** docs (random)
-**Phase:** DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** ARCHIVED / Claim 0 retained. Historical Mintlify docs for SID.ai. No product claims. Claim caps intact. No elevations.
+## This Cycle: Mandatory Phase 3 Live Verification (Sweep-2026-12-20-049)
+**Selected:** forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce
+**Phase:** DISCOVER → AUDIT → VERIFY CI/TESTS/DOCS/SECURITY → DOCUMENT → GOVERN → STOP
 **Findings (evidence hierarchy: code/CI/docs > priors):**
-- Live inventory of 91 reconfirmed.
-- Tree: Mintlify structure (mint.json, MDX pages for auth/build/api-reference/memory/start, diagrams SVGs, logos). README confirms docs.sid.ai hosting.
-- Last activity 2024-02-15. No tests, no CI workflows beyond possible issue template. Pure documentation. No runtime code.
-- No critical security issues, no unsupported claims. Residuals unchanged: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
-- High Dependabot residual on Digital_Double_virtual_workforce reconfirmed for operator review.
+- forge-aegis: CI workflow "forge-aegis CI" last success 2026-10-05 (run 37258127100). Tests present (validator + pipeline). Claim: RUNNABLE SKETCH / software. No releases/tags. No security advisories. Last pushed 2026-10-05.
+- sovereign-clean-room: CI "Python tests" last success 2026-12-02 (run 46971817268). Tests present. Claim ACTIVE with non-claims. No security advisories listed.
+- BlockSwarm: CI "Foundry" last success 2026-12-02 (run 46801025793). Solidity/Foundry tests. Claim software, AI advises cannot execute. No security advisories.
+- Digital_Double_virtual_workforce: CI "Digital Double CI" last success 2026-12-02 (run 46934297024). TypeScript. High Dependabot residual reconfirmed (operator review). No listed security advisories.
+- Live inventory 91 reconfirmed. No claim elevations. Residuals unchanged: GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001.
+- Exit criteria not fully met (full dependency graph, complete capability inventory, deep classification of all residuals).
 
-Live inventory of 91 reconfirmed. No product code changes. No claim elevations. Evidence hierarchy: Code/CI > docs. All destructive proposals remain operator-gated.
+No product code changes. No destructive actions. All proposals operator-gated.
 
 ## Residual Findings
 GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues.
