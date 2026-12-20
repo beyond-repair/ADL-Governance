@@ -1,3 +1,19 @@
+## 2026-12-20T19:30 UTC — Incremental YAML Repair (Sweep-2026-12-20-044)
+* **Selected:** GAP-CI-YAML-001 (governance-ci failing on invalid YAML in docs/passes/)
+* **Phase:** DISCOVER → AUDIT (local clone + checker) → SELECT SMALL SLICE → BUILD (quote scalars) → VERIFY (local parse) → PERSIST → STOP
+* **Classification:** Maintenance / governance integrity. No claim elevation.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - governance-ci failing on latest runs (conclusion: failure).
+  - Local clone + scripts/check_passes.py identified first failures at PASS-2026-11-06-671.yaml et al. due to unquoted scalars containing ': ' (ScannerError: mapping values are not allowed here).
+  - 45 total parse failures identified in initial scan; simple colon cases fixed first.
+  - Fixed and pushed quoted versions of PASS-2026-11-06-671.yaml, -672.yaml, -673.yaml. Local parse now succeeds for those files.
+  - Remaining failures include tabs, nested list issues, parentheses with colons — residual for next slices.
+* **Actions:** Local git clone, pip install pyyaml, ran check_passes.py and diagnostic scripts. Pushed three fixed YAML files via github___push_files. Updated this history. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CI-YAML-001 continues (remaining ~42 files). GAP-CLASSIFY-001, GAP-GRAPHS-001 persist. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+* **Evidence:** Local checker output, GitHub push responses with commit SHAs db6a705... and 5717909.... Code hierarchy. No assumptions. Exit criteria not fully met (full YAML green). Stop after governed slice. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-20T19:01 UTC — Random Selection Sweep (Sweep-2026-12-20-043)
 * **Selected:** sierpinski-geometry-045 (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
