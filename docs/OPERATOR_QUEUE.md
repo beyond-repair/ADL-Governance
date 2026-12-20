@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T15:19 UTC (Sweep-2026-12-20-035 — Residual reconfirmation: LegionOS)
+**Last Updated:** 2026-12-20T16:05 UTC (Sweep-2026-12-20-036 — Random Selection Sweep: aegis-repo-graph)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -12,7 +12,8 @@
 - All prior optional items remain operator-gated or residual. No new escalations this cycle.
 - ADL-Nexus: Classification RESEARCH / Claim ≤1 reconfirmed prior. Local features verified; live adapters UNSUPPORTED. No action required.
 - Mandatory pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce): Live verification reconfirmed prior (Sweep-2026-12-20-033). ACTIVE retained. No critical CI failures. Explicit non-claims intact. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed. No action required beyond residual security review.
-- LegionOS: Classification RESEARCH / Claim 0 reconfirmed this cycle (Sweep-2026-12-20-035). Unvalidated concept sketch / architectural notes only for 5-layer holarchy. Docs + docs-presence CI green. README + CLAIM_STATUS present. No runtime implementation. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
+- LegionOS: Classification RESEARCH / Claim 0 reconfirmed prior (Sweep-2026-12-20-035). Unvalidated concept sketch / architectural notes only for 5-layer holarchy. Docs + docs-presence CI green. README + CLAIM_STATUS present. No runtime implementation. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
+- **aegis-repo-graph:** Classification RESEARCH / Claim ≤1 reconfirmed this cycle (Sweep-2026-12-20-036). Deterministic validator of locked 2026-09-04 Artifact Graph (73 artifacts, 21 relationships). Tests + CI structure present. Explicit non-claims (not live crawler, not FLS compiler, not Nehemiah host; catalog claim:3 is snapshot data). Catalog expansion remains operator-only. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **atomicdreamlabs1.1:** Classification RESEARCH / Claim 0–1 reconfirmed prior. Residual test assertion in migration-plan.test.mjs closed. 151 tests + typecheck green. Explicit non-claims intact. No action required beyond residual classification.
 - **momentum-closure:** Classification RESEARCH / Claim 1 reconfirmed prior. Classical bookkeeping + helpers only. 16 pytest passed (prior). CI present. Physical residual / thrust / Ware flux / energy-extraction all UNSUPPORTED. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **seem-identity-unifier:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Claim-capped identity map for three SEEM repositories (Q-FUNC-003). CI green (latest 2026-11-26 success). Deterministic tests present. No SUPERSEDES / identity collapse. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
@@ -29,4 +30,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed this cycle). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-035): Residual reconfirmation of LegionOS completed. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-036): Random selection reconfirmation of aegis-repo-graph completed. Residuals recorded. Stop after governed sweep. Do not loop.
