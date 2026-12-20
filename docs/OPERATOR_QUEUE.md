@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-19T23:00 UTC (Sweep-2026-12-19-028 — Random Selection Sweep: SEEM-Cognitive-Microservice)
+**Last Updated:** 2026-12-20T04:01 UTC (Sweep-2026-12-20-029 — Random Selection Sweep: scale-functional-I)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -17,7 +17,8 @@
 - **momentum-closure:** Classification RESEARCH / Claim 1 reconfirmed prior. Classical bookkeeping + helpers only. 16 pytest passed (prior). CI present. Physical residual / thrust / Ware flux / energy-extraction all UNSUPPORTED. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **seem-identity-unifier:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Claim-capped identity map for three SEEM repositories (Q-FUNC-003). CI green (latest 2026-11-26 success). Deterministic tests present. No SUPERSEDES / identity collapse. Explicit non-claims. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **My-mind-A.I.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Early 2023 agent sketch (coin-flip simulation). Successor sovereign-clean-room. README + CLAIM_STATUS + COMPLETION_REPORT present. Tests pass locally. CI non-functional documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
-- **SEEM-Cognitive-Microservice:** Classification SUPERSEDED / Claim 0 reconfirmed this cycle. Historical cognitive-microservice line (runnable sketch). Successor sovereign-clean-room. Distinct from underscore variant. Tests present (shapes/persistence/auth only). No CI. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
+- **SEEM-Cognitive-Microservice:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Historical cognitive-microservice line (runnable sketch). Successor sovereign-clean-room. Distinct from underscore variant. Tests present (shapes/persistence/auth only). No CI. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
+- **scale-functional-I:** Classification RESEARCH / Claim 1 reconfirmed this cycle. Declared I = Perimeter/sqrt(Area) on lattice dumbbells. beta_I no zero on tested families. 0.08 not an input. Rejected Seeley proxy (a0 < 0). Tests + CI present. experimental_validation/thrust/energy-extraction false. Termination MET for RESEARCH surface. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
@@ -25,4 +26,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-19-028): Random audit of SEEM-Cognitive-Microservice completed. SUPERSEDED / Claim 0 retained. Residual classification, graphs, and CI-YAML continue. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-029): Random audit of scale-functional-I completed. RESEARCH / Claim 1 retained. Residual classification, graphs, and CI-YAML continue. Stop after governed sweep. Do not loop.
