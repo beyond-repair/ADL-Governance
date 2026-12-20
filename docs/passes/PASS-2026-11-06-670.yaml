@@ -10,8 +10,8 @@ STATE:
   gaps_remaining: 11
 OBJECTIVE:
   id: GAP-FORGE-AEGIS-RESIDUAL-AUDIT
-  description: Residual audit of priority ACTIVE repo forge-aegis: confirm RELEASE_BLOCKED_BY_OPERATOR status, open issues/PRs, recent CI, tags/releases residual, claim cap (software / RUNNABLE SKETCH). Persist Basilisk pass.
-  reason_selected: Next highest-value bounded slice from prior NEXT after BlockSwarm residual: advance priority queue #4 without product mutation or claim elevation. Operator residual for v0.1.0 persists.
+  description: "Residual audit of priority ACTIVE repo forge-aegis: confirm RELEASE_BLOCKED_BY_OPERATOR status, open issues/PRs, recent CI, tags/releases residual, claim cap (software / RUNNABLE SKETCH). Persist Basilisk pass."
+  reason_selected: "Next highest-value bounded slice from prior NEXT after BlockSwarm residual: advance priority queue #4 without product mutation or claim elevation. Operator residual for v0.1.0 persists."
 DISCOVERY:
   findings:
     - Live census remains total_count=86 under beyond-repair.
@@ -57,7 +57,7 @@ REMAINING:
     - none specific this pass
 NEXT:
   objective_id: GAP-NEXT-PRIORITY-OR-RANDOM
-  action: Select next: continue priority queue residual audits (e.g. Digital_Double_virtual_workforce or sovereign-clean-room) or random selection of remaining repos.
+  action: "Select next: continue priority queue residual audits (e.g. Digital_Double_virtual_workforce or sovereign-clean-room) or random selection of remaining repos."
   reason: Highest-value is advancing remaining ACTIVE priorities while operator residuals persist.
   prerequisites:
     - This pass committed
