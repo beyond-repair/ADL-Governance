@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-20T20:00 UTC (Sweep-2026-12-20-046 — Auto_Legion SUPERSEDED Classification)
+**Last Updated:** 2026-12-20T21:00 UTC (Sweep-2026-12-20-047 — docs ARCHIVED Classification)
 
 ## Current Items (non-destructive)
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Next recommended: select next residual (e.g. next unclassified or deeper graph slice).
@@ -25,7 +25,8 @@
 - **ADL-Mathematical-Proofs:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Mathematical formalizations of provisional ansatz only. Explicit non-claims. Docs CI green. Termination MET for RESEARCH surface. No action required beyond residual classification.
 - **Digital_Double_Virtual_Workforce_4.:** Classification SUPERSEDED / Claim 0 reconfirmed prior. Private naming-lineage predecessor stub. No application source. Successor Digital_Double_virtual_workforce. Explicit SUPERSEDED docs. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
 - **Sovereign-Epistemic-Reality-Engine:** Classification RESEARCH / Claim ≤1 reconfirmed prior. Architectural baseline / specification skeleton only. Docs + inventory tests + skeleton CI green. Explicit non-claims. Termination MET for RESEARCH skeleton. No action required beyond residual classification.
-- **Auto_Legion:** Classification SUPERSEDED / Claim 0 reconfirmed this cycle (Sweep-2026-12-20-046). Historical legion prototype / AI agent management sketch. Successor sovereign-clean-room. README + CLAIM_STATUS + ARCHIVED.md + supersede-guard CI present. Known defects documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
+- **Auto_Legion:** Classification SUPERSEDED / Claim 0 reconfirmed prior (Sweep-2026-12-20-046). Historical legion prototype / AI agent management sketch. Successor sovereign-clean-room. README + CLAIM_STATUS + ARCHIVED.md + supersede-guard CI present. Known defects documented. Termination MET for SUPERSEDED class. Archive remains operator-gated. No action required beyond residual classification.
+- **docs:** Classification ARCHIVED / Claim 0 reconfirmed this cycle (Sweep-2026-12-20-047). Historical Mintlify documentation for SID.ai. Pure docs, last activity 2024-02. Successor concepts absorbed. Termination MET for ARCHIVED class. Archive remains operator-gated. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated. No new escalations this cycle.
@@ -33,4 +34,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review (prior). High Dependabot residual noted for Digital_Double_virtual_workforce (reconfirmed this cycle). No other critical findings that fail pillar CI or this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-046): Random selection of Auto_Legion. SUPERSEDED classification reconfirmed and registered. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-20-047): Random selection of docs. ARCHIVED classification reconfirmed and registered. Residuals recorded. Stop after governed sweep. Do not loop.
