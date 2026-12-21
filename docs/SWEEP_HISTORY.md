@@ -1,3 +1,20 @@
+## 2026-12-21T03:15 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-21-006)
+* **Selected:** ware-constant-phenomenology (random from full portfolio of 91)
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classification:** RESEARCH / Claim ≤ 2 retained. Runnable sketch for SPARC-style scoring, kill-gates, constant-W action verification, white-light QED bounds. Explicit non-claims: SPARC χ² as a pass UNSUPPORTED (median χ²_red = 9.098), no thrust/energy extraction, local W(x) OPEN, numerical 0.08 NOT DERIVED. No elevations.
+* **Findings (evidence hierarchy: code/CI/docs > priors):**
+  - Tree: numerous Python scripts (sparc_run.py, verify_constant_W_action.py, white_light_qed_bounds.py, spectral_Wstar.py, killgate_verification.py, etc.), tests/ (test_claim0.py, test_verify_constant_W_action.py), extensive AUDIT_*.md, CLAIM_STATUS.md, GOVERNANCE.md, README.md (claim-capped), data/sparc_flat.csv (Lelli+2016), .github/workflows/docs-presence.yml.
+  - CI: docs-presence last success run 47719722561 (2026-12-07, on head 1b24d7b; file presence + RESEARCH/UNSUPPORTED grep). Prior runs success.
+  - Dependabot: no open alerts.
+  - CLAIM_STATUS and README explicit RESEARCH / Claim 1–2, RUNNABLE SKETCH. Constants not refit. Honest χ² reporting. No unsupported claims.
+  - No critical security issues, no duplicate canonical (scoring role clear, links to coherence-drive / CFTv3.3). Live recursive tree confirmed.
+  - Termination conditions for RESEARCH class MET (docs present and claim-capped, tests present for core verifies, CI green, no unresolved criticals). Live inventory reconfirmed: 91 repositories.
+* **Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, GOVERNANCE, workflow), actions_list (workflow runs), list_dependabot_alerts. Updated this history, PORTFOLIO_STATUS_REPORT.md, OPERATOR_QUEUE.md. No product code changes. History preserved. Claim caps intact.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. High Dependabot residual on Digital_Double_virtual_workforce reconfirmed.
+* **Evidence:** Live GitHub tools. Code/CI hierarchy. No assumptions. Exit criteria not fully met (full graphs + deep residual classification). Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## 2026-12-21T21:14 UTC — Master Directive v3.0 Confirmation Sweep (Sweep-2026-12-21-005)
 * **Selected:** Full portfolio under Master Directive phases 1-11
 * **Phase:** DISCOVER → CLASSIFY (retained) → VERIFY (pillars residual) → DOCUMENT → GOVERN → STOP
