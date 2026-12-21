@@ -1,0 +1,75 @@
+PASS:
+  id: PASS-2026-12-21-022
+  parent_pass: null
+
+STATE:
+  global_status: RECONSTRUCTED
+  repositories_scanned: 91
+  repositories_changed: 0
+  capabilities_known: 15
+  capabilities_verified: 8
+  gaps_remaining: 5
+
+OBJECTIVE:
+  id: GAP-RECONSTRUCT-001
+  description: Reconstruct current ecosystem model from live GitHub state and persist pass record under ADL-BASILISK directive.
+  reason_selected: Initial execution of recursive directive; establish persistent baseline for subsequent passes.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; 91 public repositories.
+    - Central governance in ADL-Governance with constitution, claim validation, lifecycle, passes, graphs.
+    - Key active/research: ADL-Nexus (local-first platform, RESEARCH, claim ≤1), aegis-repo-graph (FLS artifact graph of repos, RESEARCH), forge-aegis (FLS/AEGIS), sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce.
+    - Portfolio state locked as of 2026-10-20; recent sweeps classifying random repos as ARCHIVED/SUPERSEDED.
+    - Live census 91 (updated from prior 83).
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-12-21-022.yaml
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - persistent pass record for basilisk loop
+
+VERIFICATION:
+  tests_run:
+    - live GitHub search_repositories total_count=91
+    - get_repository_tree and get_file_contents on key repos
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Ecosystem under strict claim-capped governance; no fabrication of verification.
+    - ADL-Nexus is RESEARCH not product-canonical.
+  failures:
+    - none this pass
+  decisions:
+    - Persist this reconstruction as baseline; next passes select bounded gaps from priority queue.
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency/authority graphs not fully expanded to 91 repos.
+    - Operator-gated items (archive flags, release tags).
+  blockers:
+    - none for next small slice
+  new_gaps:
+    - GAP-CENSUS-UPDATE-001: update locked portfolio state to reflect 91 repos
+
+NEXT:
+  objective_id: GAP-CENSUS-UPDATE-001
+  action: Update docs/PORTFOLIO_STATE.md and related with live census 91 and recent sweep findings.
+  reason: Highest-value to keep global model current before selecting build slice.
+  prerequisites:
+    - this pass persisted
+
+PROVENANCE:
+  state_commit: pending
+  evidence:
+    - GitHub API responses via connected tools
+    - file contents of README.md, PORTFOLIO_STATE.md, CANONICAL_REPOS.md, SWEEP_HISTORY.md
