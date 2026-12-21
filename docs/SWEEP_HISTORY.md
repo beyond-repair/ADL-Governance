@@ -1,3 +1,14 @@
+## Sweep-2026-12-21-017 / PASS-2026-12-21-801
+* **Selected:** GAP-GRAPHS-001 seed from aegis-repo-graph locked catalog
+* **Phase:** DISCOVER → MODEL (seed) → DOCUMENT → PERSIST → STOP
+* **Classification:** RESEARCH retained for graph; no claim elevation.
+* **Findings:** Locked catalog (72+1) provides priority clusters (governance, integrity, agent-runtime) and typed relationships as seed. Live inventory 91. Residual classification nearly closed.
+* **Actions:** Created docs/CAPABILITY_GRAPH_SEED_2026-12-21.md in aegis-repo-graph (commit 29c9e899...); persisted PASS-2026-12-21-801.yaml. No catalog expansion.
+* **Residual:** GAP-GRAPHS-001 continues; GAP-CLASSIFY-001 residual on archived CFT-v3.0; GAP-CI-YAML-001.
+* **Evidence:** Live catalog.py, commit, prior pass.
+
+Prior content retained below for continuity.
+
 ## 2026-12-21T18:00 UTC — Randomized Portfolio Completion Sweep (Sweep-2026-12-21-016)
 * **Selected:** Digital_Double_Virtual_Workforce_4.2 (random from full portfolio of 91)
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
