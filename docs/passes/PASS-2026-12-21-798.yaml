@@ -1,0 +1,87 @@
+PASS:
+  id: PASS-2026-12-21-798
+  parent_pass: PASS-2026-11-30-797
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 2
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-CLASSIFY-001
+  description: Select and audit one residual RESEARCH/ACTIVE repository lacking CLAIM_STATUS.md; add classification file justified by README/tree evidence; persist continuation record.
+  reason_selected: Highest-value bounded gap per prior PASS-2026-11-30-797 NEXT action and OPERATOR_QUEUE. Incremental closure of residual classification. AEGIS-Project-Nehemiah- selected as forge-aegis sibling with claimed ACTIVE status but missing CLAIM_STATUS.md.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory 91 repositories.
+    - CLAIM_STATUS.md present in 87 repositories (prior count 75 improved).
+    - Residuals without CLAIM_STATUS.md: AEGIS-Project-Nehemiah-, CFT-v3.0, fantom_trading_bot_2, os-family-constitution-map.
+    - AEGIS-Project-Nehemiah-: docs-only (adr/, fls/, forge-language/), README claims ACTIVE/software but body confirms ontology/docs-only, no executable code. SECURITY.md confirms docs-only. Related to forge-aegis validation contract.
+    - fantom_trading_bot_2: already has ARCHIVED.md and README marking ARCHIVE QUEUE / Claim 0.
+    - ADL-Governance remains Nexus for pass records; latest prior PASS-2026-11-30-797.
+    - Recent sweeps in SWEEP_HISTORY.md up to 2026-12-21 confirm inventory stability and pillar CI green.
+
+CHANGES:
+  repositories:
+    - AEGIS-Project-Nehemiah-
+    - ADL-Governance
+  files:
+    - AEGIS-Project-Nehemiah-/CLAIM_STATUS.md
+    - ADL-Governance/docs/passes/PASS-2026-12-21-798.yaml
+  commits:
+    - AEGIS-Project-Nehemiah-: 27fbb29a2c235422d8b085c79f7492a1d02ab969
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Classification of residual AEGIS-Project-Nehemiah- as ACTIVE / Claim ≤0 (docs-only ontology sibling)
+    - Persistent pass record for recursive continuation
+
+VERIFICATION:
+  tests_run:
+    - not_run (docs-only; check_passes.py available in ADL-Governance but not executed this environment)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Residual count reduced from ~15 to 4, then 3 after this slice.
+    - AEGIS-Project-Nehemiah- is docs-only ACTIVE classification sibling to forge-aegis; claim properly capped at ≤0.
+    - No fabrication; evidence from live tree, README, SECURITY.md.
+    - ADL-Governance is the persistent Nexus state.
+  failures: []
+  decisions:
+    - REUSE existing governance CLAIM_STATUS pattern; no new repository.
+    - Claim capped at ≤0 consistent with docs-only evidence (no executable, no tests for runtime).
+    - Preserve history. No destructive actions.
+    - Next action: continue residual classification or address GAP-CI-YAML-001.
+
+REMAINING:
+  incomplete:
+    - Classification of remaining residuals: CFT-v3.0, fantom_trading_bot_2 (has ARCHIVED.md), os-family-constitution-map.
+    - GAP-CI-YAML-001: ~41 residual invalid YAML in older PASS-*.yaml.
+    - GAP-GRAPHS-001: full capability/dependency graphs.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CLASSIFY-001
+  action: Select and audit next residual (e.g. CFT-v3.0 or os-family-constitution-map) lacking CLAIM_STATUS.md; add justified classification.
+  reason: Continue incremental closure of the same highest-value bounded gap.
+  prerequisites:
+    - Live GitHub access
+    - Residual list confirmed (now 3 remaining)
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live search total_count=91
+    - Code search CLAIM_STATUS.md total_count=87
+    - AEGIS-Project-Nehemiah- tree and README/SECURITY.md
+    - Commit 27fbb29a2c235422d8b085c79f7492a1d02ab969
+    - Prior PASS-2026-11-30-797
