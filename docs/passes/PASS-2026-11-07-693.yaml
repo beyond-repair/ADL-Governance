@@ -4,11 +4,11 @@ PASS:
 
 STATE:
   global_status: RECONSTRUCTED
-  repositories_scanned: 86 (live search total_count=86, incomplete_results=false)
-  repositories_changed: 1 (ADL-Governance: this pass record + history updates)
+  repositories_scanned: "86 (live search total_count=86, incomplete_results=false)"
+  repositories_changed: "1 (ADL-Governance: this pass record + history updates)"
   capabilities_known: prior + topological-pinch graph proxy localization
-  capabilities_verified: prior (remote inspection; CI present for pytest)
-  gaps_remaining: many (full residual classification, local execution, operator actions)
+  capabilities_verified: "prior (remote inspection; CI present for pytest)"
+  gaps_remaining: "many (full residual classification, local execution, operator actions)"
 
 OBJECTIVE:
   id: GAP-RESIDUAL-CLASSIFY-002
@@ -18,9 +18,9 @@ OBJECTIVE:
 DISCOVERY:
   findings:
     - Repo language Python, default main, updated ~2026-10-02, has .github/workflows/ci.yml running pytest (numpy required).
-    - Structure: localization.py, report.py, tests/ (test_localization.py, test_report.py, test_docs.py), CLAIM_STATUS.md, README.md, FALSIFICATION_2026-10-01_PINCH.md, pyproject.toml, requirements.txt.
-    - CLAIM_STATUS.md: RESEARCH / hypothesis, RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). experimental_validation: false. Historical 92% localization HYPOTHESIS — not reproduced. Graph-proxy eta = 0.5/0.4/0.1, not 0.92. Explicitly not thrust or continuum stress.
-    - README confirms same: graph residual proxy, not mesh, not Maxwell-stress, not thrust. Scale factor 0.6 observed, not 0.08 or 0.92.
+    - "Structure: localization.py, report.py, tests/ (test_localization.py, test_report.py, test_docs.py), CLAIM_STATUS.md, README.md, FALSIFICATION_2026-10-01_PINCH.md, pyproject.toml, requirements.txt."
+    - "CLAIM_STATUS.md: RESEARCH / hypothesis, RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). experimental_validation: false. Historical 92% localization HYPOTHESIS — not reproduced. Graph-proxy eta = 0.5/0.4/0.1, not 0.92. Explicitly not thrust or continuum stress."
+    - "README confirms same: graph residual proxy, not mesh, not Maxwell-stress, not thrust. Scale factor 0.6 observed, not 0.08 or 0.92."
     - CI workflow present and targeted at pytest. No product surface or propulsion claims.
     - Consistent with prior PORTFOLIO_STATE RESEARCH classification for topological-pinch (Sweep-172 notes).
 
