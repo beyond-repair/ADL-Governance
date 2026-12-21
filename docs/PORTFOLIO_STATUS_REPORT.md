@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-21T16:12 UTC (Sweep-2026-12-21-012 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-21T16:33 UTC (Sweep-2026-12-21-013 — Master Directive Portfolio Governance)
 
 **Account:** beyond-repair
 
@@ -20,23 +20,25 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples retained from prior: acoustic-token-modem, finite-gasket-spectral-derivatives, ware-constant-phenomenology, aegis-repo-graph, LegionOS, btc-adl-trader, Open-Energy-Fusion, adl-function-census, Sovereign-OS, beyond-repair (profile index), ADL-Nexus, coherence-dynamics, coherence-drive, RealityOS, ADL_Nexas2.0, atomicdreamlabs1.1, momentum-closure, seem-identity-unifier, scale-functional-I, ADL-Mathematical-Proofs, Sovereign-Epistemic-Reality-Engine, sierpinski-geometry-045, -text-informational-fork-protocol-, nexuscommand, os-family-constitution-map (this cycle confirmation).
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples retained from prior: acoustic-token-modem, finite-gasket-spectral-derivatives, ware-constant-phenomenology, aegis-repo-graph, LegionOS, btc-adl-trader, Open-Energy-Fusion, adl-function-census, Sovereign-OS, beyond-repair (profile index), ADL-Nexus, coherence-dynamics, coherence-drive, RealityOS, ADL_Nexas2.0, atomicdreamlabs1.1, momentum-closure, seem-identity-unifier, scale-functional-I, ADL-Mathematical-Proofs, Sovereign-Epistemic-Reality-Engine, sierpinski-geometry-045, -text-informational-fork-protocol-, nexuscommand, os-family-constitution-map.
 
 **SUPERSEDED:** Historical variants (clear successors retained). Example: SEEM-Cognitive_Microservice (successor sovereign-clean-room).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot (prior cycle confirmation).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot.
 
-## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-012)
-**Selected:** os-family-constitution-map (random from full portfolio of 91)
-**Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** RESEARCH / Claim ≤ 1 retained and reconfirmed.
-**Findings (evidence hierarchy: code/docs > priors):**
-- Tree: map/ package with engine, identities, validate; tests/test_map.py; CI workflow for python -m map.engine + pytest; CLAIM_STATUS.md and README declare RESEARCH / Claim ≤1 identity map for OS family (Sovereign-OS, SovereignOS, LegionOS, RealityOS).
-- Deterministic locked snapshot (2026-09-05) + census recheck (2026-10-06). Explicit non-claims for kernels, merges, governance.
-- SovereignOS marked AMBIGUOUS_DUPLICATE pending SUPERSEDES. Local-only, no network.
-- Termination conditions for RESEARCH class MET (runnable sketch + tests + CI + claim-capped docs, no undefined components, no unsupported claims).
-- Live inventory reconfirmed: 91 repositories.
-**Actions:** Live search_repositories (full list), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, CI, engine, identities). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+## This Cycle: Master Directive Portfolio Governance Sweep (Sweep-2026-12-21-013)
+**Selected:** Full portfolio discovery + mandatory live verification of pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce)
+**Phase:** DISCOVER → VERIFY (pillars) → DOCUMENT → GOVERN → STOP
+**Classification:** ACTIVE retained for all four pillars. No elevations.
+**Findings (evidence hierarchy: code/CI/docs > priors):**
+- Live inventory: 91 repositories (search total_count=91, incomplete_results=false). Full name list extracted.
+- forge-aegis: CI "forge-aegis CI" last main success run 37258127100 (2026-10-05); no releases/tags; claim-capped RUNNABLE SKETCH / software; tests present.
+- sovereign-clean-room: CI "Python tests" last main success run 46971817268 (2026-12-02); no releases; claim-capped offline geometric; tests present.
+- BlockSwarm: CI "Foundry" last main success run 46801025793 (2026-12-02); no releases; claim-capped AI advises/cannot execute; tests present.
+- Digital_Double_virtual_workforce: CI "Digital Double CI" last main success run 46934297024 (2026-12-02); no releases; claim-capped software. Critical Dependabot residual (Vite) escalated.
+- No critical CI failures on reviewed pillars. Termination conditions for ACTIVE class MET for pillars (except Dependabot residual).
+- No unsupported claims. Claim caps intact.
+**Actions:** Live search_repositories (full list), actions_list (workflows + recent runs for pillars), list_releases/tags (empty), get_file_contents (READMEs). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repos. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residual on Digital_Double_virtual_workforce remains escalated.
 
 No unsupported claims. Claim caps intact.
