@@ -1,0 +1,81 @@
+PASS:
+  id: PASS-2026-12-21-802
+  parent_pass: PASS-2026-12-21-801
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_INCOMPLETE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 72
+  capabilities_verified: 6
+  gaps_remaining: 10
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE
+  description: "Fix one residual invalid PASS YAML (PASS-2026-11-07-693.yaml) by quoting scalars containing colons; reduce parse failure count by 1."
+  reason_selected: "Highest residual from operator queue; unblocks full check_passes.py and CI for governance passes; smallest correct change."
+
+DISCOVERY:
+  findings:
+    - 427 PASS YAMLs; 40 failed safe_load due to unquoted mapping values (colons in plain scalars).
+    - First failure PASS-2026-11-07-693.yaml on line with 'ADL-Governance: this pass...'
+    - Quoted STATE values and findings list items containing ':' ; file now parses.
+    - Live portfolio 91 repositories; core ADL-Governance, ADL-Nexus (RESEARCH), aegis-repo-graph (locked snapshot).
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-07-693.yaml (quoted scalars)
+    - docs/passes/PASS-2026-12-21-802.yaml (this record)
+  commits:
+    - c250f4acdaba3472abe754d4f47bad6503ce6514 (fix YAML)
+    - (this commit for new pass)
+  capabilities_added_or_changed:
+    - Reduced GAP-CI-YAML-001 residual from ~41 to ~40 parse failures
+
+VERIFICATION:
+  tests_run:
+    - Local python yaml.safe_load on fixed content: PASS
+    - GitHub create_or_update_file succeeded
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no product mutation, only quoting for parse)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colons in YAML scalars are the primary cause of residual parse failures.
+    - Incremental quoting closes the gap without altering semantics.
+    - Portfolio remains 91; governance authority holds.
+  failures:
+    - None in this slice
+  decisions:
+    - Continue incremental YAML quoting as highest-value non-destructive slice.
+    - Do not expand aegis-repo-graph lock without operator approval.
+
+REMAINING:
+  incomplete:
+    - ~40 residual YAML parse failures
+    - Full capability/dependency graphs for 91 repos
+    - Deep classification of residual RESEARCH/SUPERSEDED
+  blockers:
+    - None for next quoting slice
+  new_gaps:
+    - None
+
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: "Quote scalars in next failing PASS YAML (e.g. PASS-2026-11-07-694.yaml) and persist record."
+  reason: "Continues incremental closure of highest residual; restores full checker progressively."
+  prerequisites:
+    - This pass committed
+    - GitHub access
+
+PROVENANCE:
+  state_commit: (this commit)
+  evidence:
+    - Local yaml.safe_load success on fixed file
+    - GitHub commit c250f4a for the fix
+    - Live search total_count=91
