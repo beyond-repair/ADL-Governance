@@ -4,11 +4,11 @@ PASS:
 
 STATE:
   global_status: RECONSTRUCTED
-  repositories_scanned: 86 (live search total_count=86, incomplete_results=false)
-  repositories_changed: 1 (ADL-Governance: this pass record + history updates)
-  capabilities_known: prior + informational-flux-identity flux identity + gasket fractional theorems
-  capabilities_verified: prior (remote inspection; CI present for identity tests)
-  gaps_remaining: many (full residual classification, local execution of large suite, operator actions, catalog expansion)
+  repositories_scanned: "86 (live search total_count=86, incomplete_results=false)"
+  repositories_changed: "1 (ADL-Governance: this pass record + history updates)"
+  capabilities_known: "prior + informational-flux-identity flux identity + gasket fractional theorems"
+  capabilities_verified: "prior (remote inspection; CI present for identity tests)"
+  gaps_remaining: "many (full residual classification, local execution of large suite, operator actions, catalog expansion)"
 
 OBJECTIVE:
   id: GAP-RESIDUAL-CLASSIFY-001
@@ -33,7 +33,7 @@ CHANGES:
     - docs/OPERATOR_QUEUE.md (prepended Sweep-690)
     - docs/PORTFOLIO_STATUS_REPORT.md (prepended Sweep-690)
   commits:
-    - ADL-Governance: this commit
+    - "ADL-Governance: this commit"
   capabilities_added_or_changed:
     - informational-flux-identity: Rectangle flux identity CLAIMED|IMPLEMENTED|TESTED (tests present, CI configured). Gasket fractional theorems CLAIMED|IMPLEMENTED (scripts + ledger). Not VERIFIED (not re-executed remotely), not INTEGRATED (standalone research). RESEARCH / Claim ≤1 held. No thrust claims.
 

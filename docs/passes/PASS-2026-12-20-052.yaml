@@ -1,0 +1,76 @@
+PASS:
+  id: PASS-2026-12-20-052
+  parent_pass: PASS-2026-12-20-051
+
+STATE:
+  global_status: RESEARCH_PORTFOLIO_ACTIVE_SWEEPS
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 70
+  capabilities_verified: 2
+  gaps_remaining: 11
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE-690
+  description: Quote unquoted colons and special scalars in STATE section of PASS-2026-11-07-690.yaml to advance YAML parse residual for governance-ci.
+  reason_selected: Next residual after prior slice on 687; continues highest-value bounded repair of historical pass records blocking full checker.
+
+DISCOVERY:
+  findings:
+    - Live census total_count=91 confirmed.
+    - PASS-2026-11-07-690.yaml fails yaml.safe_load on unquoted colon in repositories_changed scalar ("ADL-Governance: this pass record").
+    - Additional STATE scalars contain parentheses and special characters that risk parse issues.
+    - After quoting the STATE values and the commits list item, local safe_load succeeds; structure and meaning preserved.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-07-690.yaml
+    - docs/passes/PASS-2026-12-20-052.yaml (this record)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - YAML parse validity advanced for one historical pass record (PASS-690)
+
+VERIFICATION:
+  tests_run:
+    - Local yaml.safe_load on fixed file: PASS
+    - GitHub commit accepted
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no product code, claim caps held)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colon-space in mapping values causes ScannerError.
+    - Incremental quoting of scalars advances the residual without rewriting history.
+  failures: []
+  decisions:
+    - Prefer in-place scalar quoting over deletion or rewrite of historical records.
+
+REMAINING:
+  incomplete:
+    - Remaining invalid YAML pass files (~40)
+    - Full capability and dependency graphs
+    - Deep residual classification
+  blockers:
+    - None for this slice
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-001-CONTINUE
+  action: Identify and fix the next residual invalid YAML PASS-*.yaml by quoting offending scalars, persist new pass.
+  reason: Continues highest-value residual blocking governance-ci green status.
+  prerequisites:
+    - This pass committed
+    - No destructive changes
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local yaml.safe_load verification on fixed PASS-690
+    - Prior PASS-2026-12-20-051
+    - This file
