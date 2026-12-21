@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-21T18:00 UTC (Sweep-2026-12-21-016 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-21T19:01 UTC (Sweep-2026-12-21-018 — Randomized Portfolio Completion Sweep)
 
 **Account:** beyond-repair
 
@@ -26,16 +26,17 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot.
 
-## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-016)
-**Selected:** Digital_Double_Virtual_Workforce_4.2 (random from full portfolio of 91)
+## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-018)
+**Selected:** fantom_trading_bot_2 (random from full portfolio of 91)
 **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** SUPERSEDED / Claim 0 retained and reconfirmed.
+**Classification:** ARCHIVED / Claim 0 retained and reconfirmed.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Tree includes main.py (Claim-0 offline demo with OfflineOrchestrator, DigitalDoubleAgent, torch-free quantizer), agents/core/ (offline roles + orchestrator), src/python/core/, tests_claim0/, tests_governance/, CLAIM_STATUS.md, SUPERSEDED.md, README.md explicitly SUPERSEDED with successor Digital_Double_virtual_workforce, Claim 0.
-- No product CI. Historical TS/Express/UI not claimed as product. Optional GGUF under models/ (~77MB) not required for Claim-0.
-- Termination conditions for SUPERSEDED class MET (clear successor, claim-capped docs, no new feature work, offline sketch + tests present, no unsupported claims, no critical issues).
+- Tree: .gitignore, ARCHIVED.md, CLAIM_STATUS.md, README.md, fantom 19.py (incomplete Python sketch with strategy name placeholders and constant-returning helpers).
+- ARCHIVED.md: Classification locked Sweep-079, historical trading experiment, do not use as ACTIVE dependency.
+- README.md: ARCHIVE QUEUE, Claim 0, NOT CLAIMED profit · live trading · product. Explicit stubs for FrontRunning/SandwichBot.
+- CLAIM_STATUS.md: Termination conditions for ARCHIVED class MET. Claim level 0. No exchange client, no tests, no CI, no measured PnL.
 - Live inventory reconfirmed. No unsupported claims. Claim caps intact.
-**Actions:** Live search_repositories, get_repository_tree (recursive), get_file_contents (README, SUPERSEDED.md, CLAIM_STATUS.md, GOVERNANCE.md, requirements.txt). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+**Actions:** Live search_repositories, get_repository_tree (recursive), get_file_contents (README, ARCHIVED.md, CLAIM_STATUS.md). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residual on Digital_Double_virtual_workforce remains escalated.
 
 No unsupported claims. Claim caps intact.
