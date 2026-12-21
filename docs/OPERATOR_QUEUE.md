@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-21T00:30 UTC (Sweep-2026-12-21-001 — Pillar Live Verification)
+**Last Updated:** 2026-12-21T01:02 UTC (Sweep-2026-12-21-002 — Randomized Selection: beyond-repair)
 
 ## Current Items (non-destructive)
 - GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. Prior cycle quoted unquoted colon in PASS-2026-11-07-687.yaml. ~41 residual parse failures remain. Continue next slice.
@@ -10,11 +10,12 @@
 - Critical Dependabot prior on ADL_Nexas2.0 (Vite) remains escalated.
 - All prior items remain as previously documented. No new escalations.
 - RepoRover- GitHub archived flag remains false (operator-gated; termination otherwise MET for ARCHIVED class).
+- **beyond-repair:** Classification RESEARCH / Claim 0 reconfirmed this cycle (Sweep-2026-12-21-002). Profile index only. Census date updated to 2026-12-21. Termination MET for RESEARCH class. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
 No repository deletion, history rewrite, or destructive restructuring proposed. All archive candidates remain operator-gated.
 
 ## Security Escalations
-Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review. High Dependabot residual noted for Digital_Double_virtual_workforce. No other critical findings from this cycle (pillar CI green, claim-capped).
+Critical Vite Dependabot on ADL_Nexas2.0 escalated for operator review. High Dependabot residual noted for Digital_Double_virtual_workforce. No other critical findings from this cycle (profile docs-only, claim-capped).
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-21-001): Live CI verification of all four ACTIVE pillars (forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce) — all green, classifications retained. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-21-002): Random selection of beyond-repair (profile index). RESEARCH/Claim 0 retained. Minor census date update pushed. Residuals recorded. Stop after governed sweep. Do not loop.
