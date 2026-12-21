@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-21T15:16 UTC (Sweep-2026-12-21-011 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-21T16:12 UTC (Sweep-2026-12-21-012 — Randomized Portfolio Completion Sweep)
 
 **Account:** beyond-repair
 
@@ -20,23 +20,23 @@
 
 **ACTIVE (spec sibling):** AEGIS-Project-Nehemiah- (docs-only)
 
-**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples retained from prior: acoustic-token-modem, finite-gasket-spectral-derivatives, ware-constant-phenomenology, aegis-repo-graph, LegionOS, btc-adl-trader, Open-Energy-Fusion, adl-function-census, Sovereign-OS, beyond-repair (profile index), ADL-Nexus, coherence-dynamics, coherence-drive, RealityOS, ADL_Nexas2.0, atomicdreamlabs1.1, momentum-closure, seem-identity-unifier, scale-functional-I, ADL-Mathematical-Proofs, Sovereign-Epistemic-Reality-Engine, sierpinski-geometry-045, -text-informational-fork-protocol-, nexuscommand.
+**RESEARCH:** Residual experimental under claim discipline (prior slices retained). Examples retained from prior: acoustic-token-modem, finite-gasket-spectral-derivatives, ware-constant-phenomenology, aegis-repo-graph, LegionOS, btc-adl-trader, Open-Energy-Fusion, adl-function-census, Sovereign-OS, beyond-repair (profile index), ADL-Nexus, coherence-dynamics, coherence-drive, RealityOS, ADL_Nexas2.0, atomicdreamlabs1.1, momentum-closure, seem-identity-unifier, scale-functional-I, ADL-Mathematical-Proofs, Sovereign-Epistemic-Reality-Engine, sierpinski-geometry-045, -text-informational-fork-protocol-, nexuscommand, os-family-constitution-map (this cycle confirmation).
 
 **SUPERSEDED:** Historical variants (clear successors retained). Example: SEEM-Cognitive_Microservice (successor sovereign-clean-room).
 
-**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot (this cycle confirmation).
+**ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot (prior cycle confirmation).
 
-## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-011)
-**Selected:** fantom-smart-contracts-first-bot (random from full portfolio of 91)
+## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-012)
+**Selected:** os-family-constitution-map (random from full portfolio of 91)
 **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** ARCHIVED / Claim 0 retained and reconfirmed.
+**Classification:** RESEARCH / Claim ≤ 1 retained and reconfirmed.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Tree: multiple incomplete Rust sketches (fantom *.rs, fanton rust *.rs), .vs Visual Studio artifacts, .gitignore, .gitattributes. No tests, no CI workflows, no package manifests.
-- README.md, ARCHIVED.md, CLAIM_STATUS.md already declare ARCHIVED / Claim 0. Historical incomplete sketches of trading strategies. Explicit non-claims for live trading, deployment, product, profit.
-- No branches beyond master, no releases/tags.
-- Termination conditions for ARCHIVED class MET (docs present and claim-capped, no undefined components requiring action, no CI, no security issues, no unsupported claims). GitHub archive flag remains operator-only.
+- Tree: map/ package with engine, identities, validate; tests/test_map.py; CI workflow for python -m map.engine + pytest; CLAIM_STATUS.md and README declare RESEARCH / Claim ≤1 identity map for OS family (Sovereign-OS, SovereignOS, LegionOS, RealityOS).
+- Deterministic locked snapshot (2026-09-05) + census recheck (2026-10-06). Explicit non-claims for kernels, merges, governance.
+- SovereignOS marked AMBIGUOUS_DUPLICATE pending SUPERSEDES. Local-only, no network.
+- Termination conditions for RESEARCH class MET (runnable sketch + tests + CI + claim-capped docs, no undefined components, no unsupported claims).
 - Live inventory reconfirmed: 91 repositories.
-**Actions:** Live search_repositories (full list), get_repository_tree (recursive), get_file_contents (README, ARCHIVED, CLAIM_STATUS, sample .rs), list_branches, list_releases. Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+**Actions:** Live search_repositories (full list), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, CI, engine, identities). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residual on Digital_Double_virtual_workforce remains escalated.
 
 No unsupported claims. Claim caps intact.
