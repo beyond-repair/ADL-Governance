@@ -1,0 +1,86 @@
+PASS:
+  id: PASS-2026-12-21-801
+  parent_pass: PASS-2026-12-21-800
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 2
+  capabilities_known: 0
+  capabilities_verified: 0
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-GRAPHS-001
+  description: Begin incremental construction of capability/dependency graphs by documenting seed from locked aegis-repo-graph catalog for priority clusters (governance, integrity, agent-runtime).
+  reason_selected: Highest-value next bounded slice per PASS-2026-12-21-800 NEXT action. Residual classification nearly closed; graphs are the persistent model gap.
+
+DISCOVERY:
+  findings:
+    - Authenticated as beyond-repair; live inventory remains 91 repositories.
+    - Latest prior pass PASS-2026-12-21-800 closed fantom_trading_bot_2 classification; CFT-v3.0 blocked by archive (README suffices).
+    - aegis-repo-graph: locked 2026-09-04 catalog (72 repos + 1 queue, 21 relationships); RESEARCH ≤1; not a live crawler; expansion operator-only.
+    - Priority clusters extracted: governance (ADL-Governance ACTIVE claim 4, etc.), integrity (forge-aegis, aegis-repo-graph), agent-runtime (sunder, Digital_Double).
+    - Key relationships: GOVERNED_BY, IMPLEMENTS, COMPATIBLE_WITH, SUPERSEDES, CLUSTER_PEER as defined in catalog.py.
+    - ADL-Governance remains the persistent Nexus state for passes.
+
+CHANGES:
+  repositories:
+    - aegis-repo-graph
+    - ADL-Governance
+  files:
+    - aegis-repo-graph/docs/CAPABILITY_GRAPH_SEED_2026-12-21.md
+    - ADL-Governance/docs/passes/PASS-2026-12-21-801.yaml
+    - ADL-Governance/docs/SWEEP_HISTORY.md
+  commits:
+    - aegis-repo-graph: 29c9e899a04d19d782a16f5987131bd9d785a2db
+    - ADL-Governance: this commit
+  capabilities_added_or_changed:
+    - Documented capability graph seed from locked catalog for priority clusters
+    - Persistent pass record advancing GAP-GRAPHS-001
+
+VERIFICATION:
+  tests_run:
+    - not_run in this environment (graph.engine and pytest exist in aegis-repo-graph; seed is docs-only observation)
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Seed for capability graph extracted from locked catalog.py without expanding the lock.
+    - Residual classification gap effectively closed except archived CFT-v3.0 (accepted via README).
+    - No fabrication; evidence from live catalog.py, model.py, prior pass, commit.
+    - Graphs remain the open high-value gap.
+  failures: []
+  decisions:
+    - REUSE existing locked catalog as seed; no expansion of artifacts/relationships.
+    - Docs-only observation in aegis-repo-graph; preserve history and claim cap.
+    - Next action: extend seed with dependency edges or capability functions from live priority repos.
+
+REMAINING:
+  incomplete:
+    - Full capability/dependency/authority graphs (GAP-GRAPHS-001).
+    - Classification file for CFT-v3.0 (blocked by archive).
+    - GAP-CI-YAML-001: residual invalid YAML in older PASS-*.yaml.
+  blockers:
+    - Catalog expansion requires operator approval.
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-GRAPHS-001
+  action: Extend the capability seed with live dependency observations from one priority repo (e.g. forge-aegis or ADL-Nexus) without raising claims; persist updated observation.
+  reason: Incremental construction of the graph model from the documented seed.
+  prerequisites:
+    - Live GitHub access
+    - Review of seed document and catalog
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live catalog.py and model.py in aegis-repo-graph
+    - Commit 29c9e899a04d19d782a16f5987131bd9d785a2db
+    - Prior PASS-2026-12-21-800
+    - Live inventory 91
