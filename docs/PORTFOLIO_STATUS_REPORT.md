@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-21T23:00 UTC (Sweep-2026-12-21-022 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-22T00:30 UTC (Sweep-2026-12-21-023 — Pillar Live Verification Sweep)
 
 **Account:** beyond-repair
 
@@ -26,18 +26,17 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot, Agent-Snake, FortiTrade_Multi-Strategy.
 
-## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-022)
-**Selected:** ADL-Nexus (random from full portfolio of 91)
-**Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** RESEARCH / Claim ≤1 retained and reconfirmed.
+## This Cycle: Pillar Live Verification Sweep (Sweep-2026-12-21-023)
+**Scope:** Mandatory live verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce (Phase 3).
+**Phase:** DISCOVER → VERIFY → DOCUMENT → GOVERN → STOP
+**Classifications:** ACTIVE retained and reconfirmed for all four.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Tree: layered architecture (core/, layer0_governance/ through layer8_economic/, adapters/ for cleanroom/sunder stubs, analysis/, dashboard/, client/ Godot + web, docs/ with CLAIM_STATUS.md, GOVERNANCE.md, passes/, tests/, .github/workflows/ci.yml, pyproject.toml version 0.3.2, run.py, nexus CLI).
-- README.md: RESEARCH lifecycle, Claim ≤1, CI success run 36847729267 on main, not a product promotion. Production/live-adapter/full-workforce UNSUPPORTED.
-- docs/CLAIM_STATUS.md: Version 0.3.2, RESEARCH, published claim ≤1, local ceiling 2, many pathways LOCAL/VERIFIED unit, live adapters UNSUPPORTED, no AGI/thrust/energy claims.
-- CI: ci.yml runs docs-presence (required files + greps for UNSUPPORTED/RESEARCH) + pytest tests/ on Python 3.11. Prior success documented.
-- No releases, no tags. Stdlib only, 49 tests referenced.
-- Live inventory reconfirmed. No unsupported claims. Claim caps intact.
-**Actions:** Live search_repositories (total_count=91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, ci.yml, pyproject.toml). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+- forge-aegis: Tree with python/aegis_pipeline.py, tests (test_pipeline.py 8 passed, test_validator.py 2 passed), fls/ drafts, schemas, CI ci.yml, CLAIM_STATUS.md. README: ACTIVE, software claim / RUNNABLE SKETCH (hash + compare + audit, deterministic, offline). No releases, no tags. Stdlib only.
+- sovereign-clean-room: README ACTIVE, Core v1.3, offline FHRR/BaNEL, CLI, pytest, CI python-tests.yml. Claim-capped (not a mind). No releases this query.
+- BlockSwarm: README ACTIVE, Solidity/Foundry, AI advises cannot execute invariant, tests under test/, tag lineage v0.5.0-sagf. No releases this query. CI Foundry green historically.
+- Digital_Double_virtual_workforce: README ACTIVE, Python Orchestrator + agents, pytest, optional Vite UI (not wired to core). Claim software. No releases this query. Critical Dependabot residual (Vite) escalated.
+- Live inventory reconfirmed. No unsupported claims. Claim caps intact. No history rewrite or deletion.
+**Actions:** Live search_repositories (total_count=91), get_repository_tree (forge-aegis recursive), get_file_contents (READMEs for pillars), list_releases/tags (empty for queried). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repos. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residual on Digital_Double_virtual_workforce remains escalated.
 
 No unsupported claims. Claim caps intact.
