@@ -1,0 +1,77 @@
+PASS:
+  id: PASS-2026-12-22-803
+  parent_pass: PASS-2026-12-21-802
+
+STATE:
+  global_status: RECONSTRUCTED
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: prior
+  capabilities_verified: prior
+  gaps_remaining: many (YAML residual ~39, classification, graphs)
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001-SLICE
+  description: Fix unquoted colon scalars in PASS-2026-11-08-704.yaml causing ScannerError so it parses as valid YAML.
+  reason_selected: Highest-value residual blocking governance-ci green status per OPERATOR_QUEUE. Smallest correct change.
+
+DISCOVERY:
+  findings:
+    - Live user:beyond-repair search total_count=91.
+    - check_passes.py fails first on PASS-2026-11-08-704.yaml due to unquoted ': ' in STATE.repositories_changed and a list item.
+    - Quoted the two scalars; file now safe_loads.
+    - Next failure is PASS-2026-11-09-709.yaml (same class of issue).
+    - Existing basilisk-* supplemental passes present but excluded from canonical checks.
+
+CHANGES:
+  repositories:
+    - beyond-repair/ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-08-704.yaml (quoted two scalars)
+    - docs/passes/PASS-2026-12-22-803.yaml (this record)
+  commits:
+    - e4c918ac1188986f287ce6f79d5bcdc56b23c268 (the fix)
+  capabilities_added_or_changed:
+    - Pass record parser resilience for historical files improved by one.
+
+VERIFICATION:
+  tests_run:
+    - local clone + python scripts/check_passes.py after pull: still fails on next file (expected); fixed file no longer first failure.
+  code_review: NOT_RUN
+  security: NOT_RUN
+  integration: NOT_RUN
+  invariants: PASS (history preserved, no claim elevation, no destructive change)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted colons in multi-part scalars are the common residual YAML failure mode in older PASS records.
+    - Incremental quoting restores parse without rewriting semantics.
+  failures:
+    - none for this slice
+  decisions:
+    - Continue next slice on next failing file (PASS-2026-11-09-709.yaml). Prefer quoting over schema changes.
+
+REMAINING:
+  incomplete:
+    - ~39 residual invalid YAML pass files
+    - Full capability and dependency graphs
+    - Residual classification
+  blockers:
+    - none for next YAML slice
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-001-CONTINUE
+  action: Fix the next residual invalid YAML (PASS-2026-11-09-709.yaml or whichever fails first after this) by quoting the offending scalar(s).
+  reason: Continues highest-value residual blocking governance-ci green status.
+  prerequisites:
+    - This pass committed
+    - GitHub write access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Live clone + check_passes.py failure isolation
+    - create_or_update_file commit e4c918ac1188986f287ce6f79d5bcdc56b23c268
+    - This file
