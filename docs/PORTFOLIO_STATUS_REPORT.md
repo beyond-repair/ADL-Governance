@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-21T22:00 UTC (Sweep-2026-12-21-021 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-21T23:00 UTC (Sweep-2026-12-21-022 — Randomized Portfolio Completion Sweep)
 
 **Account:** beyond-repair
 
@@ -26,16 +26,18 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot, Agent-Snake, FortiTrade_Multi-Strategy.
 
-## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-021)
-**Selected:** FortiTrade_Multi-Strategy (random from full portfolio of 91)
+## This Cycle: Randomized Portfolio Completion Sweep (Sweep-2026-12-21-022)
+**Selected:** ADL-Nexus (random from full portfolio of 91)
 **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classification:** ARCHIVED / Claim 0 retained and reconfirmed.
+**Classification:** RESEARCH / Claim ≤1 retained and reconfirmed.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Tree: .github/workflows/pytest.yml (CI present), CLAIM_STATUS.md (ARCHIVED, Claim 0, ARCHIVE QUEUE), README.md (ARCHIVE QUEUE, Claim 0, not a product), fortitrade/ package (decision.py offline rules, app.py FastAPI webhook, csv_io), tests/ (decision, webhook, CSV, smoke), pinescript/FortiTrade_Elite.pine, docs/ (API, Overview, SWEEP-280, etc.), sample data CSVs, pyproject.toml, requirements.txt. No live exchange, no profit claims.
-- CLAIM_STATUS.md: Classification ARCHIVED, Claim Level 0, Status ARCHIVE QUEUE, Last Verified 2026-11-23. Termination MET for ARCHIVED class. GitHub archive flag operator-only.
-- CI: pytest.yml present; prior remote run success documented. Local tests cover Claim-0 surfaces.
+- Tree: layered architecture (core/, layer0_governance/ through layer8_economic/, adapters/ for cleanroom/sunder stubs, analysis/, dashboard/, client/ Godot + web, docs/ with CLAIM_STATUS.md, GOVERNANCE.md, passes/, tests/, .github/workflows/ci.yml, pyproject.toml version 0.3.2, run.py, nexus CLI).
+- README.md: RESEARCH lifecycle, Claim ≤1, CI success run 36847729267 on main, not a product promotion. Production/live-adapter/full-workforce UNSUPPORTED.
+- docs/CLAIM_STATUS.md: Version 0.3.2, RESEARCH, published claim ≤1, local ceiling 2, many pathways LOCAL/VERIFIED unit, live adapters UNSUPPORTED, no AGI/thrust/energy claims.
+- CI: ci.yml runs docs-presence (required files + greps for UNSUPPORTED/RESEARCH) + pytest tests/ on Python 3.11. Prior success documented.
+- No releases, no tags. Stdlib only, 49 tests referenced.
 - Live inventory reconfirmed. No unsupported claims. Claim caps intact.
-**Actions:** Live search_repositories (total_count=91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow, multiple source/docs). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+**Actions:** Live search_repositories (total_count=91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, ci.yml, pyproject.toml). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residual on Digital_Double_virtual_workforce remains escalated.
 
 No unsupported claims. Claim caps intact.
