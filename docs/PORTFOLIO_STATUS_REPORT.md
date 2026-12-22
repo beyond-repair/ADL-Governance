@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-22T18:05 UTC (Sweep-2026-12-22-034 — Random Repository Sweep: Digital_Double_Virtual_Workforce_4.2)
+**Last Updated:** 2026-12-22T19:01 UTC (Sweep-2026-12-22-035 — Random Repository Sweep: sovereign-clean-room)
 
 **Account:** beyond-repair
 
@@ -26,21 +26,19 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot, Agent-Snake, FortiTrade_Multi-Strategy.
 
-## This Cycle: Random Repository Sweep — Digital_Double_Virtual_Workforce_4.2 (Sweep-2026-12-22-034)
-**Scope:** Random selection of Digital_Double_Virtual_Workforce_4.2. DISCOVER + AUDIT + CLASSIFY + DOCUMENT. No deep code changes. No feature work on SUPERSEDED.
+## This Cycle: Random Repository Sweep — sovereign-clean-room (Sweep-2026-12-22-035)
+**Scope:** Random selection of sovereign-clean-room. DISCOVER + AUDIT + CLASSIFY + DOCUMENT. No deep code changes. No feature work on ACTIVE pillar beyond verification.
 **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classifications:** SUPERSEDED retained and reconfirmed. Claim level 0 (historical merge source + Claim-0 offline runnable sketch). No elevations.
+**Classifications:** ACTIVE retained and reconfirmed. Claim level ≤ 1 (offline cognitive substrate / runnable sketch). No elevations.
 **Findings (evidence hierarchy: code/docs > priors):**
 - Live inventory: 91 repositories reconfirmed (search total_count=91, incomplete_results=false).
-- Tree: main.py (Claim-0 entry), agents/ (offline roles + OfflineOrchestrator), src/python/core/ (agent/config/quantizer advice), tests_claim0/, tests_governance/, pytest.ini (testpaths restricted to Claim-0), historical TypeScript/CRA dump, optional GGUF under models/ (not required).
-- README.md, CLAIM_STATUS.md, GOVERNANCE.md, SUPERSEDED.md, CANONICAL_NOTE.md all lock SUPERSEDED / Claim-0 with explicit non-claims and named successor Digital_Double_virtual_workforce.
-- requirements.txt: pytest, pydantic, python-dotenv. No product dependencies elevated.
-- No active root CI workflow (product CI is on successor). Historical src/.github/workflows/ci.yml is not a repository workflow.
-- Prior Sweep-205 local pytest on tests_claim0 + tests_governance: 17 passed (clone-verify evidence only).
-- No critical security issues or unsupported claims in this tree. Optional GGUF and historical dump noted as non-claim.
-- Termination conditions MET for SUPERSEDED class. Do not start new feature work. GitHub archive flag remains operator-only.
+- Tree: core/ (clean_room_cli, memory, ledger, vsa, memskill_governance_gate, physics, shacl, z3, etc.), tests/ implied by CI, .github/workflows/python-tests.yml, CLAIM_STATUS.md, README.md with explicit non-claims, docs/, schemas/, skills/.
+- CI: .github/workflows/python-tests.yml runs pytest on Python 3.11.
+- CLAIM_STATUS.md locks ACTIVE / ≤1 / RUNNABLE SKETCH — NOT A COMPLETE PRODUCT OR AGI. Last Verified 2026-12-02.
+- README: ACTIVE badge, quick start, non-claims (not a mind; decorative bars not measurements; unsigned skills rejected; network_access=FALSE).
+- No critical security issues or unsupported claims in this tree. Termination conditions MET for ACTIVE class.
 - No history rewrite or deletion. No code changes to target repo.
-**Actions:** Live search_repositories (91), get_repository_tree (recursive), get_file_contents (README, SUPERSEDED, CLAIM_STATUS, GOVERNANCE, requirements.txt, pytest.ini). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes. History preserved.
+**Actions:** Live search_repositories (91), get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, workflow). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residuals remain escalated. Full Phase 4-10 for residual repositories remain open.
 
 No unsupported claims. Claim caps intact.
