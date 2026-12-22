@@ -1,3 +1,20 @@
+## Sweep-2026-12-22-029 / Mandatory Live Verification of Pillars
+
+* **Scope:** Explicit verification of forge-aegis, sovereign-clean-room, BlockSwarm, Digital_Double_virtual_workforce. DISCOVER + AUDIT + CLASSIFY + DOCUMENT. No deep code changes.
+* **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+* **Classifications:** ACTIVE retained and reconfirmed for all four. Claim-capped (software / runnable sketch or product surface under claim discipline). No elevations.
+* **Findings (evidence hierarchy: code/docs > priors):**
+  - forge-aegis: No releases/tags (list_releases empty). CI green (latest run 37258127100 success on main, 2026-10-05). Tests present (python/tests/test_pipeline.py, test_validator.py). README claim-capped as RUNNABLE SKETCH / ACTIVE software (not full host integrity, not kernel, not compiler). Tree confirmed: python/ pipeline + tests, fls/ specs, docs/, schemas/, CLAIM_STATUS.md. Stdlib only. Termination MET for ACTIVE class.
+  - sovereign-clean-room: No releases. CI green (latest Python tests run 46971817268 success on main, 2026-12-02). CLAIM_STATUS.md locks ACTIVE. VSA completeness UNVERIFIED beyond unit tests (per CANONICAL_REPOS). Termination MET for ACTIVE class.
+  - BlockSwarm: No releases. CI green (latest Foundry run 46801025793 success on main, 2026-12-02). CLAIM_STATUS.md locks ACTIVE / software claim. Termination MET for ACTIVE class.
+  - Digital_Double_virtual_workforce: No releases. CI green (latest Digital Double CI run 46934297024 success on main, 2026-12-02). CLAIM_STATUS.md locks ACTIVE. Critical Dependabot residual (Vite RCE) remains escalated. Termination MET for ACTIVE class except security residual.
+  - Live inventory reconfirmed: 91 repositories (search total_count=91). No undefined. No history rewrite or deletion.
+* **Actions:** Live list_releases (empty for all four), actions_list (CI green on main), get_file_contents / get_repository_tree (for forge-aegis README and tree). Updated PORTFOLIO_STATUS_REPORT.md, this history, OPERATOR_QUEUE.md. No code changes to target repos. History preserved.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residuals remain escalated. Full Phase 4-10 for residual repositories remain open.
+* **Evidence:** Live GitHub tools. Code/docs hierarchy. No assumptions. Termination conditions MET for this ACTIVE pillar verification cycle. Exit criteria not fully met due to portfolio residuals. Stop after governed sweep. Do not loop.
+
+Prior content retained below for continuity.
+
 ## Sweep-2026-12-22-028 / ADL-BASILISK YAML Fix Pass: PASS-2026-11-07-694
 
 * **Scope:** Incremental repair of one residual invalid PASS YAML under GAP-CI-YAML-001. Quote unquoted scalars containing ':' so yaml.safe_load succeeds. Persist new basilisk pass.
