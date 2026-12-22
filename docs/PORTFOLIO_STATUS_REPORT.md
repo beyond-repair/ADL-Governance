@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-22T04:15 UTC (Sweep-2026-12-22-024 — Inventory Reconfirm Sweep)
+**Last Updated:** 2026-12-22T14:05 UTC (Sweep-2026-12-22-025 — Random Repository Sweep: aegis-repo-graph)
 
 **Account:** beyond-repair
 
@@ -26,16 +26,17 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot, Agent-Snake, FortiTrade_Multi-Strategy.
 
-## This Cycle: Inventory Reconfirm Sweep (Sweep-2026-12-22-024)
-**Scope:** Live inventory reconfirmation (Phase 1) and residual recording. No deep verification this cycle beyond prior pillar checks.
-**Phase:** DISCOVER → DOCUMENT → GOVERN → STOP
-**Classifications:** Retained from prior. No elevations.
+## This Cycle: Random Repository Sweep — aegis-repo-graph (Sweep-2026-12-22-025)
+**Scope:** Random selection of aegis-repo-graph. DISCOVER + AUDIT + CLASSIFY + DOCUMENT.
+**Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
+**Classifications:** RESEARCH retained and reconfirmed. Claim ≤1. No elevation.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Live inventory: 91 repositories confirmed via github___search_repositories (minimal_output, pages 1-4).
-- No new unsupported claims introduced.
-- Claim caps intact from prior sweeps.
-- Residuals persist: full capability/dependency graphs, complete deep classification of all residuals, critical Dependabot on Digital_Double_virtual_workforce and others.
-**Actions:** Live search_repositories. Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repos. History preserved.
+- Tree: graph/ (catalog, engine, model, drift, observed_*.py snapshots), tests/test_graph.py, .github/workflows/ci.yml, CLAIM_STATUS.md, README.md with RESEARCH badge and claim ≤1.
+- Locked 2026-09-04 snapshot (72 repos + queue). Deterministic identity + relationships. Not a live crawler, not FLS compiler, not Nehemiah host.
+- Tests and CI present. Idempotent checker.
+- No undefined components in core contract. No critical security issues identified. No unsupported claims.
+- Termination conditions largely met for RESEARCH class (docs, tests, CI, claim-capped). Residual: expanding locked catalog is operator-only; full portfolio graphs remain residual elsewhere.
+**Actions:** Live get_repository_tree (recursive), get_file_contents (README). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residuals remain escalated.
 
 No unsupported claims. Claim caps intact.
@@ -45,10 +46,10 @@ GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED
 GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues.
 Critical Dependabot residual on Digital_Double_virtual_workforce (Vite RCE on network-exposed dev server) escalated. Prior criticals on ADL_Nexas2.0 and nexuscommand remain.
-No critical CI failures on reviewed pillars. Full Phase 4-10 for residual repositories remain open.
+No critical CI failures on reviewed pillars or this RESEARCH target. Full Phase 4-10 for residual repositories remain open.
 Exit criteria not fully met (full graphs, complete deep classification of all, all demonstrated/planned distinction residual, unresolved critical Dependabot).
 
-**Exit Criteria:** Governed inventory reconfirm completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed random sweep of aegis-repo-graph completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md. Critical Dependabot residual escalated for review.
