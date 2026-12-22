@@ -1,6 +1,6 @@
 # Portfolio Status Report
 
-**Last Updated:** 2026-12-22T14:05 UTC (Sweep-2026-12-22-025 — Random Repository Sweep: aegis-repo-graph)
+**Last Updated:** 2026-12-22T15:05 UTC (Sweep-2026-12-22-027 — Random Repository Sweep: momentum-closure)
 
 **Account:** beyond-repair
 
@@ -26,17 +26,17 @@
 
 **ARCHIVED:** Operator-gated (GitHub flag false except CFT-v3.0). Example: quantum_A.I._optimization.py, fantom_trading_bot_2, fantom-smart-contracts-first-bot, Agent-Snake, FortiTrade_Multi-Strategy.
 
-## This Cycle: Random Repository Sweep — aegis-repo-graph (Sweep-2026-12-22-025)
-**Scope:** Random selection of aegis-repo-graph. DISCOVER + AUDIT + CLASSIFY + DOCUMENT.
+## This Cycle: Random Repository Sweep — momentum-closure (Sweep-2026-12-22-027)
+**Scope:** Random selection of momentum-closure. DISCOVER + AUDIT + CLASSIFY + DOCUMENT.
 **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
-**Classifications:** RESEARCH retained and reconfirmed. Claim ≤1. No elevation.
+**Classifications:** RESEARCH retained and reconfirmed. Claim level 1 (conceptual). No elevation.
 **Findings (evidence hierarchy: code/docs > priors):**
-- Tree: graph/ (catalog, engine, model, drift, observed_*.py snapshots), tests/test_graph.py, .github/workflows/ci.yml, CLAIM_STATUS.md, README.md with RESEARCH badge and claim ≤1.
-- Locked 2026-09-04 snapshot (72 repos + queue). Deterministic identity + relationships. Not a live crawler, not FLS compiler, not Nehemiah host.
-- Tests and CI present. Idempotent checker.
-- No undefined components in core contract. No critical security issues identified. No unsupported claims.
-- Termination conditions largely met for RESEARCH class (docs, tests, CI, claim-capped). Residual: expanding locked catalog is operator-only; full portfolio graphs remain residual elsewhere.
-**Actions:** Live get_repository_tree (recursive), get_file_contents (README). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
+- Tree: momentum_closure/ package (geometry, rf_feed, convergence/tensor.py), tests/ (test_convergence_tensor.py, test_fixtures.py, test_geometry_feed.py), .github/workflows/ci.yml + docs-presence.yml, CLAIM_STATUS.md (RESEARCH, claim 1, explicit UNSUPPORTED list), README.md with RESEARCH badge and claim-capped status.
+- Classical far-field fixture check (F = P a / (3c)); Gauss matches, midpoint mesh fails declared 1e-3 (printed, not loosened). ConvergenceTensor bookkeeping only; no physical residual certification.
+- Tests and CI present and green (last workflow runs success). Idempotent.
+- No undefined components in core contract. No critical security issues identified. No unsupported claims (explicitly capped).
+- Termination conditions MET for RESEARCH class (docs, tests, CI green, claim-capped, no stale entries).
+**Actions:** Live get_repository_tree (recursive), get_file_contents (README, CLAIM_STATUS, pyproject.toml, ci.yml), actions_list (CI green). Updated this report, SWEEP_HISTORY.md, OPERATOR_QUEUE.md. No code changes to target repo. History preserved.
 **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue. Critical Dependabot residuals remain escalated.
 
 No unsupported claims. Claim caps intact.
@@ -49,7 +49,7 @@ Critical Dependabot residual on Digital_Double_virtual_workforce (Vite RCE on ne
 No critical CI failures on reviewed pillars or this RESEARCH target. Full Phase 4-10 for residual repositories remain open.
 Exit criteria not fully met (full graphs, complete deep classification of all, all demonstrated/planned distinction residual, unresolved critical Dependabot).
 
-**Exit Criteria:** Governed random sweep of aegis-repo-graph completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
+**Exit Criteria:** Governed random sweep of momentum-closure completed and persisted. Baseline for recursive continuation established. No unsupported claims. Stop after governed sweep. Do not loop.
 
 ---
 Prior content retained in history. Inventory and status stable. Evidence hierarchy: Code/CI > docs. No unsupported claims. All destructive proposals escalated to OPERATOR_QUEUE.md. Critical Dependabot residual escalated for review.
