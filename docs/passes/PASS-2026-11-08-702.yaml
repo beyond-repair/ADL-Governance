@@ -4,11 +4,11 @@ PASS:
 
 STATE:
   global_status: RECONSTRUCTED
-  repositories_scanned: 86 (live search total_count=86)
-  repositories_changed: 1 (ADL-Governance: this pass record + history updates)
-  capabilities_known: prior + thrust-target-30 design-goal constant surface
-  capabilities_verified: prior (remote inspection; CI green for unit-identity)
-  gaps_remaining: many (full residual classification, local execution, operator actions)
+  repositories_scanned: "86 (live search total_count=86)"
+  repositories_changed: "1 (ADL-Governance: this pass record + history updates)"
+  capabilities_known: "prior + thrust-target-30 design-goal constant surface"
+  capabilities_verified: "prior (remote inspection; CI green for unit-identity)"
+  gaps_remaining: "many (full residual classification, local execution, operator actions)"
 
 OBJECTIVE:
   id: GAP-RESIDUAL-CLASSIFY-005
@@ -35,7 +35,7 @@ CHANGES:
     - docs/OPERATOR_QUEUE.md (prepended Sweep-702)
     - docs/PORTFOLIO_STATUS_REPORT.md (prepended Sweep-702)
   commits:
-    - ADL-Governance: this commit
+    - "ADL-Governance: this commit"
   capabilities_added_or_changed:
     - thrust-target-30: Design-goal constant (30 μN/kW) CLAIMED|IMPLEMENTED|TESTED (unit identity test + CI). Not VERIFIED as physical thruster or experimental result. RESEARCH / Claim 0 held. No physics claims.
 
