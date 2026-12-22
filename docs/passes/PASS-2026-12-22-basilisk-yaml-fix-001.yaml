@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-22-basilisk-yaml-fix-001
+  parent_pass: PASS-2026-12-22-basilisk-recon-002
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 5
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001
+  description: Fix one residual invalid PASS-*.yaml (PASS-2026-11-07-694.yaml) by quoting scalars containing colons so yaml.safe_load succeeds, reducing parse failures.
+  reason_selected: Next action from prior basilisk recon pass. Highest-value bounded gap unblocking governance-ci incrementally. Minimal change preserves history and semantics.
+
+DISCOVERY:
+  findings:
+    - Live inventory remains 91 repositories (search_repositories total_count=91).
+    - check_passes.py fails on unquoted scalars with embedded colons (ScannerError: mapping values are not allowed here).
+    - PASS-2026-11-07-694.yaml was the first parse failure encountered in sorted order among remaining invalid files.
+    - After quoting STATE scalars and long findings list items containing ':', the file parses successfully with PASS.id intact.
+    - ~60+ other PASS files still have schema or parse issues (many missing PASS key or flat format).
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-07-694.yaml (quoted scalars for YAML validity)
+    - docs/passes/PASS-2026-12-22-basilisk-yaml-fix-001.yaml (this record)
+    - docs/SWEEP_HISTORY.md (prepend this sweep)
+    - docs/OPERATOR_QUEUE.md (update residual count note)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Governance pass checker progress: one fewer parse failure.
+
+VERIFICATION:
+  tests_run:
+    - Local clone + python3 scripts/check_passes.py after fix: PASS-2026-11-07-694.yaml now loads without ScannerError.
+    - yaml.safe_load on fixed content succeeds.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (history preserved; no claim elevation; no destructive change; evidence-based)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Many residual PASS YAML failures are due to unquoted plain scalars containing ':' (YAML scanner treats as mapping).
+    - Quoting the value resolves the immediate parse error without changing meaning.
+    - Portfolio size confirmed at 91.
+  failures: []
+  decisions:
+    - REUSE existing checker and pass format. EXTEND by minimal quoting fix on one file. No new repositories.
+
+REMAINING:
+  incomplete:
+    - Remaining ~60 invalid PASS YAMLs (parse or schema).
+    - Full graphs (GAP-GRAPHS-001).
+    - Residual classification (GAP-CLASSIFY-001).
+    - Critical Dependabot on Digital_Double_virtual_workforce.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: Select and fix the next residual invalid PASS-*.yaml with the same minimal quoting or schema adjustment.
+  reason: Continues incremental unblocking of governance-ci with bounded, verifiable changes.
+  prerequisites:
+    - This commit landed
+    - GitHub write access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local pytest/check_passes execution showing original failure and post-fix success
+    - Live search_repositories total_count=91
+    - Prior PASS-2026-12-22-basilisk-recon-002

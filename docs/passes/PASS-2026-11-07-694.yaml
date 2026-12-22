@@ -4,8 +4,8 @@ PASS:
 
 STATE:
   global_status: RECONSTRUCTED
-  repositories_scanned: 86 (live search total_count=86, incomplete_results=false)
-  repositories_changed: 1 (ADL-Governance: this pass record + history updates)
+  repositories_scanned: "86 (live search total_count=86, incomplete_results=false)"
+  repositories_changed: "1 (ADL-Governance: this pass record + history updates)"
   capabilities_known: prior + sierpinski-geometry-045 geometry generator and graph algebra
   capabilities_verified: prior (remote inspection; CI present for pytest)
   gaps_remaining: many (full residual classification, local execution, operator actions)
@@ -18,9 +18,9 @@ OBJECTIVE:
 DISCOVERY:
   findings:
     - Repo language Python, default main, .github present, CI (python-tests.yml running pytest).
-    - Structure: sierpinski_generator.py, gasket_catalog.py, conductance_shear.py, gasket_flux_audit.py, gasket_graph.py, report.py, tests/ (test_sierpinski_generator.py, test_gasket_flux_audit.py, test_conductance_shear.py, test_exact_graph.py, test_gasket_catalog.py, test_docs.py), CLAIM_STATUS.md, README.md, INDEX.md, FALSIFICATION.md, pyproject.toml, requirements.txt, various MD locks (KIGAMI_*, SPECTRUM.md, etc.).
-    - CLAIM_STATUS.md: RESEARCH, Claim level 1, RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). experimental_validation: false. thrust_validated: false. energy_extraction_validated: false. Allowed: α=0.45 mesh generator (48v/36f), graph audits (symmetric flux zero, α=0.45 not thrust peak), conductance/shear, Kigami/PCF, spectrum notes. Forbidden: thrust, EM, LDOS-as-force, α as critical/spectral threshold, etc.
-    - README confirms same: geometry generator + graph algebra. Not a field solve, not a force claim, not DSI period. α=0.45 is design scale, not peak or critical value.
+    - "Structure: sierpinski_generator.py, gasket_catalog.py, conductance_shear.py, gasket_flux_audit.py, gasket_graph.py, report.py, tests/ (test_sierpinski_generator.py, test_gasket_flux_audit.py, test_conductance_shear.py, test_exact_graph.py, test_gasket_catalog.py, test_docs.py), CLAIM_STATUS.md, README.md, INDEX.md, FALSIFICATION.md, pyproject.toml, requirements.txt, various MD locks (KIGAMI_*, SPECTRUM.md, etc.)."
+    - "CLAIM_STATUS.md: RESEARCH, Claim level 1, RUNNABLE SKETCH — NOT A COMPLETE PRODUCT (Claim-0). experimental_validation: false. thrust_validated: false. energy_extraction_validated: false. Allowed: α=0.45 mesh generator (48v/36f), graph audits (symmetric flux zero, α=0.45 not thrust peak), conductance/shear, Kigami/PCF, spectrum notes. Forbidden: thrust, EM, LDOS-as-force, α as critical/spectral threshold, etc."
+    - "README confirms same: geometry generator + graph algebra. Not a field solve, not a force claim, not DSI period. α=0.45 is design scale, not peak or critical value."
     - CI workflow present. Releases/tags none. No product surface or propulsion claims.
     - Consistent with prior PORTFOLIO registry RESEARCH classification for sierpinski-geometry-045 (Sweep-159e notes).
 

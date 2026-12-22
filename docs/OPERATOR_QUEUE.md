@@ -1,9 +1,9 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-22T15:05 UTC (Sweep-2026-12-22-027 — Random Repository Sweep: momentum-closure)
+**Last Updated:** 2026-12-22T15:30 UTC (Sweep-2026-12-22-028 — ADL-BASILISK YAML Fix: PASS-2026-11-07-694)
 
 ## Current Items (non-destructive)
-- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. ~41 residual parse failures remain. Continue next slice.
+- GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. ~40 residual parse failures remain (one fixed this cycle). Continue next slice.
 - GAP-CLASSIFY-001: Systematic deep classification of residual RESEARCH/SUPERSEDED repositories continues. Nearly closed; next recommended: any remaining unaudited.
 - GAP-GRAPHS-001: Full capability inventory and dependency graph for all ~91 remains residual. Progressive slices continue.
 - Critical Dependabot residual: Digital_Double_virtual_workforce (multiple open Vite GHSA-p4f5-76q4-ffq7 / CVE-2026-140097 alerts on package.json, digital_double/package.json, lockfiles; network-exposed Vite dev server RCE). Operator review and upgrade recommended. Reconfirmed and escalated this cycle. Prior high cross-spawn also open.
@@ -30,4 +30,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on Digital_Double_virtual_workforce escalated for operator review (CVE-2026-140097, affects network-exposed Vite dev servers). Prior criticals on ADL_Nexas2.0 and nexuscommand remain. No other critical findings from this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-22-027): Random sweep of momentum-closure (RESEARCH, claim 1). Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-22-028): YAML parse fix on one PASS. Residuals recorded. Stop after governed sweep. Do not loop.

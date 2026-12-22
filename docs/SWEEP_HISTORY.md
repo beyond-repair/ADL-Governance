@@ -1,3 +1,19 @@
+## Sweep-2026-12-22-028 / ADL-BASILISK YAML Fix Pass: PASS-2026-11-07-694
+
+* **Scope:** Incremental repair of one residual invalid PASS YAML under GAP-CI-YAML-001. Quote unquoted scalars containing ':' so yaml.safe_load succeeds. Persist new basilisk pass.
+* **Phase:** DISCOVER → SELECT SMALL SLICE → BUILD (minimal quote) → VERIFY (local parse) → PERSIST → STOP
+* **Classifications:** No changes. No elevations.
+* **Findings (evidence hierarchy: code/docs > priors):**
+  - Local clone of ADL-Governance; scripts/check_passes.py fails on PASS-2026-11-07-694.yaml with ScannerError (mapping values are not allowed here) due to unquoted values containing ':'.
+  - After quoting STATE scalars and long findings list items, the file parses; PASS.id preserved.
+  - Live inventory 91 confirmed. Residuals remain for other YAMLs.
+  - No history rewrite or deletion.
+* **Actions:** Fixed docs/passes/PASS-2026-11-07-694.yaml. Created docs/passes/PASS-2026-12-22-basilisk-yaml-fix-001.yaml. Updated this history and OPERATOR_QUEUE.md. No other code changes.
+* **Residual:** GAP-CLASSIFY-001, GAP-GRAPHS-001, GAP-CI-YAML-001 continue (one fewer parse failure). Critical Dependabot residuals remain escalated.
+* **Evidence:** Local yaml.safe_load success post-fix; live GitHub tools. History preserved. Stop after governed pass. Do not loop.
+
+Prior content retained below for continuity.
+
 ## Sweep-2026-12-22-027 / Random Repository Sweep: momentum-closure
 * **Scope:** Random selection of momentum-closure. DISCOVER + AUDIT + CLASSIFY + DOCUMENT. No deep code changes.
 * **Phase:** SELECT → DISCOVER → AUDIT → CLASSIFY → DOCUMENT → GOVERN → STOP
