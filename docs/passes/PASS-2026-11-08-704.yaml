@@ -5,7 +5,7 @@ PASS:
 STATE:
   global_status: RECONSTRUCTED
   repositories_scanned: 86 (live search total_count=86)
-  repositories_changed: 1 (ADL-Governance: this pass record + history updates)
+  repositories_changed: "1 (ADL-Governance: this pass record + history updates)"
   capabilities_known: prior + m2-renormalization-law provisional scaling ansatz surface
   capabilities_verified: prior (remote inspection; CI green for parameter-free locks)
   gaps_remaining: many (full residual classification, local execution, operator actions)
@@ -22,7 +22,7 @@ DISCOVERY:
     - README.md: RESEARCH / provisional ansatz. Canonical form W(n) = 0.08 * exp(0.23*(n-3)). Claim-0 runnable sketch. Parameter-free ratios locked. Rejected hybrid 0.795:1:1.993. No force derivation.
     - CLAIM_STATUS.md: Classification RESEARCH, Claim level 1 (provisional scaling ansatz), experimental_validation false. Explicit non-claims on derivation, validation, propulsion.
     - Tests and sweep script assert ratio locks and gasket spectrum identities.
-    - CI: success on main 577e0d9a (run 41649997714, 2026-11-03). Releases: none.
+    - "CI: success on main 577e0d9a (run 41649997714, 2026-11-03). Releases: none."
     - Consistent with prior portfolio RESEARCH classification for coherence-drive satellites and Stage-1 freeze.
 
 CHANGES:
