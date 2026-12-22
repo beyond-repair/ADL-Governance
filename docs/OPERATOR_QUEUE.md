@@ -1,6 +1,6 @@
 # Operator Queue
 
-**Last Updated:** 2026-12-21T22:00 UTC (Sweep-2026-12-21-021 — Randomized Portfolio Completion Sweep)
+**Last Updated:** 2026-12-21T23:00 UTC (Sweep-2026-12-21-022 — Randomized Portfolio Completion Sweep)
 
 ## Current Items (non-destructive)
 - GAP-CI-YAML-001: governance-ci failing because remaining docs/passes/PASS-*.yaml have invalid YAML. Incremental repair continues. ~41 residual parse failures remain. Continue next slice.
@@ -18,7 +18,8 @@
 - fantom_trading_bot_2: ARCHIVED / Claim 0 reconfirmed prior cycle (Sweep-2026-12-21-018). Historical incomplete Python sketch, docs claim-capped, ARCHIVED.md locked, termination MET for ARCHIVED class. GitHub archive flag remains operator-only.
 - Agent-Snake: ARCHIVED / Claim 0 reconfirmed prior cycle (Sweep-2026-12-21-019). Early AutoGPT-module sketches only, docs claim-capped (ARCHIVE QUEUE, Claim 0), ARCHIVED.md present, termination MET for ARCHIVED class. GitHub archive flag remains operator-only. No action required beyond residual classification. Do not reactivate without evidence.
 - Auto_Legion: SUPERSEDED / Claim 0 reconfirmed prior cycle (Sweep-2026-12-21-020). Historical legion prototype, clear successor sovereign-clean-room, docs claim-capped (SUPERSEDED badge, Claim 0), supersede-guard CI + structural tests present, known defects documented and left in place, termination MET for SUPERSEDED class. GitHub archive flag remains operator-only. No action required beyond residual classification. Do not start new feature work.
-- FortiTrade_Multi-Strategy: ARCHIVED / Claim 0 reconfirmed this cycle (Sweep-2026-12-21-021). Historical TradingView Pine + local decision webhook sketch. Claim-0 runnable (CSV backtest demo, FastAPI webhook, pytest CI). Docs claim-capped (ARCHIVE QUEUE, not a product, no profit/live trading claim). Tests and CI present. Termination MET for ARCHIVED class. GitHub archive flag remains operator-only. No action required beyond residual classification. Do not use for live capital.
+- FortiTrade_Multi-Strategy: ARCHIVED / Claim 0 reconfirmed prior cycle (Sweep-2026-12-21-021). Historical TradingView Pine + local decision webhook sketch. Claim-0 runnable (CSV backtest demo, FastAPI webhook, pytest CI). Docs claim-capped (ARCHIVE QUEUE, not a product, no profit/live trading claim). Tests and CI present. Termination MET for ARCHIVED class. GitHub archive flag remains operator-only. No action required beyond residual classification. Do not use for live capital.
+- ADL-Nexus: RESEARCH / Claim ≤1 reconfirmed this cycle (Sweep-2026-12-21-022). Local-first layered platform (governance, memory, agent runtime, workforce roles, development analyze, security, simulation, research registry, economic nominal ledger). Adapters for sunder/clean-room are stubs (live UNSUPPORTED). CI green (docs-presence + pytest). Version 0.3.2. No releases. Termination MET for RESEARCH class. No action required beyond residual classification. Do not promote to ACTIVE or claim production autonomy without evidence.
 - Other recently confirmed RESEARCH (coherence-drive, ware-constant-phenomenology, sierpinski-geometry-045, nexuscommand): Termination MET. No action required beyond residual classification.
 
 ## Destructive / High-Risk (none pending)
@@ -27,4 +28,4 @@ No repository deletion, history rewrite, or destructive restructuring proposed. 
 ## Security Escalations
 Critical Vite Dependabot on Digital_Double_virtual_workforce escalated for operator review (CVE-2026-140097, affects network-exposed Vite dev servers). Prior criticals on ADL_Nexas2.0 and nexuscommand remain. No other critical findings from this cycle.
 
-Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-21-021): Randomized re-audit of ARCHIVED repo. ARCHIVED retained. Residuals recorded. Stop after governed sweep. Do not loop.
+Evidence hierarchy enforced. No unsupported claims. This cycle (Sweep-2026-12-21-022): Randomized re-audit of RESEARCH repo. RESEARCH retained. Residuals recorded. Stop after governed sweep. Do not loop.
