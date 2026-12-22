@@ -5,14 +5,14 @@ PASS:
 STATE:
   global_status: RECONSTRUCTED
   repositories_scanned: 86 (live search total_count=86)
-  repositories_changed: 1 (ADL-Governance: this pass record)
+  repositories_changed: "1 (ADL-Governance: this pass record)"
   capabilities_known: prior + live census update
   capabilities_verified: prior
   gaps_remaining: many (full residual classification incomplete)
 
 OBJECTIVE:
   id: GAP-CENSUS-RECONFIRM-001
-  description: Reconfirm live GitHub census (user:beyond-repair total_count) and select next residual RESEARCH repository for bounded inspection.
+  description: "Reconfirm live GitHub census (user:beyond-repair total_count) and select next residual RESEARCH repository for bounded inspection."
   reason_selected: Prior NEXT pointed to residual classification; census had drifted in some locked docs (83 vs live 86); highest-value non-mutating discovery to update global model.
 
 DISCOVERY:
