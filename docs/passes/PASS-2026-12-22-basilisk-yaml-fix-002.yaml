@@ -1,0 +1,80 @@
+PASS:
+  id: PASS-2026-12-22-basilisk-yaml-fix-002
+  parent_pass: PASS-2026-12-22-basilisk-yaml-fix-001
+
+STATE:
+  global_status: RESEARCH_MAINTENANCE
+  repositories_scanned: 91
+  repositories_changed: 1
+  capabilities_known: 16
+  capabilities_verified: 5
+  gaps_remaining: 3
+
+OBJECTIVE:
+  id: GAP-CI-YAML-001
+  description: Fix next residual invalid PASS-*.yaml (PASS-2026-11-07-695.yaml) by quoting scalars containing colons so yaml.safe_load succeeds, reducing parse failures.
+  reason_selected: Next action from prior basilisk yaml-fix pass. Continues incremental unblocking of governance-ci with bounded verifiable change.
+
+DISCOVERY:
+  findings:
+    - Live inventory remains 91 repositories.
+    - PASS-2026-11-07-695.yaml failed yaml.safe_load with ScannerError on unquoted scalar containing colon in STATE.repositories_changed.
+    - Minimal quoting of affected key scalars resolves the parse error while preserving all values and structure.
+    - File now loads as nested schema with correct PASS.id.
+    - Residual parse failures remain in later files.
+
+CHANGES:
+  repositories:
+    - ADL-Governance
+  files:
+    - docs/passes/PASS-2026-11-07-695.yaml (quoted scalars for YAML validity)
+    - docs/passes/PASS-2026-12-22-basilisk-yaml-fix-002.yaml (this record)
+    - docs/SWEEP_HISTORY.md (prepend this sweep)
+    - docs/OPERATOR_QUEUE.md (update residual count note)
+  commits:
+    - this commit
+  capabilities_added_or_changed:
+    - Governance pass checker progress: one fewer parse failure.
+
+VERIFICATION:
+  tests_run:
+    - Local python3 + yaml.safe_load on original: ScannerError.
+    - Local yaml.safe_load on fixed content: success, PASS.id matches filename.
+  code_review: NOT_RUN
+  security: NOT_APPLICABLE
+  integration: NOT_APPLICABLE
+  invariants: PASS (history preserved; no claim elevation; no destructive change; evidence-based)
+  overall: PASS
+
+KNOWLEDGE:
+  confirmed:
+    - Unquoted plain scalars with embedded ':' are the primary cause of residual YAML ScannerErrors in pass records.
+    - Quoting the value resolves without semantic change.
+    - Portfolio size confirmed at 91.
+  failures: []
+  decisions:
+    - REUSE existing checker and pass format. EXTEND by minimal quoting fix on one file. No new repositories.
+
+REMAINING:
+  incomplete:
+    - Remaining residual invalid PASS YAMLs (parse or schema).
+    - Full graphs (GAP-GRAPHS-001).
+    - Residual classification (GAP-CLASSIFY-001).
+    - Critical Dependabot on Digital_Double_virtual_workforce.
+  blockers: []
+  new_gaps: []
+
+NEXT:
+  objective_id: GAP-CI-YAML-001
+  action: Select and fix the next residual invalid PASS-*.yaml with the same minimal quoting or schema adjustment.
+  reason: Continues incremental unblocking of governance-ci with bounded, verifiable changes.
+  prerequisites:
+    - This commit landed
+    - GitHub write access
+
+PROVENANCE:
+  state_commit: this commit
+  evidence:
+    - Local yaml.safe_load showing original failure and post-fix success
+    - Live search_repositories total_count=91
+    - Prior PASS-2026-12-22-basilisk-yaml-fix-001
